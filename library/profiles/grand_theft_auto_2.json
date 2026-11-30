@@ -1,0 +1,99 @@
+{
+  "id": "grand_theft_auto_2",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-11-30",
+  "name": "Grand Theft Auto 2",
+  "playstation_version": "PS1",
+  "exe": [
+    "gta2.exe"
+  ],
+  "steam_appid": "12180",
+  "wikidata": "Q94460",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Grand_Theft_Auto_2/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Grand_Theft_Auto_2"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "U",
+      "commands": [
+        "U"
+      ],
+      "default_key": "UP"
+    },
+    "r2": {
+      "action": "Space",
+      "commands": [
+        "Space"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r1": {
+      "action": "P",
+      "commands": [
+        "P"
+      ],
+      "default_key": "SPACE"
+    },
+    "l2": {
+      "action": "Left Shift",
+      "commands": [
+        "LeftShift"
+      ],
+      "default_key": "Z"
+    },
+    "l1": {
+      "action": "Tab",
+      "commands": [
+        "Tab"
+      ],
+      "default_key": "X"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-30T01:59:15Z",
- "count": 16,
+ "updated": "2026-11-30T05:36:21Z",
+ "count": 17,
  "profiles": [
   {
    "id": "bully",
@@ -63,6 +63,18 @@
    "steam_appid": "39140",
    "status": "read from a public controls table",
    "updated": "2026-11-25"
+  },
+  {
+   "id": "grand_theft_auto_2",
+   "name": "Grand Theft Auto 2",
+   "file": "profiles/grand_theft_auto_2.json",
+   "sha256": "ef9f295caabe5d9f4471a2a79513edf2a518097699ebc1c567d44075ffd124d1",
+   "exe": [
+    "gta2.exe"
+   ],
+   "steam_appid": "12180",
+   "status": "read from a public controls table",
+   "updated": "2026-11-30"
   },
   {
    "id": "grand_theft_auto_iii",
