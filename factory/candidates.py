@@ -29,7 +29,7 @@ SELECT ?game ?gameLabel ?links ?steam ?pcgw (GROUP_CONCAT(DISTINCT ?p; separator
 }
 GROUP BY ?game ?gameLabel ?links ?steam ?pcgw
 ORDER BY DESC(?links)
-LIMIT 4000
+LIMIT 12000
 """ % " ".join(f"wd:{q}" for q in PLATFORMS)
 
 

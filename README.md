@@ -7,7 +7,7 @@ Made by Silverback · [madebysilverback.com](https://madebysilverback.com)
 
 ## How it fills itself
 
-Every night a robot (GitHub Actions) runs the **profile factory**:
+Four times a day a robot (GitHub Actions) runs the **profile factory**:
 
 1. **Finds games** released on both Windows and PlayStation (from Wikidata),
    oldest PlayStation generations first, best-known games first.

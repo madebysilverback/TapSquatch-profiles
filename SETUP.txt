@@ -55,8 +55,11 @@ account for the free Gemini key.
    - When it shows a green tick, open library/profiles: you'll see the
      new games. Tapsquatch downloads them next time it starts.
 
-After that it runs by itself every night, adding 20 games a time. To make
-more or fewer per night, change "20" in .github/workflows/factory.yml.
+After that it runs by itself four times a day, trying up to 150 games each
+time. Games read from a controls table need no AI, so there's no daily cap
+on those. Games that need the AI use Google's free daily allowance; when
+it runs out, those games simply wait for the next day (nothing is lost).
+To change the amount, edit "150" in .github/workflows/factory.yml.
 
 
 KEEPING AN EYE ON IT

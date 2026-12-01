@@ -37,6 +37,8 @@ def make(game, facts, key=None, reports=""):
             profile = build.from_table(game, facts, gen, buttons)
             if not validate(profile):
                 return profile
+    if build.all_used_up():
+        raise build.AIUsedUp("free AI allowance used up for today")
     if not build.ai_available():
         raise ValueError("no controls table to read; add the free Gemini key to use AI for this game")
     reply = build.parse(build.ask_ai(build.make_prompt(game, facts, reports)))
@@ -51,6 +53,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--count", type=int, default=20)
     ap.add_argument("--retry-skipped", action="store_true")
+    ap.add_argument("--minutes", type=float, default=100,
+                    help="stop starting new games after this long, so the results always get saved")
     args = ap.parse_args()
     if not build.ai_available():
         print("No AI key set: only games with a controls table will be made (still free).")
@@ -70,8 +74,12 @@ def main():
             break
     print(f"Making {len(todo)} profiles...")
     exes = sources.steam_exes([g.get("steam_appid") for g in todo])
-    made = 0
+    made = waiting = 0
+    started = time.time()
     for g in todo:
+        if (time.time() - started) / 60 > args.minutes:
+            print("Time's up for this run; the rest wait for the next one.")
+            break
         gid = slug(g["name"])
         try:
             facts = collect(g, exes)
@@ -83,12 +91,17 @@ def main():
             state["skipped"].pop(gid, None)
             made += 1
             print(f"  + {g['name']}")
+        except build.AIUsedUp:
+            waiting += 1                       # not the game's fault: leave it for the next run
+            print(f"  ~ {g['name']}: waiting for tomorrow's free AI allowance")
+            continue
         except Exception as e:  # noqa: BLE001
             state["skipped"][gid] = f"{time.strftime('%Y-%m-%d')}: {str(e)[:160]}"
             print(f"  - {g['name']}: {e}")
         save_state(state)
     total = rebuild_index()
-    print(f"Done: {made} new profiles, {total} in the library.")
+    print(f"Done: {made} new profiles, {total} in the library."
+          + (f" {waiting} waiting for tomorrow's free AI allowance." if waiting else ""))
 
 
 if __name__ == "__main__":

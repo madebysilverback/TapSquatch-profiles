@@ -130,8 +130,15 @@ def launch_exes(appinfo):
 
 
 def steam_exes(appids):
-    """{appid: [program files]} for many games in one SteamCMD run."""
+    """{appid: [program files]} for many games, 40 per SteamCMD run."""
     appids = [str(a) for a in appids if a]
+    result = {}
+    for i in range(0, len(appids), 40):
+        result.update(_steam_exes_chunk(appids[i:i + 40]))
+    return result
+
+
+def _steam_exes_chunk(appids):
     if not appids or not os.path.isfile(STEAMCMD):
         return {}
     cmd = [STEAMCMD, "+login", "anonymous", "+app_info_update", "1"]

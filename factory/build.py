@@ -13,6 +13,13 @@ API_URL = "https://api.anthropic.com/v1/messages"
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+# Each free model has its own daily allowance, so when one is used up the next one takes over.
+GEMINI_MODELS = [m for m in dict.fromkeys(
+    [GEMINI_MODEL, "gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite"]) if m]
+
+
+class AIUsedUp(RuntimeError):
+    """Every free AI model has used up today's allowance: try again on the next run."""
 
 
 def ai_available():
@@ -28,10 +35,30 @@ def ask_ai(prompt):
     raise RuntimeError("no AI key set")
 
 
+_used_up = set()
+
+
+def all_used_up():
+    return bool(os.environ.get("GEMINI_API_KEY")) and not os.environ.get("ANTHROPIC_API_KEY") \
+        and all(m in _used_up for m in GEMINI_MODELS)
+
+
 def ask_gemini(prompt, key):
+    for model in GEMINI_MODELS:
+        if model in _used_up:
+            continue
+        try:
+            return _gemini_once(prompt, key, model)
+        except AIUsedUp:
+            _used_up.add(model)
+            print(f"    (free daily allowance used up on {model}, moving to the next model)")
+    raise AIUsedUp("free AI allowance used up for today")
+
+
+def _gemini_once(prompt, key, model):
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}).encode()
-    url = GEMINI_URL.format(model=GEMINI_MODEL)
+    url = GEMINI_URL.format(model=model)
     for i in range(4):
         req = urllib.request.Request(url, data=body, method="POST", headers={
             "x-goog-api-key": key, "content-type": "application/json"})
@@ -42,11 +69,23 @@ def ask_gemini(prompt, key):
             parts = data.get("candidates", [{}])[0].get("content", {}).get("parts", [])
             return "".join(p.get("text", "") for p in parts)
         except urllib.error.HTTPError as e:
+            text = e.read().decode(errors="ignore")
+            if e.code == 429 and "PerDay" in text:
+                raise AIUsedUp(model)          # daily allowance gone: waiting won't help today
+            if e.code == 404:
+                raise AIUsedUp(model)          # model name retired: just use the next one
             if e.code in (429, 500, 503) and i < 3:
-                time.sleep(30 * (i + 1))       # free limit reached: wait and try again
+                time.sleep(30 * (i + 1))       # per-minute limit or busy: wait and try again
                 continue
-            raise RuntimeError(f"Gemini API {e.code}: {e.read().decode(errors='ignore')[:200]}")
-    raise RuntimeError("Gemini API did not answer (free daily limit may be used up)")
+            if e.code == 429:
+                raise AIUsedUp(model)
+            raise RuntimeError(f"Gemini API {e.code}: {text[:200]}")
+        except (urllib.error.URLError, TimeoutError) as e:
+            if i < 3:
+                time.sleep(20 * (i + 1))
+                continue
+            raise RuntimeError(f"Gemini API not reachable: {e}")
+    raise AIUsedUp(model)
 
 PROMPT = """You are building a controller profile for Tapsquatch, a free Windows app that lets a
 PS5 DualSense play a PC game using the button layout of the game's PlayStation version.
