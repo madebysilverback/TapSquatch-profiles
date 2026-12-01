@@ -1,0 +1,163 @@
+{
+  "id": "dynasty_warriors_5",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Dynasty Warriors 5",
+  "playstation_version": "PS2",
+  "exe": [
+    "Dynasty Warriors 5.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q247161",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "warriors",
+      "5"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls are mapped using the standard PS2 layout as no official PC port configuration files were found.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Dynasty_Warriors_5/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "square": {
+      "action": "Regular Attack",
+      "commands": [
+        "Regular Attack"
+      ],
+      "default_key": "U",
+      "check": true
+    },
+    "triangle": {
+      "action": "Charged Attack",
+      "commands": [
+        "Charged Attack"
+      ],
+      "default_key": "I",
+      "check": true
+    },
+    "circle": {
+      "action": "Musou Attack",
+      "commands": [
+        "Musou Attack"
+      ],
+      "default_key": "O",
+      "check": true
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump",
+        "Mount Horse",
+        "Dismount Horse"
+      ],
+      "default_key": "K",
+      "check": true
+    },
+    "l1": {
+      "action": "Guard",
+      "commands": [
+        "Guard/Shift"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r1": {
+      "action": "Equip Bow",
+      "commands": [
+        "Equips Bow"
+      ],
+      "default_key": "J",
+      "check": true
+    },
+    "l2": {
+      "action": "Display Target Info",
+      "commands": [
+        "Display/Hide Target Life and Name"
+      ],
+      "default_key": "LALT",
+      "check": true
+    },
+    "r2": {
+      "action": "Map",
+      "commands": [
+        "Map"
+      ],
+      "default_key": "M",
+      "check": true
+    },
+    "r3": {
+      "action": "Musou Rage",
+      "commands": [
+        "Use Musou Rage"
+      ],
+      "default_key": "L",
+      "check": true
+    },
+    "create": {
+      "action": "Bodyguard State",
+      "commands": [
+        "Change bodyguard state"
+      ],
+      "default_key": "BACKSPACE",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause",
+        "Stage Information"
+      ],
+      "default_key": "ENTER",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

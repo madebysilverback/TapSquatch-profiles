@@ -1,0 +1,144 @@
+{
+  "id": "spider_man_2",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Spider-Man 2",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "spider-man2.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q2660542",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "man",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Mapped using the PlayStation 2 controls layout as reference.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Spider-Man_2/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "square": {
+      "action": "Attack / Action",
+      "commands": [
+        "Attack",
+        "Action"
+      ],
+      "default_key": "J"
+    },
+    "circle": {
+      "action": "Evade / Attach to wall",
+      "commands": [
+        "Evade",
+        "AttachToWall"
+      ],
+      "default_key": "K"
+    },
+    "triangle": {
+      "action": "Web",
+      "commands": [
+        "Web"
+      ],
+      "default_key": "L"
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "r2": {
+      "action": "Web Swing",
+      "commands": [
+        "WebSwing"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l1": {
+      "action": "Spider Reflexes",
+      "commands": [
+        "SpiderReflexes"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Recenter camera",
+      "commands": [
+        "RecenterCamera"
+      ],
+      "default_key": "E"
+    },
+    "dpad_up": {
+      "action": "Spider Reflexes",
+      "commands": [
+        "SpiderReflexesUp"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Camera lock-on mode",
+      "commands": [
+        "CameraLockOn"
+      ],
+      "default_key": "DOWN"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "id": "railroad_tycoon_ii",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Railroad Tycoon II",
+  "playstation_version": "PS1",
+  "exe": [
+    "RT2_PLAT.EXE"
+  ],
+  "steam_appid": "7620",
+  "wikidata": "Q3179631",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "tycoon",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Railroad Tycoon II PlayStation control profile mapped for Tapsquatch.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Railroad_Tycoon_II/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "cross": {
+      "action": "Press the current button under the curso",
+      "commands": [
+        "PressButton",
+        "Select"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Show help about the object under the cur",
+      "commands": [
+        "Help",
+        "Info"
+      ],
+      "default_key": "C"
+    },
+    "square": {
+      "action": "Press the current button under the curso",
+      "commands": [
+        "Action",
+        "Select"
+      ],
+      "default_key": "X"
+    },
+    "triangle": {
+      "action": "Enter the control menu/exit the current ",
+      "commands": [
+        "Menu",
+        "Exit"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "l1": {
+      "action": "Zoom in / modifier",
+      "commands": [
+        "ModifierL1"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r1": {
+      "action": "Radar view / modifier",
+      "commands": [
+        "ModifierR1"
+      ],
+      "default_key": "RSHIFT"
+    },
+    "l2": {
+      "action": "Speed up cursor movement / lists modifie",
+      "commands": [
+        "SpeedCursor",
+        "Lists"
+      ],
+      "default_key": "TAB"
+    },
+    "r2": {
+      "action": "Decrease game speed / modifier",
+      "commands": [
+        "GameSpeed",
+        "ModifierR2"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "options": {
+      "action": "Options",
+      "commands": [
+        "Options"
+      ],
+      "default_key": "F1"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveCursorUp"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "MoveCursorDown"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "MoveCursorLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "MoveCursorRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

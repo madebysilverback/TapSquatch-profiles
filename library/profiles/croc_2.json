@@ -1,0 +1,144 @@
+{
+  "id": "croc_2",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Croc 2",
+  "playstation_version": "PS1",
+  "exe": [
+    "Croc2.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q2274988",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "croc",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Mapped using PS1 controls as no official PC configuration is documented.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Croc_2/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "square": {
+      "action": "Tail Attack / Talk",
+      "commands": [
+        "TailAttack"
+      ],
+      "default_key": "X",
+      "check": true
+    },
+    "circle": {
+      "action": "Snap camera",
+      "commands": [
+        "SnapCamera"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "triangle": {
+      "action": "Use inventory item",
+      "commands": [
+        "UseItem"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l1": {
+      "action": "Sidestep left",
+      "commands": [
+        "SidestepLeft"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Sidestep right",
+      "commands": [
+        "SidestepRight"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "l2": {
+      "action": "Select previous inventory item",
+      "commands": [
+        "PrevItem"
+      ],
+      "default_key": "Z",
+      "check": true
+    },
+    "r2": {
+      "action": "Select next inventory item",
+      "commands": [
+        "NextItem"
+      ],
+      "default_key": "V",
+      "check": true
+    },
+    "options": {
+      "action": "Pause / Skip dialogues",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

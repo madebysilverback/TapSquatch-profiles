@@ -1,0 +1,163 @@
+{
+  "id": "mega_man_legends",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Mega Man Legends",
+  "playstation_version": "PS1",
+  "exe": [
+    "Mega Man Legends.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q3179262",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "man",
+      "legends"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Mapped using the PC port default keyboard layout.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Mega_Man_Legends/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "dpad_up": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "RIGHT"
+    },
+    "cross": {
+      "action": "Jump, confirm menu selection",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "X"
+    },
+    "square": {
+      "action": "Fire Mega Buster, kick",
+      "commands": [
+        "Fire Mega Buster"
+      ],
+      "default_key": "C"
+    },
+    "triangle": {
+      "action": "Fire special weapon, kick, cancel",
+      "commands": [
+        "Fire special weapon"
+      ],
+      "default_key": "Z"
+    },
+    "circle": {
+      "action": "Search items, open doors, talk",
+      "commands": [
+        "Search items"
+      ],
+      "default_key": "V"
+    },
+    "l1": {
+      "action": "Turn left",
+      "commands": [
+        "Turn left"
+      ],
+      "default_key": "DELETE"
+    },
+    "r1": {
+      "action": "Turn right",
+      "commands": [
+        "Turn right"
+      ],
+      "default_key": "PAGEDOWN"
+    },
+    "r2": {
+      "action": "Lock on to nearby enemies",
+      "commands": [
+        "Lock on"
+      ],
+      "default_key": "PAGEUP"
+    },
+    "options": {
+      "action": "Menu",
+      "commands": [
+        "Menu"
+      ],
+      "default_key": "ENTER"
+    },
+    "create": {
+      "action": "Map",
+      "commands": [
+        "Map"
+      ],
+      "default_key": "RSHIFT"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

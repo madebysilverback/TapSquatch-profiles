@@ -1,0 +1,177 @@
+{
+  "id": "marvel_ultimate_alliance",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Marvel: Ultimate Alliance",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "Marvel.exe"
+  ],
+  "steam_appid": "433300",
+  "wikidata": "Q2337304",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "ultimate",
+      "alliance"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls mapped from the PlayStation 2 version of Marvel: Ultimate Alliance.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Marvel:_Ultimate_Alliance/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "cross": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "ENTER",
+      "check": true
+    },
+    "square": {
+      "action": "Action",
+      "commands": [
+        "Action"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "triangle": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "circle": {
+      "action": "Smash",
+      "commands": [
+        "Smash"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l1": {
+      "action": "Block / Dodge",
+      "commands": [
+        "Block",
+        "Dodge"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "l2": {
+      "action": "Team commands",
+      "commands": [
+        "Team commands"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "r1": {
+      "action": "Scroll automap",
+      "commands": [
+        "Scroll automap"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "r2": {
+      "action": "Special powers",
+      "commands": [
+        "Special powers"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause menu"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Control hero up",
+      "commands": [
+        "Control hero"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Control hero down",
+      "commands": [
+        "Control hero"
+      ],
+      "default_key": "DOWN",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Control hero left",
+      "commands": [
+        "Control hero"
+      ],
+      "default_key": "LEFT",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Control hero right",
+      "commands": [
+        "Control hero"
+      ],
+      "default_key": "RIGHT",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Movement control"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Movement control"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Movement control"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Movement control"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

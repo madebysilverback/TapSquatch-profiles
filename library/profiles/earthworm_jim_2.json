@@ -1,0 +1,107 @@
+{
+  "id": "earthworm_jim_2",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Earthworm Jim 2",
+  "playstation_version": "PS1",
+  "exe": [
+    "runme.exe"
+  ],
+  "steam_appid": "38490",
+  "wikidata": "Q577926",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "jim",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Mapped based on the PlayStation version of Earthworm Jim 2.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Earthworm_Jim_2/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "square": {
+      "action": "Fire",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "S"
+    },
+    "circle": {
+      "action": "Whip",
+      "commands": [
+        "Whip"
+      ],
+      "default_key": "C"
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "X"
+    },
+    "triangle": {
+      "action": "CycleWeapon",
+      "commands": [
+        "CycleWeapon"
+      ],
+      "default_key": "T"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ENTER"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

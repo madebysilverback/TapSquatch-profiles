@@ -1,0 +1,139 @@
+{
+  "id": "the_incredibles",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "The Incredibles",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "TheIncredibles.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q2296093",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "incredibles"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls are mapped based on the PlayStation 2 version as no official PC manual was available in the sources.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/The_Incredibles/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "square": {
+      "action": "Punch",
+      "commands": [
+        "Punch"
+      ],
+      "default_key": "J",
+      "check": true
+    },
+    "circle": {
+      "action": "Grab / Throw / Action",
+      "commands": [
+        "Action",
+        "Grab",
+        "Throw"
+      ],
+      "default_key": "K",
+      "check": true
+    },
+    "triangle": {
+      "action": "Incredi-Action/Move",
+      "commands": [
+        "IncrediAction"
+      ],
+      "default_key": "L",
+      "check": true
+    },
+    "l1": {
+      "action": "First-person camera view",
+      "commands": [
+        "FirstPersonView"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Crouch / Roll / Stretchy Punch / Grapple",
+      "commands": [
+        "Crouch",
+        "Grapple",
+        "Swing"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l2": {
+      "action": "Center camera",
+      "commands": [
+        "CenterCamera"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "options": {
+      "action": "Start game / Pause menu",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

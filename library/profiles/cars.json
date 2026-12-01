@@ -1,0 +1,120 @@
+{
+  "id": "cars",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Cars",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "Cars.exe"
+  ],
+  "steam_appid": "331160",
+  "wikidata": "Q613298",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "cars"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls mapped according to the PlayStation 2 and PC key configurations.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Cars/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "cross": {
+      "action": "Gas",
+      "commands": [
+        "Gas"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "E-brake",
+      "commands": [
+        "E-brake"
+      ],
+      "default_key": "C"
+    },
+    "triangle": {
+      "action": "Return to previous menu",
+      "commands": [
+        "Return to previous menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "circle": {
+      "action": "Brake",
+      "commands": [
+        "Brake"
+      ],
+      "default_key": "D"
+    },
+    "l1": {
+      "action": "Tilt",
+      "commands": [
+        "Tilt"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r1": {
+      "action": "Powerslide",
+      "commands": [
+        "Powerslide"
+      ],
+      "default_key": "S"
+    },
+    "r2": {
+      "action": "Boost",
+      "commands": [
+        "Boost"
+      ],
+      "default_key": "A"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Steer"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Steer"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Steer"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Steer"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

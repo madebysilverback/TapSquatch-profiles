@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-01T14:43:28Z",
- "count": 52,
+ "updated": "2026-12-01T18:55:18Z",
+ "count": 72,
  "profiles": [
   {
    "id": "ace_combat_zero_the_belkan_war",
@@ -54,6 +54,18 @@
    "updated": "2026-11-25"
   },
   {
+   "id": "cars",
+   "name": "Cars",
+   "file": "profiles/cars.json",
+   "sha256": "7fb3c95f596bac817b4f010590413a1e3ea69fa770e33dedb3e20225161387f5",
+   "exe": [
+    "Cars.exe"
+   ],
+   "steam_appid": "331160",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "chrono_trigger",
    "name": "Chrono Trigger",
    "file": "profiles/chrono_trigger.json",
@@ -64,6 +76,18 @@
    "steam_appid": "613830",
    "status": "made with AI",
    "updated": "2026-11-26"
+  },
+  {
+   "id": "croc_2",
+   "name": "Croc 2",
+   "file": "profiles/croc_2.json",
+   "sha256": "b63165503ae23130ec8704926ce5376481aa53bf1538f8d8f94a7271d23ff5a4",
+   "exe": [
+    "Croc2.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
   },
   {
    "id": "croc_legend_of_the_gobbos",
@@ -103,6 +127,30 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "dynasty_warriors_5",
+   "name": "Dynasty Warriors 5",
+   "file": "profiles/dynasty_warriors_5.json",
+   "sha256": "b7c3728256d60a5973caac795e0fc39c6cf02350022ec11fdba562c121d3c8f5",
+   "exe": [
+    "Dynasty Warriors 5.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "earthworm_jim_2",
+   "name": "Earthworm Jim 2",
+   "file": "profiles/earthworm_jim_2.json",
+   "sha256": "fa580fe9d871fba61adac83831c188629a805aaaf2f08a1353941298743b710b",
+   "exe": [
+    "runme.exe"
+   ],
+   "steam_appid": "38490",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "enter_the_matrix",
    "name": "Enter the Matrix",
    "file": "profiles/enter_the_matrix.json",
@@ -137,6 +185,31 @@
    "steam_appid": "39140",
    "status": "read from a public controls table",
    "updated": "2026-11-25"
+  },
+  {
+   "id": "forgotten_realms_demon_stone",
+   "name": "Forgotten Realms: Demon Stone",
+   "file": "profiles/forgotten_realms_demon_stone.json",
+   "sha256": "9fa4600b52e1065f033f8b608f545005c3da1643dbab61338d779e0bb3d1239b",
+   "exe": [
+    "DemonLaunch.exe",
+    "DemonStone.exe"
+   ],
+   "steam_appid": "3843530",
+   "status": "read from a public controls table",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "gex",
+   "name": "Gex",
+   "file": "profiles/gex.json",
+   "sha256": "e09bed68c836b0014b6b6c5e04e525cf48e06dd86564f6d0cdc14f95319bab40",
+   "exe": [
+    "gex.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
   },
   {
    "id": "ghostbusters_the_video_game",
@@ -332,12 +405,84 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "marvel_ultimate_alliance",
+   "name": "Marvel: Ultimate Alliance",
+   "file": "profiles/marvel_ultimate_alliance.json",
+   "sha256": "e8c7c09224489b771ae4b0950dfd558bc84ad0733be8b52315a7bb9218c083d6",
+   "exe": [
+    "Marvel.exe"
+   ],
+   "steam_appid": "433300",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "mega_man_legends",
+   "name": "Mega Man Legends",
+   "file": "profiles/mega_man_legends.json",
+   "sha256": "8eb95fd5229db663fef9f11d66703bc32839cfe94c65f6762c7bfbf117afdc72",
+   "exe": [
+    "Mega Man Legends.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "mega_man_x3",
+   "name": "Mega Man X3",
+   "file": "profiles/mega_man_x3.json",
+   "sha256": "e6288e4b80ed0f5c9d9d33c62e430096ffadf9b3e8f3024fa85ec56c0d8394ef",
+   "exe": [
+    "Mega Man X3.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "mega_man_x4",
    "name": "Mega Man X4",
    "file": "profiles/mega_man_x4.json",
    "sha256": "9befadcb49443da7b18b1a1be9c80c7e2edc2ce5ac92965553fa2cf6b0525315",
    "exe": [
     "MMX4.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "mega_man_x8",
+   "name": "Mega Man X8",
+   "file": "profiles/mega_man_x8.json",
+   "sha256": "98c71cf16e935e6093f4c5754b0308a68b88f2680ec5f49b9f7b853deb07b22b",
+   "exe": [
+    "mmx8.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "metal_slug_3",
+   "name": "Metal Slug 3",
+   "file": "profiles/metal_slug_3.json",
+   "sha256": "0ac522fc39671ca3ba195a28df32e8e110a72315ca23a65dd59bfcdf657e66bc",
+   "exe": [
+    "mslug3.exe"
+   ],
+   "steam_appid": "250180",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "metal_slug_5",
+   "name": "Metal Slug 5",
+   "file": "profiles/metal_slug_5.json",
+   "sha256": "abe63c1d66795b1cc954c72e2ee545a9fc151ea1e86a75df59b50f837d2d4746",
+   "exe": [
+    "mslug5.exe"
    ],
    "steam_appid": null,
    "status": "made with AI",
@@ -405,6 +550,18 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "railroad_tycoon_ii",
+   "name": "Railroad Tycoon II",
+   "file": "profiles/railroad_tycoon_ii.json",
+   "sha256": "fa61c33fe1ea7acccaa03a41e30dd2bb6a4f98ce7d9393d5973cedd94c81df0d",
+   "exe": [
+    "RT2_PLAT.EXE"
+   ],
+   "steam_appid": "7620",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "resident_evil_3_nemesis",
    "name": "Resident Evil 3: Nemesis",
    "file": "profiles/resident_evil_3_nemesis.json",
@@ -467,6 +624,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "spider_man_2",
+   "name": "Spider-Man 2",
+   "file": "profiles/spider_man_2.json",
+   "sha256": "ddb15c82600889de0741ba43c1ba171cedd92ddcbeae06c2df8c83ba6416e84b",
+   "exe": [
+    "spider-man2.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "spider_man_3",
    "name": "Spider-Man 3",
    "file": "profiles/spider_man_3.json",
@@ -515,6 +684,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "suikoden",
+   "name": "Suikoden",
+   "file": "profiles/suikoden.json",
+   "sha256": "6675725552837f5d209babe0cf39c06555eac59d62c80c7b8fa30a6bb76ef175",
+   "exe": [
+    "Suikoden.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "tales_of_symphonia",
    "name": "Tales of Symphonia",
    "file": "profiles/tales_of_symphonia.json",
@@ -523,6 +704,30 @@
     "TOS.exe"
    ],
    "steam_appid": "372360",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "the_amazing_spider_man",
+   "name": "The Amazing Spider-Man",
+   "file": "profiles/the_amazing_spider_man.json",
+   "sha256": "cbbfce61c8c495b388202a9b5d915eb742ec014b062c0697612d64d44ea5cf50",
+   "exe": [
+    "ASMLauncher.exe"
+   ],
+   "steam_appid": "212580",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "the_incredibles",
+   "name": "The Incredibles",
+   "file": "profiles/the_incredibles.json",
+   "sha256": "96b4479bfac2b41ad8f5ef2b856fbbc8e425014309a6469aed06fc061cf7f2c4",
+   "exe": [
+    "TheIncredibles.exe"
+   ],
+   "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
   },
@@ -625,12 +830,48 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "wall_e",
+   "name": "WALL-E",
+   "file": "profiles/wall_e.json",
+   "sha256": "33a12dd4732f2b42ce3c3376e5c9be9035d5e57c04cafc4b3bd921365da93eff",
+   "exe": [
+    "WALL-E.exe"
+   ],
+   "steam_appid": "331750",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "warriors_orochi",
    "name": "Warriors Orochi",
    "file": "profiles/warriors_orochi.json",
    "sha256": "368d76fa0d7462fc48f687fc98d42037d69c94a87717f81e3b8379e582c5822a",
    "exe": [
     "WarriorsOrochi.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "x_men_legends_ii_rise_of_apocalypse",
+   "name": "X-Men Legends II: Rise of Apocalypse",
+   "file": "profiles/x_men_legends_ii_rise_of_apocalypse.json",
+   "sha256": "afbb234497cb8476b6abb3ba258f40f98046e5fc6e81c76565c253991fbf936e",
+   "exe": [
+    "xmen2.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "x_men_origins_wolverine",
+   "name": "X-Men Origins: Wolverine",
+   "file": "profiles/x_men_origins_wolverine.json",
+   "sha256": "78c917163774e06144a1d9d9b6b6e0b6657b5ce73d87a18345f7078cc4f52015",
+   "exe": [
+    "Wolverine.exe"
    ],
    "steam_appid": null,
    "status": "made with AI",

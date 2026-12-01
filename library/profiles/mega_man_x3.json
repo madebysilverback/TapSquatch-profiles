@@ -1,0 +1,118 @@
+{
+  "id": "mega_man_x3",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Mega Man X3",
+  "playstation_version": "PS1",
+  "exe": [
+    "Mega Man X3.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q2744116",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "mega",
+      "man"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Mapped controls according to the PS1 version layout.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Mega_Man_X3/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "square": {
+      "action": "Fire",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "Z"
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "X"
+    },
+    "circle": {
+      "action": "Dash",
+      "commands": [
+        "Dash"
+      ],
+      "default_key": "C"
+    },
+    "l1": {
+      "action": "Cycle weapons left",
+      "commands": [
+        "Cycle weapons"
+      ],
+      "default_key": "S"
+    },
+    "r1": {
+      "action": "Cycle weapons right",
+      "commands": [
+        "Cycle weapons"
+      ],
+      "default_key": "D"
+    },
+    "options": {
+      "action": "Start",
+      "commands": [
+        "Select menu items"
+      ],
+      "default_key": "A"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Climb ladder",
+      "Navigate menus"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Climb ladder",
+      "Navigate menus"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Move X/Zero",
+      "Navigate menus"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Move X/Zero",
+      "Navigate menus"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

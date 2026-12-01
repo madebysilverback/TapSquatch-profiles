@@ -1,0 +1,132 @@
+{
+  "id": "wall_e",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "WALL-E",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "WALL-E.exe"
+  ],
+  "steam_appid": "331750",
+  "wikidata": "Q1328166",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "wall"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Mapped using PlayStation 3 control scheme references.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/WALL-E/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Pick up or crush cube",
+      "commands": [
+        "PickUpOrCrushCube"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "square": {
+      "action": "Throw cube",
+      "commands": [
+        "ThrowCube"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "triangle": {
+      "action": "Cycle cubes",
+      "commands": [
+        "CycleCubes"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "r2": {
+      "action": "Fire laser",
+      "commands": [
+        "FireLaser"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Precision aiming mode",
+      "commands": [
+        "PrecisionAiming"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "l3": {
+      "action": "Precision aiming mode",
+      "commands": [
+        "PrecisionAiming"
+      ],
+      "default_key": "LALT",
+      "check": true
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "PauseMenu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

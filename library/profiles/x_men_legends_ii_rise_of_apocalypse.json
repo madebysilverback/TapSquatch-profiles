@@ -1,0 +1,151 @@
+{
+  "id": "x_men_legends_ii_rise_of_apocalypse",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "X-Men Legends II: Rise of Apocalypse",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "xmen2.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q134208",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "rise",
+      "apocalypse"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Mapped based on the PlayStation 2 control scheme.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/X-Men_Legends_II:_Rise_of_Apocalypse/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "cross": {
+      "action": "Punch",
+      "commands": [
+        "Punch"
+      ],
+      "default_key": "A"
+    },
+    "circle": {
+      "action": "Smash",
+      "commands": [
+        "Smash"
+      ],
+      "default_key": "B"
+    },
+    "square": {
+      "action": "Use / Pick Up / Throw",
+      "commands": [
+        "Use",
+        "Pick Up",
+        "Throw"
+      ],
+      "default_key": "X"
+    },
+    "triangle": {
+      "action": "Jump / Special",
+      "commands": [
+        "Jump",
+        "Special"
+      ],
+      "default_key": "Y"
+    },
+    "l1": {
+      "action": "Use health pack",
+      "commands": [
+        "Use health pack"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r1": {
+      "action": "Use energy pack",
+      "commands": [
+        "Use energy pack"
+      ],
+      "default_key": "RSHIFT",
+      "check": true
+    },
+    "l2": {
+      "action": "Call allies",
+      "commands": [
+        "Call allies"
+      ],
+      "default_key": "LALT",
+      "check": true
+    },
+    "r2": {
+      "action": "Superpower selector",
+      "commands": [
+        "Superpower selector"
+      ],
+      "default_key": "RALT",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "create": {
+      "action": "Team information",
+      "commands": [
+        "Team information"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move character up"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move character down"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move character left"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move character right"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

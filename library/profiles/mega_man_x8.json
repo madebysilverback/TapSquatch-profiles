@@ -1,0 +1,145 @@
+{
+  "id": "mega_man_x8",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Mega Man X8",
+  "playstation_version": "PS2",
+  "exe": [
+    "mmx8.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q2467881",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "mega",
+      "man"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Key bindings are estimated since native PC settings files were not found.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Mega_Man_X8/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "square": {
+      "action": "Fire / Attack",
+      "commands": [
+        "Fire",
+        "Attack"
+      ],
+      "default_key": "J",
+      "check": true
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "K",
+      "check": true
+    },
+    "circle": {
+      "action": "Dash",
+      "commands": [
+        "Dash"
+      ],
+      "default_key": "L",
+      "check": true
+    },
+    "triangle": {
+      "action": "Special Weapon / Technique",
+      "commands": [
+        "SpecialWeapon"
+      ],
+      "default_key": "I",
+      "check": true
+    },
+    "l1": {
+      "action": "Switch Weapon Left",
+      "commands": [
+        "PrevWeapon"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Switch Weapon Right",
+      "commands": [
+        "NextWeapon"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l2": {
+      "action": "Change Characters / Tag Assist",
+      "commands": [
+        "ChangeCharacter"
+      ],
+      "default_key": "U",
+      "check": true
+    },
+    "r2": {
+      "action": "Double Attack",
+      "commands": [
+        "DoubleAttack"
+      ],
+      "default_key": "O",
+      "check": true
+    },
+    "options": {
+      "action": "Menu",
+      "commands": [
+        "Menu"
+      ],
+      "default_key": "ENTER",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
