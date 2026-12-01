@@ -1,0 +1,131 @@
+{
+  "id": "shrek_superslam",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Shrek SuperSlam",
+  "playstation_version": "PS2",
+  "exe": [
+    "Shrek.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q3959803",
+  "overlay_button": "ps",
+  "config_hints": [
+    "Shrek SuperSlam\\config.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "shrek",
+      "superslam"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Xidi can be used to restore controller haptic feedback and hotplugging support on Windows.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Shrek_SuperSlam/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Shrek_SuperSlam"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "square": {
+      "action": "Fast Attack",
+      "commands": [
+        "FastAttack"
+      ],
+      "default_key": "J",
+      "check": true
+    },
+    "triangle": {
+      "action": "Strong Attack / Slam Attack",
+      "commands": [
+        "StrongAttack"
+      ],
+      "default_key": "K",
+      "check": true
+    },
+    "circle": {
+      "action": "Grab/Throw",
+      "commands": [
+        "Grab"
+      ],
+      "default_key": "L",
+      "check": true
+    },
+    "l1": {
+      "action": "Equip/Un-equip Weapon",
+      "commands": [
+        "Weapon"
+      ],
+      "default_key": "U",
+      "check": true
+    },
+    "r1": {
+      "action": "Block/Deflect",
+      "commands": [
+        "Block"
+      ],
+      "default_key": "I",
+      "check": true
+    },
+    "options": {
+      "action": "Pause Game Menu",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

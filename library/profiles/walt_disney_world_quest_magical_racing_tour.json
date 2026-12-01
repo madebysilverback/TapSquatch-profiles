@@ -1,0 +1,145 @@
+{
+  "id": "walt_disney_world_quest_magical_racing_tour",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Walt Disney World Quest: Magical Racing Tour",
+  "playstation_version": "PS1",
+  "exe": [
+    "WDWRacing.exe",
+    "disney.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q7963953",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%windir%\\disney.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "racing",
+      "tour"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure WDW-Overdrive is used for full controller support and analog triggers.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Walt_Disney_World_Quest:_Magical_Racing_Tour/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Walt_Disney_World_Quest:_Magical_Racing_Tour"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Accelerate",
+      "commands": [
+        "Accelerate"
+      ],
+      "default_key": "UP"
+    },
+    "square": {
+      "action": "Brake",
+      "commands": [
+        "Brake"
+      ],
+      "default_key": "DOWN"
+    },
+    "triangle": {
+      "action": "Cycle cameras",
+      "commands": [
+        "Cycle cameras"
+      ],
+      "default_key": "C"
+    },
+    "circle": {
+      "action": "Horn",
+      "commands": [
+        "Horn"
+      ],
+      "default_key": "H"
+    },
+    "l1": {
+      "action": "Use power-up",
+      "commands": [
+        "Use power-up"
+      ],
+      "default_key": "SPACE"
+    },
+    "r1": {
+      "action": "Hop / Power slide",
+      "commands": [
+        "Hop",
+        "Power slide"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l2": {
+      "action": "Toggle minimap/speedometer",
+      "commands": [
+        "Toggle minimap",
+        "Toggle speedometer"
+      ],
+      "default_key": "M"
+    },
+    "r2": {
+      "action": "Rear view",
+      "commands": [
+        "Rear view"
+      ],
+      "default_key": "R"
+    },
+    "options": {
+      "action": "Pause menu / Skip cutscenes",
+      "commands": [
+        "Pause menu",
+        "Skip cutscenes"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Highlight",
+      "Steer Up"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Reverse",
+      "Highlight",
+      "Steer Down"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Steer Left"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Steer Right"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

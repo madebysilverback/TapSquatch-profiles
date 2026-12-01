@@ -1,0 +1,158 @@
+{
+  "id": "ghost_in_the_shell",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Ghost in the Shell",
+  "playstation_version": "PS1",
+  "exe": [
+    "Ghost in the Shell.exe"
+  ],
+  "steam_appid": "589880",
+  "wikidata": "Q259804",
+  "overlay_button": "ps",
+  "config_hints": [
+    "Ghost in the Shell\\Data\\options.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "ghost",
+      "shell"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure you complete the tutorial before attempting to remap or configure controls in-game.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Ghost_in_the_Shell/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Ghost_in_the_Shell:_Stand_Alone_Complex_-_First_Assault_Online"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "dpad_up": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "RIGHT"
+    },
+    "l1": {
+      "action": "Slide left",
+      "commands": [
+        "Slide left"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l2": {
+      "action": "Slide left",
+      "commands": [
+        "Slide left"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "r1": {
+      "action": "Slide right",
+      "commands": [
+        "Slide right"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "r2": {
+      "action": "Slide right",
+      "commands": [
+        "Slide right"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "square": {
+      "action": "Shoot",
+      "commands": [
+        "Shoot"
+      ],
+      "default_key": "MOUSE_LEFT",
+      "check": true
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "circle": {
+      "action": "Grenade",
+      "commands": [
+        "Grenade"
+      ],
+      "default_key": "G",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

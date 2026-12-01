@@ -1,0 +1,161 @@
+{
+  "id": "transformers_revenge_of_the_fallen",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Transformers: Revenge of the Fallen",
+  "playstation_version": "PS3",
+  "exe": [
+    "Transformers2.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q2628010",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKEY_CURRENT_USER\\SOFTWARE\\Activision\\Transformers2\\Settings"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "revenge",
+      "fallen"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls are mapped from standard Xbox/PC layout equivalents for Transformers: Revenge of the Fallen.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Transformers:_Revenge_of_the_Fallen/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Transformers:_Revenge_of_the_Fallen"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump",
+        "Boost"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Melee Attack",
+      "commands": [
+        "Melee",
+        "Dash",
+        "Fire"
+      ],
+      "default_key": "F"
+    },
+    "circle": {
+      "action": "Interact / Climb",
+      "commands": [
+        "Interact",
+        "Climb",
+        "EvasiveManuevers"
+      ],
+      "default_key": "E"
+    },
+    "triangle": {
+      "action": "Use Special Ability",
+      "commands": [
+        "SpecialAbility"
+      ],
+      "default_key": "Q"
+    },
+    "l1": {
+      "action": "Enter Overdrive / Decrease Speed",
+      "commands": [
+        "Overdrive",
+        "DecreaseSpeed",
+        "Reverse"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r1": {
+      "action": "Enter Vehicle Mode / Fire",
+      "commands": [
+        "VehicleMode",
+        "Fire"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Enter Weapon Mode / Powerslide",
+      "commands": [
+        "WeaponMode",
+        "Powerslide"
+      ],
+      "default_key": "R"
+    },
+    "r2": {
+      "action": "Switch Ranged Weapon",
+      "commands": [
+        "SwitchWeapon"
+      ],
+      "default_key": "TAB"
+    },
+    "options": {
+      "action": "Pause / Options Menu",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "dpad_up": {
+      "action": "Cycle Camera Presets Up",
+      "commands": [
+        "CameraPresetUp"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Cycle Camera Presets Down",
+      "commands": [
+        "CameraPresetDown"
+      ],
+      "default_key": "DOWN"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

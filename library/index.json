@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-01T20:42:39Z",
- "count": 72,
+ "updated": "2026-12-01T23:30:57Z",
+ "count": 89,
  "profiles": [
   {
    "id": "ace_combat_zero_the_belkan_war",
@@ -25,6 +25,18 @@
     "Avatar.exe"
    ],
    "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "baldur_s_gate_dark_alliance",
+   "name": "Baldur's Gate: Dark Alliance",
+   "file": "profiles/baldur_s_gate_dark_alliance.json",
+   "sha256": "09f23a5288706693283a3f01256dbd40125b0dc41a8efd1b1c76ec9e6f5088a7",
+   "exe": [
+    "Baldur's Gate - Dark Alliance.exe"
+   ],
+   "steam_appid": "1695830",
    "status": "made with AI",
    "updated": "2026-12-01"
   },
@@ -62,6 +74,18 @@
     "Cars.exe"
    ],
    "steam_appid": "331160",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "catwoman",
+   "name": "Catwoman",
+   "file": "profiles/catwoman.json",
+   "sha256": "f57c9fe764f7f10b8de17b7aed9cc61fd7d4865e1cd15199ec634b3f6b7ec103",
+   "exe": [
+    "Catwoman.exe"
+   ],
+   "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
   },
@@ -212,6 +236,30 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "gex_enter_the_gecko",
+   "name": "Gex: Enter the Gecko",
+   "file": "profiles/gex_enter_the_gecko.json",
+   "sha256": "64dd2dd3314921bc6201ade209e2e99b2089ecaf9600b1507985b30b12d5c507",
+   "exe": [
+    "Gex2.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "ghost_in_the_shell",
+   "name": "Ghost in the Shell",
+   "file": "profiles/ghost_in_the_shell.json",
+   "sha256": "58d121c9cd7311d6ab4eca885592cf1fc5c2e1328f86e1ce4b01dbda36dddff2",
+   "exe": [
+    "Ghost in the Shell.exe"
+   ],
+   "steam_appid": "589880",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "ghostbusters_the_video_game",
    "name": "Ghostbusters: The Video Game",
    "file": "profiles/ghostbusters_the_video_game.json",
@@ -307,6 +355,18 @@
    "steam_appid": "6860",
    "status": "read from a public controls table",
    "updated": "2026-11-27"
+  },
+  {
+   "id": "hogs_of_war",
+   "name": "Hogs of War",
+   "file": "profiles/hogs_of_war.json",
+   "sha256": "41c363679c128b663df5d22d18f344a3f70fca736cb7c2154a1a6d18652ab53c",
+   "exe": [
+    "HOWMenu.exe"
+   ],
+   "steam_appid": "389900",
+   "status": "made with AI",
+   "updated": "2026-12-01"
   },
   {
    "id": "jurassic_park_operation_genesis",
@@ -405,6 +465,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "madagascar_escape_2_africa",
+   "name": "Madagascar: Escape 2 Africa",
+   "file": "profiles/madagascar_escape_2_africa.json",
+   "sha256": "49bd05d3b81010c2509e3913dfa33af9af826c4cd2b510b252af66ea3e465ea2",
+   "exe": [
+    "Madagascar2.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "marvel_ultimate_alliance",
    "name": "Marvel: Ultimate Alliance",
    "file": "profiles/marvel_ultimate_alliance.json",
@@ -423,6 +495,18 @@
    "sha256": "8eb95fd5229db663fef9f11d66703bc32839cfe94c65f6762c7bfbf117afdc72",
    "exe": [
     "Mega Man Legends.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "mega_man_legends_2",
+   "name": "Mega Man Legends 2",
+   "file": "profiles/mega_man_legends_2.json",
+   "sha256": "431be6a0d5f4a68e9d4be11c22089f8175660ff13d08b67be56646c069aaf905",
+   "exe": [
+    "dash2.exe"
    ],
    "steam_appid": null,
    "status": "made with AI",
@@ -525,6 +609,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "pandemonium",
+   "name": "Pandemonium!",
+   "file": "profiles/pandemonium.json",
+   "sha256": "6871632dcb881ca3f8598ca3ffb7ee486204005b3224ca56feb1fd4244711e84",
+   "exe": [
+    "Pandy3.exe"
+   ],
+   "steam_appid": "243020",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "prince_of_persia_the_two_thrones",
    "name": "Prince of Persia: The Two Thrones",
    "file": "profiles/prince_of_persia_the_two_thrones.json",
@@ -575,12 +671,36 @@
    "updated": "2026-11-26"
   },
   {
+   "id": "samurai_warriors_2",
+   "name": "Samurai Warriors 2",
+   "file": "profiles/samurai_warriors_2.json",
+   "sha256": "b2f753b04e5cbd38dc1d584f1bed15e20a7ac3a0ea04fa67a8a95d5dec1f7636",
+   "exe": [
+    "SW2.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "scarface_the_world_is_yours",
    "name": "Scarface: The World Is Yours",
    "file": "profiles/scarface_the_world_is_yours.json",
    "sha256": "43ae1085805a2dfd523400f1c218b0db18a1b12a3aeb97da080dd7f32ef3b8af",
    "exe": [
     "Scarface.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "shrek_superslam",
+   "name": "Shrek SuperSlam",
+   "file": "profiles/shrek_superslam.json",
+   "sha256": "07dde4e29d81b564fe4500644f7d4c263312e63f7612b76f2ac1d00a8af02f16",
+   "exe": [
+    "Shrek.exe"
    ],
    "steam_appid": null,
    "status": "made with AI",
@@ -684,6 +804,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "star_wars_starfighter",
+   "name": "Star Wars: Starfighter",
+   "file": "profiles/star_wars_starfighter.json",
+   "sha256": "989b1d6a6adb5bb9bf74689235c57fd3512bf2813dcd9d81a23a7f036d0dcb8c",
+   "exe": [
+    "Starfighter.exe"
+   ],
+   "steam_appid": "32350",
+   "status": "read from a public controls table",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "suikoden",
    "name": "Suikoden",
    "file": "profiles/suikoden.json",
@@ -708,6 +840,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "tempest_2000",
+   "name": "Tempest 2000",
+   "file": "profiles/tempest_2000.json",
+   "sha256": "465c28c82290f59633524e57a0745229efd8a969b552e4d89005db917ff8ddda",
+   "exe": [
+    "t2000.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "the_amazing_spider_man",
    "name": "The Amazing Spider-Man",
    "file": "profiles/the_amazing_spider_man.json",
@@ -726,6 +870,18 @@
    "sha256": "96b4479bfac2b41ad8f5ef2b856fbbc8e425014309a6469aed06fc061cf7f2c4",
    "exe": [
     "TheIncredibles.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "the_spongebob_squarepants_movie",
+   "name": "The SpongeBob SquarePants Movie",
+   "file": "profiles/the_spongebob_squarepants_movie.json",
+   "sha256": "1c50862e812a081f642b05c303e47d3a62510bdd6a55e4c1e9e7f2f51f59818b",
+   "exe": [
+    "SpongeBob 4.exe"
    ],
    "steam_appid": null,
    "status": "made with AI",
@@ -806,6 +962,30 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "transformers_revenge_of_the_fallen",
+   "name": "Transformers: Revenge of the Fallen",
+   "file": "profiles/transformers_revenge_of_the_fallen.json",
+   "sha256": "2af14a3e7435ec3d633fec7378db309f506def6837aeb8d427cce34e9f87fa48",
+   "exe": [
+    "Transformers2.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "ty_the_tasmanian_tiger",
+   "name": "Ty the Tasmanian Tiger",
+   "file": "profiles/ty_the_tasmanian_tiger.json",
+   "sha256": "4bd83a6eb8a67a023fb748cde717b2d50ca0cceb80cbf5fd44104185461939c2",
+   "exe": [
+    "TY.exe"
+   ],
+   "steam_appid": "411960",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "ultimate_spider_man",
    "name": "Ultimate Spider-Man",
    "file": "profiles/ultimate_spider_man.json",
@@ -830,6 +1010,18 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "up",
+   "name": "Up",
+   "file": "profiles/up.json",
+   "sha256": "ed01c6b0aba1b887fe24fc157e0f4ff15725d870998b04674503a6ab154b0569",
+   "exe": [
+    "Up.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "wall_e",
    "name": "WALL-E",
    "file": "profiles/wall_e.json",
@@ -838,6 +1030,19 @@
     "WALL-E.exe"
    ],
    "steam_appid": "331750",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "walt_disney_world_quest_magical_racing_tour",
+   "name": "Walt Disney World Quest: Magical Racing Tour",
+   "file": "profiles/walt_disney_world_quest_magical_racing_tour.json",
+   "sha256": "cb46a137d87863ebcd983438a4657eb4cf3b542e8e88c4a037ed770f189d1585",
+   "exe": [
+    "WDWRacing.exe",
+    "disney.exe"
+   ],
+   "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
   },

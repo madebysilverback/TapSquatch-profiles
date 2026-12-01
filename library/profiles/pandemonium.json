@@ -1,0 +1,129 @@
+{
+  "id": "pandemonium",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Pandemonium!",
+  "playstation_version": "PS1",
+  "exe": [
+    "Pandy3.exe"
+  ],
+  "steam_appid": "243020",
+  "wikidata": "Q427198",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKEY_CURRENT_USER\\SOFTWARE\\Crystal Dynamics\\Pandemonium"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "pandemonium"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls can be remapped in the game settings.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Pandemonium!/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Pandemonium!"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "dpad_left": {
+      "action": "Run to the left",
+      "commands": [
+        "Left"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Run to the right",
+      "commands": [
+        "Right"
+      ],
+      "default_key": "RIGHT"
+    },
+    "dpad_up": {
+      "action": "Fly while in Dragon form",
+      "commands": [
+        "Up"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Duck",
+      "commands": [
+        "Down"
+      ],
+      "default_key": "DOWN"
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Use a weapon",
+      "commands": [
+        "Use"
+      ],
+      "default_key": "S"
+    },
+    "circle": {
+      "action": "Special action",
+      "commands": [
+        "Special"
+      ],
+      "default_key": "C"
+    },
+    "triangle": {
+      "action": "Exit from submenus",
+      "commands": [
+        "Exit"
+      ],
+      "default_key": "T"
+    },
+    "options": {
+      "action": "Pause/resume gameplay",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ENTER"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

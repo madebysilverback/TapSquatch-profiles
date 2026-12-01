@@ -1,0 +1,137 @@
+{
+  "id": "ty_the_tasmanian_tiger",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Ty the Tasmanian Tiger",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "TY.exe"
+  ],
+  "steam_appid": "411960",
+  "wikidata": "Q2645302",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Ty the Tasmanian Tiger\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "tasmanian",
+      "tiger"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller presets align with default keybindings for optimal mapping.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Ty_the_Tasmanian_Tiger/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/TY_the_Tasmanian_Tiger"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump",
+        "Underwater swim",
+        "Advance dialogue"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Bite",
+      "commands": [
+        "Bite",
+        "Super Powered Charge Bite",
+        "Dive",
+        "Running dive"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "square": {
+      "action": "Throw 'rang",
+      "commands": [
+        "Throw 'rang",
+        "Throw Aquarang"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "triangle": {
+      "action": "Action / Skip dialogue",
+      "commands": [
+        "Action / Skip dialogue"
+      ],
+      "default_key": "R"
+    },
+    "l2": {
+      "action": "TY's View",
+      "commands": [
+        "TY's View"
+      ],
+      "default_key": "MOUSE_MIDDLE"
+    },
+    "r2": {
+      "action": "Lock on enemy",
+      "commands": [
+        "Lock on enemy"
+      ],
+      "default_key": "F2"
+    },
+    "r1": {
+      "action": "Zoom camera in/out",
+      "commands": [
+        "Zoom camera in/out"
+      ],
+      "default_key": "LCTRL"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

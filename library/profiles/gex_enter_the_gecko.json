@@ -1,0 +1,147 @@
+{
+  "id": "gex_enter_the_gecko",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Gex: Enter the Gecko",
+  "playstation_version": "PS1",
+  "exe": [
+    "Gex2.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q1143139",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKEY_LOCAL_MACHINE\\SOFTWARE\\Crystal Dynamics\\Gex2"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "enter",
+      "gecko"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. PC key defaults are guessed as specific Windows controls are not documented.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Gex:_Enter_the_Gecko/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Gex:_Enter_the_Gecko"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "square": {
+      "action": "Tailwhip",
+      "commands": [
+        "Tailwhip"
+      ],
+      "default_key": "S",
+      "check": true
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "X",
+      "check": true
+    },
+    "circle": {
+      "action": "Eat Bug",
+      "commands": [
+        "Eat Bug"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "triangle": {
+      "action": "Camera zoom",
+      "commands": [
+        "Camera zoom"
+      ],
+      "default_key": "T",
+      "check": true
+    },
+    "l1": {
+      "action": "Rotate camera to the LEFT",
+      "commands": [
+        "Rotate left"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Rotate camera to the RIGHT",
+      "commands": [
+        "Rotate right"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l2": {
+      "action": "Duck",
+      "commands": [
+        "Duck"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r2": {
+      "action": "Duck",
+      "commands": [
+        "Duck"
+      ],
+      "default_key": "LCTRL",
+      "check": true
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "RunForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "RunBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "RunLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "RunRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

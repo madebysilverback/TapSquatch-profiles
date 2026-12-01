@@ -1,0 +1,195 @@
+{
+  "id": "baldur_s_gate_dark_alliance",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Baldur's Gate: Dark Alliance",
+  "playstation_version": "PS2",
+  "exe": [
+    "Baldur's Gate - Dark Alliance.exe"
+  ],
+  "steam_appid": "1695830",
+  "wikidata": "Q804851",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\Baldur's Gate - Dark Alliance\\savedata\\bgda.cfg"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "dark",
+      "alliance"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls map the classic PS2 layout to PC keyboard equivalents.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Baldur's_Gate:_Dark_Alliance/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Baldur's_Gate:_Dark_Alliance"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Punch or use equipped weapon",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "MOUSE_LEFT",
+      "check": true
+    },
+    "circle": {
+      "action": "Perform or cast the selected feat or spe",
+      "commands": [
+        "Cast"
+      ],
+      "default_key": "MOUSE_RIGHT",
+      "check": true
+    },
+    "square": {
+      "action": "Use, grab, talk, or open",
+      "commands": [
+        "Use"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "triangle": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "l1": {
+      "action": "Block/Parry",
+      "commands": [
+        "Block"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r1": {
+      "action": "Toggle between one of three Automap disp",
+      "commands": [
+        "Map"
+      ],
+      "default_key": "M",
+      "check": true
+    },
+    "l2": {
+      "action": "Drink a rejuvenation potion",
+      "commands": [
+        "RejuvenationPotion"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "r2": {
+      "action": "Drink a health potion",
+      "commands": [
+        "HealthPotion"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r3": {
+      "action": "Reset the camera position",
+      "commands": [
+        "ResetCamera"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "options": {
+      "action": "Pause the game and display the pause men",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "create": {
+      "action": "Pause the game and display the inventory",
+      "commands": [
+        "Inventory"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Scroll through available spells and feat",
+      "commands": [
+        "ScrollUp"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Scroll through available spells and feat",
+      "commands": [
+        "ScrollDown"
+      ],
+      "default_key": "DOWN",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Toggle between melee and missile weapon ",
+      "commands": [
+        "ToggleWeapon"
+      ],
+      "default_key": "LEFT",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Toggle between melee and missile weapon ",
+      "commands": [
+        "ToggleWeapon"
+      ],
+      "default_key": "RIGHT",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
