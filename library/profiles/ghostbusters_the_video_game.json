@@ -1,0 +1,172 @@
+{
+  "id": "ghostbusters_the_video_game",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Ghostbusters: The Video Game",
+  "playstation_version": "PS3",
+  "exe": [
+    "ghost_w32.exe"
+  ],
+  "steam_appid": "9870",
+  "wikidata": "Q1514853",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\GHOSTBUSTERS (tm)"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "ghostbusters",
+      "video"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Mapped to match the classic PlayStation layout for Ghostbusters: The Video Game.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Ghostbusters:_The_Video_Game/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Ghostbusters:_The_Video_Game"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "r2": {
+      "action": "Primary Fire",
+      "commands": [
+        "Primary Fire"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Secondary Fire/Slam",
+      "commands": [
+        "Secondary Fire",
+        "Slam"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "dpad_up": {
+      "action": "Select Proton Pack",
+      "commands": [
+        "Select Proton Pack"
+      ],
+      "default_key": "1"
+    },
+    "dpad_left": {
+      "action": "Select Dark Matter Generator",
+      "commands": [
+        "Select Dark Matter Generator"
+      ],
+      "default_key": "2"
+    },
+    "dpad_down": {
+      "action": "Select Plasm Distribution System",
+      "commands": [
+        "Select Plasm Distribution System"
+      ],
+      "default_key": "3"
+    },
+    "dpad_right": {
+      "action": "Select Composite Particle System",
+      "commands": [
+        "Select Composite Particle System"
+      ],
+      "default_key": "4"
+    },
+    "r1": {
+      "action": "Vent Proton Pack",
+      "commands": [
+        "Vent Proton Pack"
+      ],
+      "default_key": "R"
+    },
+    "l1": {
+      "action": "Toggle Capture Stream",
+      "commands": [
+        "Toggle Capture Stream"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "cross": {
+      "action": "Interact/Retrieve Ghost Trap/Revive Team",
+      "commands": [
+        "Interact",
+        "Retrieve Ghost Trap",
+        "Revive Teammate"
+      ],
+      "default_key": "E"
+    },
+    "circle": {
+      "action": "Jump/Evade/Sprint",
+      "commands": [
+        "Jump",
+        "Evade",
+        "Sprint"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Throw Ghost Trap",
+      "commands": [
+        "Throw Ghost Trap"
+      ],
+      "default_key": "F"
+    },
+    "triangle": {
+      "action": "Toggle PKE Meter/Paragoggles",
+      "commands": [
+        "Toggle PKE Meter",
+        "Paragoggles"
+      ],
+      "default_key": "X"
+    },
+    "options": {
+      "action": "Pause Menu",
+      "commands": [
+        "Pause Menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Character movement"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Character movement"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Character movement"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Character movement"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "warriors_orochi",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Warriors Orochi",
+  "playstation_version": "PS2",
+  "exe": [
+    "WarriorsOrochi.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q1087832",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\KOEI\\Warriors Orochi\\*.dat"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "warriors",
+      "orochi"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls mapped from the PS2 and Windows PC layout configurations.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Warriors_Orochi/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Warriors_Orochi"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "square": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "J"
+    },
+    "triangle": {
+      "action": "Charge",
+      "commands": [
+        "Charge"
+      ],
+      "default_key": "I"
+    },
+    "circle": {
+      "action": "Musou",
+      "commands": [
+        "Musou"
+      ],
+      "default_key": "L"
+    },
+    "cross": {
+      "action": "Jump, Mount/Dismount",
+      "commands": [
+        "Jump",
+        "Mount/Dismount"
+      ],
+      "default_key": "M"
+    },
+    "l1": {
+      "action": "Guard/Shift",
+      "commands": [
+        "Guard",
+        "Shift"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r1": {
+      "action": "Special Attack",
+      "commands": [
+        "Special Attack"
+      ],
+      "default_key": "O"
+    },
+    "l2": {
+      "action": "Switch Character",
+      "commands": [
+        "Switch Character"
+      ],
+      "default_key": "COMMA"
+    },
+    "r2": {
+      "action": "Switch Character",
+      "commands": [
+        "Switch Character"
+      ],
+      "default_key": "PERIOD"
+    },
+    "r3": {
+      "action": "Map",
+      "commands": [
+        "Map"
+      ],
+      "default_key": "N"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "id": "tom_clancy_s_ghost_recon_future_soldier",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Tom Clancy's Ghost Recon: Future Soldier",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "Future Soldier.exe"
+  ],
+  "steam_appid": "212630",
+  "wikidata": "Q2313070",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Ubisoft\\Tom Clancy's Ghost Recon Future Soldier"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "future",
+      "soldier"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tapsquatch maps your DualSense to match the PlayStation console layout of Ghost Recon: Future Soldier.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Tom_Clancy's_Ghost_Recon:_Future_Soldier/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Ghost_Recon:_Future_Soldier"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "r1": {
+      "action": "Fire Weapon",
+      "commands": [
+        "Fire Weapon"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "cross": {
+      "action": "Take Cover",
+      "commands": [
+        "Take Cover",
+        "Sprint"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch",
+        "Go Prone"
+      ],
+      "default_key": "LCTRL"
+    },
+    "l1": {
+      "action": "Aim",
+      "commands": [
+        "Aim"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r3": {
+      "action": "Aim Down Sights",
+      "commands": [
+        "Aim Down Sights"
+      ],
+      "default_key": "CAPSLOCK",
+      "check": true
+    },
+    "triangle": {
+      "action": "Switch Weapons",
+      "commands": [
+        "Switch Weapons"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l3": {
+      "action": "Swap Shoulder View",
+      "commands": [
+        "Swap Shoulder View"
+      ],
+      "default_key": "V",
+      "check": true
+    },
+    "r2": {
+      "action": "Placement Marker",
+      "commands": [
+        "Placement Marker"
+      ],
+      "default_key": "G",
+      "check": true
+    },
+    "l2": {
+      "action": "Use Equipment",
+      "commands": [
+        "Use Equipment"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Activate Under-barrel attachment",
+      "commands": [
+        "Activate Under-barrel attachment"
+      ],
+      "default_key": "X",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Call for Help",
+      "commands": [
+        "Call for Help"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "square": {
+      "action": "Reload / Melee Kill / Interact",
+      "commands": [
+        "Reload",
+        "Interact"
+      ],
+      "default_key": "R"
+    },
+    "options": {
+      "action": "Menu",
+      "commands": [
+        "Menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Movement"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Movement"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Movement"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Movement"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,8 +1,46 @@
 {
  "version": 1,
- "updated": "2026-12-01T09:07:42Z",
- "count": 17,
+ "updated": "2026-12-01T14:18:17Z",
+ "count": 52,
  "profiles": [
+  {
+   "id": "ace_combat_zero_the_belkan_war",
+   "name": "Ace Combat Zero: The Belkan War",
+   "file": "profiles/ace_combat_zero_the_belkan_war.json",
+   "sha256": "8d7f847aa4a2c5b7078ef7de18274919b39402ffd62c380569ff69b56f975182",
+   "exe": [
+    "acz.exe",
+    "aczTest.exe"
+   ],
+   "steam_appid": "5370600",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "avatar_the_last_airbender",
+   "name": "Avatar: The Last Airbender",
+   "file": "profiles/avatar_the_last_airbender.json",
+   "sha256": "4b20a30edf9894edf4a861d7e89903a1a8996ec0c9c4014b18df242709c6db63",
+   "exe": [
+    "Avatar.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "beyond_good_evil",
+   "name": "Beyond Good & Evil",
+   "file": "profiles/beyond_good_evil.json",
+   "sha256": "6e5259330186dbc692912f1bf97d3e004375bd160f79ed73eb1115ab12586b8d",
+   "exe": [
+    "BGE.exe",
+    "SettingsApplication.exe"
+   ],
+   "steam_appid": "15130",
+   "status": "read from a public controls table",
+   "updated": "2026-12-01"
+  },
   {
    "id": "bully",
    "name": "Bully",
@@ -28,6 +66,30 @@
    "updated": "2026-11-26"
   },
   {
+   "id": "croc_legend_of_the_gobbos",
+   "name": "Croc: Legend of the Gobbos",
+   "file": "profiles/croc_legend_of_the_gobbos.json",
+   "sha256": "8a3762fee913224eae340de911caace6a70e7f198f9c6c4ba8ae8a5ff49a1192",
+   "exe": [
+    "Croc.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "disgaea_hour_of_darkness",
+   "name": "Disgaea: Hour of Darkness",
+   "file": "profiles/disgaea_hour_of_darkness.json",
+   "sha256": "b64fc2995ea7aac917fe1ab71120fa00da7bb1b82436f87beeea67995d0569b3",
+   "exe": [
+    "Disgaea.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "duke_nukem_3d",
    "name": "Duke Nukem 3D",
    "file": "profiles/duke_nukem_3d.json",
@@ -39,6 +101,18 @@
    "steam_appid": "225140",
    "status": "made with AI",
    "updated": "2026-11-27"
+  },
+  {
+   "id": "enter_the_matrix",
+   "name": "Enter the Matrix",
+   "file": "profiles/enter_the_matrix.json",
+   "sha256": "e0b110ae624c151409cbbf2a6a7269f88ef5a0b2528bba207cce44201aa3e567",
+   "exe": [
+    "Matrix.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
   },
   {
    "id": "final_fantasy_iv",
@@ -63,6 +137,18 @@
    "steam_appid": "39140",
    "status": "read from a public controls table",
    "updated": "2026-11-25"
+  },
+  {
+   "id": "ghostbusters_the_video_game",
+   "name": "Ghostbusters: The Video Game",
+   "file": "profiles/ghostbusters_the_video_game.json",
+   "sha256": "228872f34297af00a786cd36fc73fa39ef62cb69cc91083efbc66b38f04eb358",
+   "exe": [
+    "ghost_w32.exe"
+   ],
+   "steam_appid": "9870",
+   "status": "made with AI",
+   "updated": "2026-12-01"
   },
   {
    "id": "grand_theft_auto_2",
@@ -113,6 +199,30 @@
    "updated": "2026-11-24"
   },
   {
+   "id": "guitar_hero_iii_legends_of_rock",
+   "name": "Guitar Hero III: Legends of Rock",
+   "file": "profiles/guitar_hero_iii_legends_of_rock.json",
+   "sha256": "cb3a0b54f2dd9e744a69b1965ee25b622624d6b051afeaf44b6301a869d983be",
+   "exe": [
+    "GuitarHeroIII.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "guitar_hero_world_tour",
+   "name": "Guitar Hero World Tour",
+   "file": "profiles/guitar_hero_world_tour.json",
+   "sha256": "d89a6fbe3a8bbce1a29f44c79a9969c41f21ea6b226dc50435ceb38be426b827",
+   "exe": [
+    "GuitarHero.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "hitman_blood_money",
    "name": "Hitman: Blood Money",
    "file": "profiles/hitman_blood_money.json",
@@ -124,6 +234,150 @@
    "steam_appid": "6860",
    "status": "read from a public controls table",
    "updated": "2026-11-27"
+  },
+  {
+   "id": "jurassic_park_operation_genesis",
+   "name": "Jurassic Park: Operation Genesis",
+   "file": "profiles/jurassic_park_operation_genesis.json",
+   "sha256": "8abf98c9cb95db16636f6a1159998d3f5ea66b4044647e222cfc15f4339dc1f0",
+   "exe": [
+    "jpog.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "legacy_of_kain_soul_reaver",
+   "name": "Legacy of Kain: Soul Reaver",
+   "file": "profiles/legacy_of_kain_soul_reaver.json",
+   "sha256": "8d5127b816b3132fa3f72f2cc8c988ad96afe2211388163fe5535c5a2c51335b",
+   "exe": [
+    "kain2.exe"
+   ],
+   "steam_appid": "224920",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "lego_batman_the_videogame",
+   "name": "Lego Batman: The Videogame",
+   "file": "profiles/lego_batman_the_videogame.json",
+   "sha256": "45a2261898354e933f73233ed5dccfef5bc29f4afe9ce0aece63f665049c176e",
+   "exe": [
+    "LEGOBatman.exe"
+   ],
+   "steam_appid": "21000",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "lego_indiana_jones_the_original_adventures",
+   "name": "Lego Indiana Jones: The Original Adventures",
+   "file": "profiles/lego_indiana_jones_the_original_adventures.json",
+   "sha256": "e5114814d66134bfcd6bd0de0af6883a68958f8b85d96adda80cd7a1c6abf0f0",
+   "exe": [
+    "LEGOIndy.exe"
+   ],
+   "steam_appid": "32330",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "lego_marvel_super_heroes",
+   "name": "Lego Marvel Super Heroes",
+   "file": "profiles/lego_marvel_super_heroes.json",
+   "sha256": "f1e3d32d0c5e02d0f0fae7a4449be33d7176d721da68d5734255942e0e24a6f2",
+   "exe": [
+    "LEGOMarvel.exe"
+   ],
+   "steam_appid": "249130",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "lego_racers",
+   "name": "Lego Racers",
+   "file": "profiles/lego_racers.json",
+   "sha256": "ac9254b14ff465ffe652ebd5cbe62fab4f6af7f7b23bc7ef9fd73365b88fe088",
+   "exe": [
+    "Lego.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "lego_star_wars_ii_the_original_trilogy",
+   "name": "Lego Star Wars II: The Original Trilogy",
+   "file": "profiles/lego_star_wars_ii_the_original_trilogy.json",
+   "sha256": "f208e9006cf7571ccb8be51bda8334e53484435d6fcddd06fc41e13da08a95cc",
+   "exe": [
+    "LEGOStarWarsII.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "madagascar",
+   "name": "Madagascar",
+   "file": "profiles/madagascar.json",
+   "sha256": "90c1a2318896ccf844d3a5aa2fa6bc786af4f485c8cf6e0a424adcd5e95f87ef",
+   "exe": [
+    "Madagascar.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "mega_man_x4",
+   "name": "Mega Man X4",
+   "file": "profiles/mega_man_x4.json",
+   "sha256": "9befadcb49443da7b18b1a1be9c80c7e2edc2ce5ac92965553fa2cf6b0525315",
+   "exe": [
+    "MMX4.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "nights_into_dreams",
+   "name": "Nights into Dreams",
+   "file": "profiles/nights_into_dreams.json",
+   "sha256": "24a053c42d7222aadef1aacd645e0290833cdc9a9f69dd419c6432bfa9467c48",
+   "exe": [
+    "Launcher.exe"
+   ],
+   "steam_appid": "219950",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "oddworld_abe_s_oddysee",
+   "name": "Oddworld: Abe's Oddysee",
+   "file": "profiles/oddworld_abe_s_oddysee.json",
+   "sha256": "ba7b7216289ce965fc73ace75d1682aef26afa84b6f2284a4cc958a1a3013580",
+   "exe": [
+    "AbeWin.exe"
+   ],
+   "steam_appid": "15700",
+   "status": "read from a public controls table",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "oni",
+   "name": "Oni",
+   "file": "profiles/oni.json",
+   "sha256": "b87a966617253c19d5598ef14cc6bef7a48c093cfa37f46da0d2b7e9836cfb14",
+   "exe": [
+    "oni.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
   },
   {
    "id": "prince_of_persia_the_two_thrones",
@@ -164,6 +418,18 @@
    "updated": "2026-11-26"
   },
   {
+   "id": "scarface_the_world_is_yours",
+   "name": "Scarface: The World Is Yours",
+   "file": "profiles/scarface_the_world_is_yours.json",
+   "sha256": "43ae1085805a2dfd523400f1c218b0db18a1b12a3aeb97da080dd7f32ef3b8af",
+   "exe": [
+    "Scarface.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "silent_hill_3",
    "name": "Silent Hill 3",
    "file": "profiles/silent_hill_3.json",
@@ -176,6 +442,55 @@
    "updated": "2026-11-28"
   },
   {
+   "id": "sonic_riders",
+   "name": "Sonic Riders",
+   "file": "profiles/sonic_riders.json",
+   "sha256": "f314e840b2f475746f31f0495c993b34615927a2db11289dc9249cfc2c902532",
+   "exe": [
+    "sonic_riders.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "sonic_sega_all_stars_racing",
+   "name": "Sonic & Sega All-Stars Racing",
+   "file": "profiles/sonic_sega_all_stars_racing.json",
+   "sha256": "ad9f182a9a1417b43196960ef0f7a239ac946f9198f0b2fb2005c62ee2fd7179",
+   "exe": [
+    "Config.exe",
+    "Sonic & SEGA All-Stars Racing.exe"
+   ],
+   "steam_appid": "34190",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "spider_man_3",
+   "name": "Spider-Man 3",
+   "file": "profiles/spider_man_3.json",
+   "sha256": "e39a17ed31a229dcade58bd45fcc91d4fbbf2cfac502be247b2dbd65c8cfb64d",
+   "exe": [
+    "Spider-Man 3.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "spider_man_shattered_dimensions",
+   "name": "Spider-Man: Shattered Dimensions",
+   "file": "profiles/spider_man_shattered_dimensions.json",
+   "sha256": "888be8439d109d8b357e1de8e825d00a4f5f780e474f17242a03fe91f9699dba",
+   "exe": [
+    "Launcher.exe"
+   ],
+   "steam_appid": "231990",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "splinter_cell_pandora_tomorrow",
    "name": "Splinter Cell: Pandora Tomorrow",
    "file": "profiles/splinter_cell_pandora_tomorrow.json",
@@ -186,6 +501,54 @@
    "steam_appid": "3929740",
    "status": "checked against the game's files",
    "updated": "2026-11-24"
+  },
+  {
+   "id": "star_wars_dark_forces",
+   "name": "Star Wars: Dark Forces",
+   "file": "profiles/star_wars_dark_forces.json",
+   "sha256": "501b48e4f15be3263e777f39ebbe7e136b068ba684a490e867860f8ac313ac4c",
+   "exe": [
+    "dosbox.exe"
+   ],
+   "steam_appid": "32400",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "tales_of_symphonia",
+   "name": "Tales of Symphonia",
+   "file": "profiles/tales_of_symphonia.json",
+   "sha256": "e434ed501f61f4c6728c71181f94a70eed0827fcc9c1bcac471637aacd696237",
+   "exe": [
+    "TOS.exe"
+   ],
+   "steam_appid": "372360",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "tom_clancy_s_ghost_recon_future_soldier",
+   "name": "Tom Clancy's Ghost Recon: Future Soldier",
+   "file": "profiles/tom_clancy_s_ghost_recon_future_soldier.json",
+   "sha256": "69d36f65cac28ff645d4979e318fea849740c3edc8dd8229f9ffeba21f0eb370",
+   "exe": [
+    "Future Soldier.exe"
+   ],
+   "steam_appid": "212630",
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "tom_clancy_s_splinter_cell_pandora_tomorrow",
+   "name": "Tom Clancy's Splinter Cell: Pandora Tomorrow",
+   "file": "profiles/tom_clancy_s_splinter_cell_pandora_tomorrow.json",
+   "sha256": "35f38b5f485f7642e38f091bb4003c761b5c6d4fdd14663066fc32003e532021",
+   "exe": [
+    "SplinterCell2.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
   },
   {
    "id": "tomb_raider",
@@ -202,6 +565,54 @@
    "updated": "2026-11-25"
   },
   {
+   "id": "tony_hawk_s_pro_skater_2",
+   "name": "Tony Hawk's Pro Skater 2",
+   "file": "profiles/tony_hawk_s_pro_skater_2.json",
+   "sha256": "c824da04026a18a695f0e88aace189cbcdc64af9a23f261b8196b3b0af62ebe8",
+   "exe": [
+    "TH2.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "tony_hawk_s_pro_skater_3",
+   "name": "Tony Hawk's Pro Skater 3",
+   "file": "profiles/tony_hawk_s_pro_skater_3.json",
+   "sha256": "e3c04dc858e8552c5714337d0afbb1cb05dc127106a19e1577c35ca7211c1804",
+   "exe": [
+    "THPS3.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "toy_story_2_buzz_lightyear_to_the_rescue",
+   "name": "Toy Story 2: Buzz Lightyear to the Rescue",
+   "file": "profiles/toy_story_2_buzz_lightyear_to_the_rescue.json",
+   "sha256": "703deb7d02c64772c4be8397f61a5ac3257f78917d09504afff834eb0c1ac012",
+   "exe": [
+    "Toy2.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "ultimate_spider_man",
+   "name": "Ultimate Spider-Man",
+   "file": "profiles/ultimate_spider_man.json",
+   "sha256": "3b978ebd96da02b747abd749c3d72e5ad54672d52c54c0dfbd6c226c929aa3b8",
+   "exe": [
+    "usm.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "unreal_tournament",
    "name": "Unreal Tournament",
    "file": "profiles/unreal_tournament.json",
@@ -212,6 +623,18 @@
    "steam_appid": "13240",
    "status": "read from a public controls table",
    "updated": "2026-11-27"
+  },
+  {
+   "id": "warriors_orochi",
+   "name": "Warriors Orochi",
+   "file": "profiles/warriors_orochi.json",
+   "sha256": "368d76fa0d7462fc48f687fc98d42037d69c94a87717f81e3b8379e582c5822a",
+   "exe": [
+    "WarriorsOrochi.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-01"
   }
  ]
 }

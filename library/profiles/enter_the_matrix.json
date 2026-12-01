@@ -1,0 +1,161 @@
+{
+  "id": "enter_the_matrix",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Enter the Matrix",
+  "playstation_version": "PS2",
+  "exe": [
+    "Matrix.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q736528",
+  "overlay_button": "ps",
+  "config_hints": [
+    "MatrixConfig.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "enter",
+      "matrix"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller bindings match keyboard settings in the game options.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Enter_the_Matrix/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Enter_the_Matrix"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Kick",
+      "commands": [
+        "Kick"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "square": {
+      "action": "Holster weapon",
+      "commands": [
+        "Holster weapon"
+      ],
+      "default_key": "E"
+    },
+    "triangle": {
+      "action": "Punch",
+      "commands": [
+        "Punch"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l1": {
+      "action": "Focus",
+      "commands": [
+        "Focus"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r1": {
+      "action": "Draw weapon",
+      "commands": [
+        "Draw weapon"
+      ],
+      "default_key": "Q"
+    },
+    "dpad_up": {
+      "action": "Next weapon",
+      "commands": [
+        "Next weapon"
+      ],
+      "default_key": "1"
+    },
+    "dpad_down": {
+      "action": "Previous weapon",
+      "commands": [
+        "Previous weapon"
+      ],
+      "default_key": "2"
+    },
+    "dpad_left": {
+      "action": "Previous weapon",
+      "commands": [
+        "Previous weapon"
+      ],
+      "default_key": "WHEEL_DOWN",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Next weapon",
+      "commands": [
+        "Next weapon"
+      ],
+      "default_key": "WHEEL_UP",
+      "check": true
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "touchpad": {
+      "action": "Weapon select",
+      "commands": [
+        "Weapon select"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Strafe"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Strafe"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

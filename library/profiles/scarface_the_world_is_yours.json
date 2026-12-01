@@ -1,0 +1,154 @@
+{
+  "id": "scarface_the_world_is_yours",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Scarface: The World Is Yours",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "Scarface.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q1139501",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\AppData\\Local\\VirtualStore\\MACHINE\\SOFTWARE\\VUGames\\Scarface\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "world",
+      "yours"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure SilentPatch is installed for proper configuration file redirection.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Scarface:_The_World_Is_Yours/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Scarface:_The_World_Is_Yours"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "r2": {
+      "action": "Alternative fire/shove/melee counter / L",
+      "commands": [
+        "AltFire",
+        "LookBack"
+      ],
+      "default_key": "MOUSE_MIDDLE"
+    },
+    "l1": {
+      "action": "Lock target/strafe",
+      "commands": [
+        "LockTarget"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r1": {
+      "action": "Fire your weapon",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "circle": {
+      "action": "Talk/taunt",
+      "commands": [
+        "Taunt"
+      ],
+      "default_key": "T"
+    },
+    "l3": {
+      "action": "Crouch/wall cover",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "LCTRL"
+    },
+    "triangle": {
+      "action": "Get into car/pick up weapon",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "E"
+    },
+    "l2": {
+      "action": "SAT phone menu",
+      "commands": [
+        "PhoneMenu"
+      ],
+      "default_key": "TAB"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "square": {
+      "action": "Reload / Handbrake",
+      "commands": [
+        "Reload",
+        "Handbrake"
+      ],
+      "default_key": "R"
+    },
+    "dpad_down": {
+      "action": "Cycle weapons",
+      "commands": [
+        "CycleWeapons"
+      ],
+      "default_key": "3"
+    },
+    "r3": {
+      "action": "Centre camera view",
+      "commands": [
+        "CentreCamera"
+      ],
+      "default_key": "HOME"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

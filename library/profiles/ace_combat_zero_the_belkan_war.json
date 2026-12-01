@@ -1,0 +1,196 @@
+{
+  "id": "ace_combat_zero_the_belkan_war",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Ace Combat Zero: The Belkan War",
+  "playstation_version": "PS2",
+  "exe": [
+    "acz.exe",
+    "aczTest.exe"
+  ],
+  "steam_appid": "5370600",
+  "wikidata": "Q2629197",
+  "overlay_button": "ps",
+  "config_hints": [
+    "ACZero\\settings\\setting.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "belkan",
+      "war"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure you check the PC settings or use the keyboard remap script if defaults do not match your bindings.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Ace_Combat_Zero:_The_Belkan_War/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Ace_Combat_Zero:_The_Belkan_War"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Fire machine gun",
+      "commands": [
+        "Fire machine gun"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "circle": {
+      "action": "Fire missile/special weapon",
+      "commands": [
+        "Fire missile/special weapon"
+      ],
+      "default_key": "V",
+      "check": true
+    },
+    "triangle": {
+      "action": "Change target",
+      "commands": [
+        "Change target"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "square": {
+      "action": "Change enemy detection radar",
+      "commands": [
+        "Change enemy detection radar"
+      ],
+      "default_key": "Z",
+      "check": true
+    },
+    "l1": {
+      "action": "Decelerate",
+      "commands": [
+        "Decelerate"
+      ],
+      "default_key": "S",
+      "check": true
+    },
+    "r1": {
+      "action": "Accelerate",
+      "commands": [
+        "Accelerate"
+      ],
+      "default_key": "W",
+      "check": true
+    },
+    "l2": {
+      "action": "Yaw left",
+      "commands": [
+        "Yaw left"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r2": {
+      "action": "Yaw right",
+      "commands": [
+        "Yaw right"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l3": {
+      "action": "Boresight Mode",
+      "commands": [
+        "Boresight Mode"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "r3": {
+      "action": "Change view",
+      "commands": [
+        "Change view"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Wingmen attack",
+      "commands": [
+        "Wingmen attack"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Wingmen cover",
+      "commands": [
+        "Wingmen cover"
+      ],
+      "default_key": "DOWN",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Wingmen disperse",
+      "commands": [
+        "Wingmen disperse"
+      ],
+      "default_key": "LEFT",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Wingmen special weapons",
+      "commands": [
+        "Wingmen special weapons"
+      ],
+      "default_key": "RIGHT",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Pitch down"
+    ],
+    "up_default": "DOWN",
+    "down_commands": [
+      "Pitch up"
+    ],
+    "down_default": "UP",
+    "left_commands": [
+      "Roll left"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Roll right"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

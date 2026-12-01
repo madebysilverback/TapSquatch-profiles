@@ -1,0 +1,175 @@
+{
+  "id": "disgaea_hour_of_darkness",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Disgaea: Hour of Darkness",
+  "playstation_version": "PS2",
+  "exe": [
+    "Disgaea.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q1639864",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "hour",
+      "darkness"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Key defaults are mapped to standard keyboard navigation since direct PC configuration files are not defined.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Disgaea:_Hour_of_Darkness/Controls"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": null,
+  "buttons": {
+    "dpad_up": {
+      "action": "Character movement / Cursor movement",
+      "commands": [
+        "Character movement",
+        "Cursor movement"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Character movement / Cursor movement",
+      "commands": [
+        "Character movement",
+        "Cursor movement"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Character movement / Cursor movement",
+      "commands": [
+        "Character movement",
+        "Cursor movement"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Character movement / Cursor movement",
+      "commands": [
+        "Character movement",
+        "Cursor movement"
+      ],
+      "default_key": "RIGHT"
+    },
+    "triangle": {
+      "action": "Open Menu",
+      "commands": [
+        "Open Menu"
+      ],
+      "default_key": "W"
+    },
+    "cross": {
+      "action": "Confirm",
+      "commands": [
+        "Confirm"
+      ],
+      "default_key": "ENTER"
+    },
+    "circle": {
+      "action": "Close menu / Cancel movement",
+      "commands": [
+        "Close menu",
+        "Cancel movement"
+      ],
+      "default_key": "X"
+    },
+    "square": {
+      "action": "Change page in Status screen",
+      "commands": [
+        "Change page in Status screen"
+      ],
+      "default_key": "S"
+    },
+    "l1": {
+      "action": "Rotate area map counter-clockwise",
+      "commands": [
+        "Rotate area map counter-clockwise"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Rotate area map clockwise",
+      "commands": [
+        "Rotate area map clockwise"
+      ],
+      "default_key": "E"
+    },
+    "l2": {
+      "action": "Zoom in and out on Area Map",
+      "commands": [
+        "Zoom in and out on Area Map"
+      ],
+      "default_key": "Z"
+    },
+    "r2": {
+      "action": "Move cursor to next character or object",
+      "commands": [
+        "Move cursor to next character or object"
+      ],
+      "default_key": "C"
+    },
+    "options": {
+      "action": "Start",
+      "commands": [
+        "Start"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "create": {
+      "action": "Toggle display of Geo Panels",
+      "commands": [
+        "Toggle display of Geo Panels"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Character movement"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Character movement"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Character movement"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Character movement"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

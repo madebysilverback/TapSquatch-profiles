@@ -1,0 +1,151 @@
+{
+  "id": "tales_of_symphonia",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Tales of Symphonia",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "TOS.exe"
+  ],
+  "steam_appid": "372360",
+  "wikidata": "Q496526",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%STEAM_DIR%\\userdata\\<uid>\\372360\\remote\\CustomConfig.sav"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "tales",
+      "symphonia"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tales of Symphonia uses XInput controllers with limited battle remapping.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Tales_of_Symphonia/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Tales_of_Symphonia"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Confirm / Action / Attack",
+      "commands": [
+        "Confirm",
+        "Action",
+        "Attack"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Cancel / Guard",
+      "commands": [
+        "Cancel",
+        "Guard"
+      ],
+      "default_key": "S"
+    },
+    "square": {
+      "action": "Toggle item stats / Open Main Menu",
+      "commands": [
+        "Main Menu"
+      ],
+      "default_key": "A"
+    },
+    "triangle": {
+      "action": "Cancel / Perform magic",
+      "commands": [
+        "Cancel",
+        "Perform magic"
+      ],
+      "default_key": "D"
+    },
+    "l1": {
+      "action": "Change character / Rotate camera",
+      "commands": [
+        "Change character"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Change character / Change target",
+      "commands": [
+        "Change target"
+      ],
+      "default_key": "E"
+    },
+    "l2": {
+      "action": "Magic and technique shortcut",
+      "commands": [
+        "Shortcut"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r2": {
+      "action": "Magic and technique shortcut",
+      "commands": [
+        "Shortcut"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "r3": {
+      "action": "Initiate Unison Attack",
+      "commands": [
+        "Unison Attack"
+      ],
+      "default_key": "F"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "mega_man_x4",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Mega Man X4",
+  "playstation_version": "PS1",
+  "exe": [
+    "MMX4.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q1203511",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKCU\\Software\\CAPCOM\\MEGA MAN X4"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "mega",
+      "man"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Mega Man X4 uses DirectInput, so XInput controllers may need a wrapper like XInput Plus.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Mega_Man_X4/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Mega_Man_X4"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "X"
+    },
+    "square": {
+      "action": "Fire",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "C"
+    },
+    "circle": {
+      "action": "Dash",
+      "commands": [
+        "Dash"
+      ],
+      "default_key": "Z"
+    },
+    "triangle": {
+      "action": "Special",
+      "commands": [
+        "Special"
+      ],
+      "default_key": "V"
+    },
+    "r2": {
+      "action": "Giga Attack",
+      "commands": [
+        "Giga Attack"
+      ],
+      "default_key": "F"
+    },
+    "l1": {
+      "action": "Cycle Weapons Left",
+      "commands": [
+        "Cycle Weapons"
+      ],
+      "default_key": "A"
+    },
+    "r1": {
+      "action": "Cycle Weapons Right",
+      "commands": [
+        "Cycle Weapons"
+      ],
+      "default_key": "S"
+    },
+    "options": {
+      "action": "Pause Menu",
+      "commands": [
+        "Pause Menu"
+      ],
+      "default_key": "ENTER"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

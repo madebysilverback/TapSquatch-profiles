@@ -1,0 +1,155 @@
+{
+  "id": "spider_man_shattered_dimensions",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Spider-Man: Shattered Dimensions",
+  "playstation_version": "PS3",
+  "exe": [
+    "Launcher.exe"
+  ],
+  "steam_appid": "231990",
+  "wikidata": "Q729212",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKCU\\SOFTWARE\\Activision\\Spider-Man (TM) SD\\Settings"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "shattered",
+      "dimensions"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller settings are mapped correctly using the in-game keybinds.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Spider-Man:_Shattered_Dimensions/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Spider-Man:_Shattered_Dimensions"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "square": {
+      "action": "Fast Attack",
+      "commands": [
+        "Fast Attack"
+      ],
+      "default_key": "J",
+      "check": true
+    },
+    "triangle": {
+      "action": "Strong Attack",
+      "commands": [
+        "Strong Attack"
+      ],
+      "default_key": "K",
+      "check": true
+    },
+    "circle": {
+      "action": "Grab/Web-Grab",
+      "commands": [
+        "Grab/Web-Grab"
+      ],
+      "default_key": "L",
+      "check": true
+    },
+    "r1": {
+      "action": "Web-Shot",
+      "commands": [
+        "Web-Shot"
+      ],
+      "default_key": "I",
+      "check": true
+    },
+    "r2": {
+      "action": "Web-Swing",
+      "commands": [
+        "Web-Swing"
+      ],
+      "default_key": "MOUSE_RIGHT",
+      "check": true
+    },
+    "l1": {
+      "action": "Rage Mode",
+      "commands": [
+        "Rage Mode"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l2": {
+      "action": "Dodge",
+      "commands": [
+        "Dodge"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r3": {
+      "action": "Center Camera",
+      "commands": [
+        "Center Camera"
+      ],
+      "default_key": "MOUSE_MIDDLE",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Spider-Sense",
+      "commands": [
+        "Spider-Sense"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "lego_star_wars_ii_the_original_trilogy",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-01",
+  "name": "Lego Star Wars II: The Original Trilogy",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "LEGOStarWarsII.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q55239",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\LucasArts\\LEGO Star Wars II\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "original",
+      "trilogy"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure you bind controls matching the PlayStation version layout inside the game options.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/LEGO_Star_Wars_II:_The_Original_Trilogy/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Lego_Star_Wars_II:_The_Original_Trilogy"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "G"
+    },
+    "square": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "F"
+    },
+    "triangle": {
+      "action": "Tag",
+      "commands": [
+        "Tag"
+      ],
+      "default_key": "T"
+    },
+    "circle": {
+      "action": "Special",
+      "commands": [
+        "Special"
+      ],
+      "default_key": "H"
+    },
+    "l1": {
+      "action": "Character toggle down",
+      "commands": [
+        "Character toggle down"
+      ],
+      "default_key": "R"
+    },
+    "r1": {
+      "action": "Character toggle up",
+      "commands": [
+        "Character toggle up"
+      ],
+      "default_key": "Y"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause menu"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
