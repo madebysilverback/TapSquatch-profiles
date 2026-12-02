@@ -1,0 +1,123 @@
+{
+  "id": "phantom_brave",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-02",
+  "name": "Phantom Brave",
+  "playstation_version": "PS2",
+  "exe": [
+    "PhantomBrave.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q3378085",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\Phantom Brave\\ph3settings.json"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "phantom",
+      "brave"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Edit ph3settings.json to set buttonPrompts to PS5 for native PlayStation icons.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Phantom_Brave/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Phantom_Brave_PC"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "circle": {
+      "action": "Cancel",
+      "commands": [
+        "Cancel",
+        "Jump"
+      ],
+      "default_key": "X"
+    },
+    "cross": {
+      "action": "Confirm",
+      "commands": [
+        "Confirm",
+        "Skip message",
+        "Open Command menu"
+      ],
+      "default_key": "Z"
+    },
+    "triangle": {
+      "action": "Open menu",
+      "commands": [
+        "Open menu"
+      ],
+      "default_key": "C"
+    },
+    "square": {
+      "action": "Lift up",
+      "commands": [
+        "Lift up",
+        "Throw",
+        "Change page"
+      ],
+      "default_key": "V"
+    },
+    "r1": {
+      "action": "Rotate area map clockwise",
+      "commands": [
+        "Rotate area map clockwise"
+      ],
+      "default_key": "E"
+    },
+    "r2": {
+      "action": "Attack your characters",
+      "commands": [
+        "Attack your characters",
+        "Return cursor to characters"
+      ],
+      "default_key": "Q"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move cursor up"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Move cursor down"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Move cursor left"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Move cursor right"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

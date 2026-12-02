@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-02T14:55:36Z",
- "count": 105,
+ "updated": "2026-12-02T17:49:17Z",
+ "count": 107,
  "profiles": [
   {
    "id": "ace_combat_zero_the_belkan_war",
@@ -184,6 +184,19 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "de_blob_2",
+   "name": "de Blob 2",
+   "file": "profiles/de_blob_2.json",
+   "sha256": "44fd8c34f1ff2c3b4c1e10d98c36c38bcfab1b2493366677afd49712f637b2c5",
+   "exe": [
+    "Launcher.exe",
+    "deBlob2.exe"
+   ],
+   "steam_appid": "563190",
+   "status": "read from a public controls table",
+   "updated": "2026-12-02"
   },
   {
    "id": "disgaea_hour_of_darkness",
@@ -751,6 +764,18 @@
    "steam_appid": "243020",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "phantom_brave",
+   "name": "Phantom Brave",
+   "file": "profiles/phantom_brave.json",
+   "sha256": "d448879c29671cfa9922bddfe35dd635bef0c9c87b46dd961f1a110e75823d9c",
+   "exe": [
+    "PhantomBrave.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
   },
   {
    "id": "powerslave",
