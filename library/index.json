@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-02T20:40:06Z",
- "count": 107,
+ "updated": "2026-12-02T23:30:14Z",
+ "count": 110,
  "profiles": [
   {
    "id": "ace_combat_zero_the_belkan_war",
@@ -258,6 +258,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "exzeus",
+   "name": "ExZeus",
+   "file": "profiles/exzeus.json",
+   "sha256": "f85234047783f372c3b3ac22dadd86fa866685d0c00c1d1169f3e2b8ea351504",
+   "exe": [
+    "opeX.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
   },
   {
    "id": "final_fantasy_iv",
@@ -586,6 +598,18 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "magical_drop_iii",
+   "name": "Magical Drop III",
+   "file": "profiles/magical_drop_iii.json",
+   "sha256": "6fc4ce7592689fc7c5202eaa0fadf1dc1c45e79c017f02760a5a3bbef36d55bb",
+   "exe": [
+    "MagicalDrop3.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
+  },
+  {
    "id": "marvel_ultimate_alliance",
    "name": "Marvel: Ultimate Alliance",
    "file": "profiles/marvel_ultimate_alliance.json",
@@ -886,6 +910,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-11-28"
+  },
+  {
+   "id": "snoopy_vs_the_red_baron",
+   "name": "Snoopy vs. the Red Baron",
+   "file": "profiles/snoopy_vs_the_red_baron.json",
+   "sha256": "0dd3d46dbb0eee3d865c463914c9537f7b593f90b16a38088d5ecbcb7cddffc3",
+   "exe": [
+    "Snoopy vs. the Red Baron.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
   },
   {
    "id": "soccer_mania",

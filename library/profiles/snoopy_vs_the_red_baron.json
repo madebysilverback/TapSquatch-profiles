@@ -1,0 +1,180 @@
+{
+  "id": "snoopy_vs_the_red_baron",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-02",
+  "name": "Snoopy vs. the Red Baron",
+  "playstation_version": "PS2",
+  "exe": [
+    "Snoopy vs. the Red Baron.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q2653167",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Snoopy vs. the Red Baron\\Settings.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "red",
+      "baron"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller settings are adjusted via the config file if needed.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Snoopy_vs._the_Red_Baron/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Snoopy_vs._the_Red_Baron"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "dpad_up": {
+      "action": "Dive",
+      "commands": [
+        "Dive"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Climb",
+      "commands": [
+        "Climb"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Turn Left",
+      "commands": [
+        "Turn Left"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Turn Right",
+      "commands": [
+        "Turn Right"
+      ],
+      "default_key": "RIGHT"
+    },
+    "triangle": {
+      "action": "Loop",
+      "commands": [
+        "Loop"
+      ],
+      "default_key": "Q"
+    },
+    "circle": {
+      "action": "Spin",
+      "commands": [
+        "Spin"
+      ],
+      "default_key": "E"
+    },
+    "cross": {
+      "action": "Machine Gun",
+      "commands": [
+        "Machine Gun"
+      ],
+      "default_key": "RCTRL"
+    },
+    "square": {
+      "action": "Secondary Weapon",
+      "commands": [
+        "Secondary Weapon"
+      ],
+      "default_key": "0"
+    },
+    "l1": {
+      "action": "Airbrake",
+      "commands": [
+        "Airbrake"
+      ],
+      "default_key": "S"
+    },
+    "r1": {
+      "action": "Turbo",
+      "commands": [
+        "Turbo"
+      ],
+      "default_key": "W"
+    },
+    "l2": {
+      "action": "Roll Left",
+      "commands": [
+        "Roll Left"
+      ],
+      "default_key": "A"
+    },
+    "r2": {
+      "action": "Roll Right",
+      "commands": [
+        "Roll Right"
+      ],
+      "default_key": "D"
+    },
+    "l3": {
+      "action": "Bank Left",
+      "commands": [
+        "Bank Left"
+      ],
+      "default_key": "CAPSLOCK"
+    },
+    "r3": {
+      "action": "Bank Right",
+      "commands": [
+        "Bank Right"
+      ],
+      "default_key": "SPACE"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Dive"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Climb"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Turn Left"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Turn Right"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
