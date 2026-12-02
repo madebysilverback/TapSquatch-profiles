@@ -1,0 +1,153 @@
+{
+  "id": "arthur_and_the_invisibles",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-02",
+  "name": "Arthur and the Invisibles",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "Arthur.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q2526009",
+  "overlay_button": "ps",
+  "config_hints": [
+    "Arthur and the Invisibles\\SAVE"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "arthur",
+      "invisibles"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Key mappings for PC are inferred as default Windows controls for this game.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Arthur_and_the_Invisibles/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Arthur_and_the_Invisibles"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump / Double jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Attack / Special actions",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "J",
+      "check": true
+    },
+    "triangle": {
+      "action": "Block",
+      "commands": [
+        "Block"
+      ],
+      "default_key": "K",
+      "check": true
+    },
+    "circle": {
+      "action": "Open a padlock",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l1": {
+      "action": "Restore energy",
+      "commands": [
+        "RestoreEnergy"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l2": {
+      "action": "Display mul-mul detector",
+      "commands": [
+        "Detector"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "r1": {
+      "action": "Switch characters",
+      "commands": [
+        "SwitchCharacters"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "r2": {
+      "action": "Display stats",
+      "commands": [
+        "Stats"
+      ],
+      "default_key": "I",
+      "check": true
+    },
+    "create": {
+      "action": "Display goals",
+      "commands": [
+        "Goals"
+      ],
+      "default_key": "M",
+      "check": true
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

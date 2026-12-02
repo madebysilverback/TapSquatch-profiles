@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-02T09:07:41Z",
- "count": 97,
+ "updated": "2026-12-02T12:16:07Z",
+ "count": 105,
  "profiles": [
   {
    "id": "ace_combat_zero_the_belkan_war",
@@ -15,6 +15,18 @@
    "steam_appid": "5370600",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "arthur_and_the_invisibles",
+   "name": "Arthur and the Invisibles",
+   "file": "profiles/arthur_and_the_invisibles.json",
+   "sha256": "3374de3480c26087ed7e4c28c87b818c854d29a55d43ffbc22588269230048b3",
+   "exe": [
+    "Arthur.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
   },
   {
    "id": "avatar_the_last_airbender",
@@ -66,6 +78,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "bolt",
+   "name": "Bolt",
+   "file": "profiles/bolt.json",
+   "sha256": "3661758e1dc2b01cfccae952c2d67c40d7b1cad77429b2c12d5d9a7fddeb4d75",
+   "exe": [
+    "DisneyBolt.exe"
+   ],
+   "steam_appid": "340990",
+   "status": "made with AI",
+   "updated": "2026-12-02"
+  },
+  {
    "id": "bomberman_world",
    "name": "Bomberman World",
    "file": "profiles/bomberman_world.json",
@@ -74,6 +98,18 @@
     "BombermanWorld.exe"
    ],
    "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "brave",
+   "name": "Brave",
+   "file": "profiles/brave.json",
+   "sha256": "bc8de893577a730c8b14024921a23b783f3bf1a1a483dd7218b8e1dfef09053a",
+   "exe": [
+    "Brave.exe"
+   ],
+   "steam_appid": "301830",
    "status": "made with AI",
    "updated": "2026-12-02"
   },
@@ -391,6 +427,30 @@
    "steam_appid": "389900",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "hydro_thunder",
+   "name": "Hydro Thunder",
+   "file": "profiles/hydro_thunder.json",
+   "sha256": "3519d7daa16b700e7749a217dc7197c1f32bd495aacdb4cc14565f890603669e",
+   "exe": [
+    "Hydro Thunder.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "jersey_devil",
+   "name": "Jersey Devil",
+   "file": "profiles/jersey_devil.json",
+   "sha256": "ed0a0f63dea660cbee33b1ea3c8b681e95fd3e457143d30371a98e0b833263b2",
+   "exe": [
+    "Jersey Devil.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
   },
   {
    "id": "jurassic_park_operation_genesis",
@@ -803,6 +863,18 @@
    "updated": "2026-11-28"
   },
   {
+   "id": "soccer_mania",
+   "name": "Soccer Mania",
+   "file": "profiles/soccer_mania.json",
+   "sha256": "3549e8b32de8640b55dff5bcf885dac9a12aab140157d669948aafd863ab8a9c",
+   "exe": [
+    "Soccer Mania.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
+  },
+  {
    "id": "sonic_riders",
    "name": "Sonic Riders",
    "file": "profiles/sonic_riders.json",
@@ -1070,6 +1142,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "ty_the_tasmanian_tiger_2_bush_rescue",
+   "name": "Ty the Tasmanian Tiger 2: Bush Rescue",
+   "file": "profiles/ty_the_tasmanian_tiger_2_bush_rescue.json",
+   "sha256": "1a3b7cad8714c4c001b81dabf47ed72af5c0080c548308d84794dfedc4e37d01",
+   "exe": [
+    "TY2.exe"
+   ],
+   "steam_appid": "411970",
+   "status": "made with AI",
+   "updated": "2026-12-02"
+  },
+  {
    "id": "ultimate_spider_man",
    "name": "Ultimate Spider-Man",
    "file": "profiles/ultimate_spider_man.json",
@@ -1177,6 +1261,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "zapper_one_wicked_cricket",
+   "name": "Zapper: One Wicked Cricket",
+   "file": "profiles/zapper_one_wicked_cricket.json",
+   "sha256": "cdb4fa28102d6f86e77b2bcb84636c0b28b87b7707700d26fc0dc12d76a0824f",
+   "exe": [
+    "ConsoleLauncher.exe"
+   ],
+   "steam_appid": "2766060",
+   "status": "made with AI",
+   "updated": "2026-12-02"
   }
  ]
 }

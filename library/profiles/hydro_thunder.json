@@ -1,0 +1,110 @@
+{
+  "id": "hydro_thunder",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-02",
+  "name": "Hydro Thunder",
+  "playstation_version": "PS1",
+  "exe": [
+    "Hydro Thunder.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q3143715",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "hydro",
+      "thunder"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Press F2 during a race to access settings and rebind controls if needed.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Hydro_Thunder/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Hydro_Thunder"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Accelerate",
+      "commands": [
+        "Accelerate"
+      ],
+      "default_key": "S"
+    },
+    "square": {
+      "action": "Brake",
+      "commands": [
+        "Brake"
+      ],
+      "default_key": "D"
+    },
+    "r1": {
+      "action": "Boost",
+      "commands": [
+        "Boost"
+      ],
+      "default_key": "V"
+    },
+    "triangle": {
+      "action": "Camera 1",
+      "commands": [
+        "Camera 1",
+        "Camera 2",
+        "Camera 3"
+      ],
+      "default_key": "F"
+    },
+    "options": {
+      "action": "Pause Game",
+      "commands": [
+        "Pause Game"
+      ],
+      "default_key": "NUMPAD_ENTER"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Steer Boat"
+    ],
+    "up_default": "NONE",
+    "down_commands": [
+      "Steer Boat"
+    ],
+    "down_default": "NONE",
+    "left_commands": [
+      "Steer Boat"
+    ],
+    "left_default": "NONE",
+    "right_commands": [
+      "Steer Boat"
+    ],
+    "right_default": "NONE"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "jersey_devil",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-02",
+  "name": "Jersey Devil",
+  "playstation_version": "PS1",
+  "exe": [
+    "Jersey Devil.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q3281601",
+  "overlay_button": "ps",
+  "config_hints": [
+    "Jersey Devil\\bin\\config.pc"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "jersey",
+      "devil"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Configuration file is located in the game's bin directory.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Jersey_Devil/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Jersey_Devil"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "dpad_up": {
+      "action": "Walk forward / Climb a rope",
+      "commands": [
+        "Up"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Walk towards the camera / Descend a rope",
+      "commands": [
+        "Down"
+      ],
+      "default_key": "DOWN",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Walk left",
+      "commands": [
+        "Left"
+      ],
+      "default_key": "LEFT",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Walk right",
+      "commands": [
+        "Right"
+      ],
+      "default_key": "RIGHT",
+      "check": true
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "square": {
+      "action": "Punch / Tail strike / Throw small object",
+      "commands": [
+        "Punch"
+      ],
+      "default_key": "A",
+      "check": true
+    },
+    "circle": {
+      "action": "Duck",
+      "commands": [
+        "Duck"
+      ],
+      "default_key": "Z",
+      "check": true
+    },
+    "triangle": {
+      "action": "Pick up / Push / Glide / Swing",
+      "commands": [
+        "Pick up"
+      ],
+      "default_key": "X",
+      "check": true
+    },
+    "r1": {
+      "action": "Display/hide screen panel",
+      "commands": [
+        "Display panel"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "l2": {
+      "action": "Rotate camera left",
+      "commands": [
+        "Rotate camera left"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r2": {
+      "action": "Rotate camera right",
+      "commands": [
+        "Rotate camera right"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "options": {
+      "action": "Pause game play",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "create": {
+      "action": "Turn vibration ON/OFF",
+      "commands": [
+        "Vibration"
+      ],
+      "default_key": "V",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Up"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Down"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Left"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Right"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

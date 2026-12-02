@@ -1,0 +1,150 @@
+{
+  "id": "bolt",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-02",
+  "name": "Bolt",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "DisneyBolt.exe"
+  ],
+  "steam_appid": "340990",
+  "wikidata": "Q979080",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%APPDATA%\\Disney Interactive Studios\\Disney Bolt\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "bolt"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller settings match the default PC key bindings.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Bolt/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Bolt"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "A"
+    },
+    "square": {
+      "action": "Dash Attack / Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "X"
+    },
+    "triangle": {
+      "action": "Strong Attack / Enhanced Vision",
+      "commands": [
+        "StrongAttack"
+      ],
+      "default_key": "Y"
+    },
+    "circle": {
+      "action": "Grab/Interact / Use Wheelbar",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "B"
+    },
+    "r1": {
+      "action": "Super Speed / Sneak",
+      "commands": [
+        "Sneak"
+      ],
+      "default_key": "RSHIFT",
+      "check": true
+    },
+    "r2": {
+      "action": "Invulnerability / Block",
+      "commands": [
+        "Block"
+      ],
+      "default_key": "RCTRL",
+      "check": true
+    },
+    "l1": {
+      "action": "Laser Eyes / Techno Camo",
+      "commands": [
+        "Ability1"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "l2": {
+      "action": "Super Bark / Knockout Gas Mine",
+      "commands": [
+        "Ability2"
+      ],
+      "default_key": "LCTRL",
+      "check": true
+    },
+    "l3": {
+      "action": "Supercharged (Left)",
+      "commands": [
+        "SuperLeft"
+      ],
+      "default_key": "L",
+      "check": true
+    },
+    "r3": {
+      "action": "Supercharged (Right)",
+      "commands": [
+        "SuperRight"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

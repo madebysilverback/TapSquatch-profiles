@@ -1,0 +1,160 @@
+{
+  "id": "brave",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-02",
+  "name": "Brave",
+  "playstation_version": "PS2",
+  "exe": [
+    "Brave.exe"
+  ],
+  "steam_appid": "301830",
+  "wikidata": "Q665135",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%APPDATA%\\Behaviour Interactive\\BRAVE\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "brave"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls mapped from the PS2 version layout in StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Phantom_Brave/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Brave:_The_Video_Game"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "dpad_up": {
+      "action": "Move cursor",
+      "commands": [
+        "Move cursor"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Move cursor",
+      "commands": [
+        "Move cursor"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Move cursor",
+      "commands": [
+        "Move cursor"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Move cursor",
+      "commands": [
+        "Move cursor"
+      ],
+      "default_key": "RIGHT"
+    },
+    "circle": {
+      "action": "Cancel",
+      "commands": [
+        "Cancel",
+        "Jump"
+      ],
+      "default_key": "X"
+    },
+    "cross": {
+      "action": "Confirm",
+      "commands": [
+        "Confirm",
+        "Skip message",
+        "Open Command menu"
+      ],
+      "default_key": "ENTER"
+    },
+    "triangle": {
+      "action": "Open menu",
+      "commands": [
+        "Open menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "square": {
+      "action": "Lift up",
+      "commands": [
+        "Lift up",
+        "Throw",
+        "Change page"
+      ],
+      "default_key": "SPACE"
+    },
+    "l1": {
+      "action": "Rotate area map counterclockwise",
+      "commands": [
+        "Rotate area map counterclockwise"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Rotate area map clockwise",
+      "commands": [
+        "Rotate area map clockwise"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l2": {
+      "action": "Zoom In/Out",
+      "commands": [
+        "Zoom In/Out"
+      ],
+      "default_key": "PAGEUP",
+      "check": true
+    },
+    "r2": {
+      "action": "Attack your characters",
+      "commands": [
+        "Attack your characters",
+        "Return cursor to characters"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

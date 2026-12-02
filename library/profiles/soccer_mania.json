@@ -1,0 +1,124 @@
+{
+  "id": "soccer_mania",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-02",
+  "name": "Soccer Mania",
+  "playstation_version": "PS2",
+  "exe": [
+    "Soccer Mania.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q2004708",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%APPDATA%\\LEGO Media\\Soccer Mania\\Dev0"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "soccer",
+      "mania"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure keys match your in-game key settings for Soccer Mania.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Soccer_Mania_(2002)/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Soccer_Mania"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Pass ball / Slide tackle",
+      "commands": [
+        "Pass ball / Slide tackle"
+      ],
+      "default_key": "S"
+    },
+    "circle": {
+      "action": "Shoot ball / Volley shot",
+      "commands": [
+        "Shoot ball / Volley shot"
+      ],
+      "default_key": "D"
+    },
+    "square": {
+      "action": "Long ball / Foot-in tackle",
+      "commands": [
+        "Long ball / Foot-in tackle"
+      ],
+      "default_key": "A"
+    },
+    "triangle": {
+      "action": "Activate Power-Up",
+      "commands": [
+        "Activate Power-Up"
+      ],
+      "default_key": "W"
+    },
+    "l1": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r1": {
+      "action": "Change player / Skill move",
+      "commands": [
+        "Change player / Skill move"
+      ],
+      "default_key": "Q"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "SPACE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move player / Aftertouch"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Move player / Aftertouch"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Move player / Aftertouch"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Move player / Aftertouch"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
