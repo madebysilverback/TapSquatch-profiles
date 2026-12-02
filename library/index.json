@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-02T02:57:56Z",
- "count": 89,
+ "updated": "2026-12-02T06:06:17Z",
+ "count": 97,
  "profiles": [
   {
    "id": "ace_combat_zero_the_belkan_war",
@@ -41,6 +41,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "barnyard",
+   "name": "Barnyard",
+   "file": "profiles/barnyard.json",
+   "sha256": "ff7b89affe81911c77830515445d2c35c2de9418e8780f89c641606da1c6a567",
+   "exe": [
+    "Barnyard.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
+  },
+  {
    "id": "beyond_good_evil",
    "name": "Beyond Good & Evil",
    "file": "profiles/beyond_good_evil.json",
@@ -52,6 +64,18 @@
    "steam_appid": "15130",
    "status": "read from a public controls table",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "bomberman_world",
+   "name": "Bomberman World",
+   "file": "profiles/bomberman_world.json",
+   "sha256": "f961548e10b97c0467f411ae0b0abafa3a9be6ff6c9dcc6bd2f0dc9abdc9f58c",
+   "exe": [
+    "BombermanWorld.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
   },
   {
    "id": "bully",
@@ -477,6 +501,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "madden_nfl_06",
+   "name": "Madden NFL 06",
+   "file": "profiles/madden_nfl_06.json",
+   "sha256": "6df80a977ea92e96b608bf2901ba81415d0c4d77c55cee87396a94da5d8aecbf",
+   "exe": [
+    "Madden06.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
+  },
+  {
    "id": "marvel_ultimate_alliance",
    "name": "Marvel: Ultimate Alliance",
    "file": "profiles/marvel_ultimate_alliance.json",
@@ -573,6 +609,30 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "metal_slug_x",
+   "name": "Metal Slug X",
+   "file": "profiles/metal_slug_x.json",
+   "sha256": "d5d176da3d53c53d6387cfb93e5114cab2aef50a49c992b8390227838d60bbf3",
+   "exe": [
+    "mslugx.exe"
+   ],
+   "steam_appid": "312610",
+   "status": "made with AI",
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "mr_driller",
+   "name": "Mr. Driller",
+   "file": "profiles/mr_driller.json",
+   "sha256": "08d514bba77113c7d460e8da6bda707ccf7dcabef6b3e8b97f9a3c1a19d59250",
+   "exe": [
+    "mrdriller.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
+  },
+  {
    "id": "nights_into_dreams",
    "name": "Nights into Dreams",
    "file": "profiles/nights_into_dreams.json",
@@ -609,6 +669,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "over_the_hedge",
+   "name": "Over the Hedge",
+   "file": "profiles/over_the_hedge.json",
+   "sha256": "00e98b5512141e1f4da71a1fef3654f57b75b500775c7f509770d1d8e58361cf",
+   "exe": [
+    "Game.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
+  },
+  {
    "id": "pandemonium",
    "name": "Pandemonium!",
    "file": "profiles/pandemonium.json",
@@ -619,6 +691,18 @@
    "steam_appid": "243020",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "powerslave",
+   "name": "PowerSlave",
+   "file": "profiles/powerslave.json",
+   "sha256": "e6e00725445206b9162d57c6ecdc8547ade42502c67795e72a30123cace0c6a6",
+   "exe": [
+    "dosbox.exe"
+   ],
+   "steam_appid": "1260020",
+   "status": "made with AI",
+   "updated": "2026-12-02"
   },
   {
    "id": "prince_of_persia_the_two_thrones",
@@ -1032,6 +1116,18 @@
    "steam_appid": "331750",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "wallace_gromit_in_project_zoo",
+   "name": "Wallace & Gromit in Project Zoo",
+   "file": "profiles/wallace_gromit_in_project_zoo.json",
+   "sha256": "95189c7bcdc42c62e749d61b203c3ab86a73a2cf52f12bdb8d447e92793846cd",
+   "exe": [
+    "ProjectZoo.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-02"
   },
   {
    "id": "walt_disney_world_quest_magical_racing_tour",

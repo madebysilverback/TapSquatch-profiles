@@ -1,0 +1,144 @@
+{
+  "id": "over_the_hedge",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-02",
+  "name": "Over the Hedge",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "Game.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q3284341",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Activision\\Over the Hedge\\Save\\savegame\\settings##"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "over",
+      "hedge"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller settings are configured in-game.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Over_the_Hedge/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Over_the_Hedge"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "circle": {
+      "action": "Interact",
+      "commands": [
+        "Interact",
+        "Shoot"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "square": {
+      "action": "Melee Attack",
+      "commands": [
+        "Melee Attack",
+        "Smash"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "triangle": {
+      "action": "Energy Attack",
+      "commands": [
+        "Energy Attack",
+        "Special attack"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l1": {
+      "action": "Change Weapon",
+      "commands": [
+        "Change Weapon"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Sneak",
+      "commands": [
+        "Sneak"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r2": {
+      "action": "Change Character",
+      "commands": [
+        "Change Character",
+        "Switch characters"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "options": {
+      "action": "Pause game",
+      "commands": [
+        "Pause game",
+        "Mission objectives"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move Character"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move Character"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move Character"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move Character"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

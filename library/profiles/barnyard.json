@@ -1,0 +1,137 @@
+{
+  "id": "barnyard",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-02",
+  "name": "Barnyard",
+  "playstation_version": "PS2",
+  "exe": [
+    "Barnyard.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q2736373",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKEY_CURRENT_USER\\Software\\THQ\\Barnyard"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "barnyard"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Enable controller support by adding the ControllerEnabled DWORD value set to 1 in the Windows registry.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Barnyard/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Barnyard"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Action",
+      "commands": [
+        "Action"
+      ],
+      "default_key": "ENTER"
+    },
+    "triangle": {
+      "action": "Inventory",
+      "commands": [
+        "Inventory"
+      ],
+      "default_key": "I"
+    },
+    "circle": {
+      "action": "Brake",
+      "commands": [
+        "Brake"
+      ],
+      "default_key": "S"
+    },
+    "l1": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r1": {
+      "action": "Squirt milk",
+      "commands": [
+        "Squirt milk"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Aim",
+      "commands": [
+        "Aim"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r3": {
+      "action": "Center camera",
+      "commands": [
+        "Center camera"
+      ],
+      "default_key": "DOWN"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "wallace_gromit_in_project_zoo",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-02",
+  "name": "Wallace & Gromit in Project Zoo",
+  "playstation_version": "PS2",
+  "exe": [
+    "ProjectZoo.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q2542525",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%PROGRAMDATA%\\ProjectZoo\\Controls.txt"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "project",
+      "zoo"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls mapped to match the PlayStation 2 manual layout via Controls.txt.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Wallace_&_Gromit_in_Project_Zoo"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump",
+        "Special",
+        "Select"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Fire",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "E"
+    },
+    "triangle": {
+      "action": "Use",
+      "commands": [
+        "Use"
+      ],
+      "default_key": "F"
+    },
+    "circle": {
+      "action": "Inventory",
+      "commands": [
+        "Inventory",
+        "Back"
+      ],
+      "default_key": "I"
+    },
+    "l1": {
+      "action": "Look",
+      "commands": [
+        "Look"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Roll",
+      "commands": [
+        "Roll"
+      ],
+      "default_key": "R"
+    },
+    "options": {
+      "action": "Start",
+      "commands": [
+        "Start"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
