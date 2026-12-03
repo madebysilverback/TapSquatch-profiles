@@ -1,0 +1,146 @@
+{
+  "id": "castle_crashers",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Castle Crashers",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "castle.exe"
+  ],
+  "steam_appid": "204360",
+  "wikidata": "Q640567",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%STEAM%\\userdata\\%UID%\\204360\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "castle",
+      "crashers"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure Steam Input is configured correctly or use an XInput wrapper if using DualSense.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Castle_Crashers/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Castle_Crashers"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Light Attack",
+      "commands": [
+        "Light Attack"
+      ],
+      "default_key": "D"
+    },
+    "triangle": {
+      "action": "Heavy Attack",
+      "commands": [
+        "Heavy Attack"
+      ],
+      "default_key": "W"
+    },
+    "circle": {
+      "action": "Use Item",
+      "commands": [
+        "Use Item"
+      ],
+      "default_key": "A"
+    },
+    "l1": {
+      "action": "Previous Item",
+      "commands": [
+        "Previous Item"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Next Item",
+      "commands": [
+        "Next Item"
+      ],
+      "default_key": "E"
+    },
+    "l2": {
+      "action": "Block",
+      "commands": [
+        "Block"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r2": {
+      "action": "Magic",
+      "commands": [
+        "Magic"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l3": {
+      "action": "Push to Talk",
+      "commands": [
+        "Push to Talk"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "options": {
+      "action": "Stats",
+      "commands": [
+        "Stats"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

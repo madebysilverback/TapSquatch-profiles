@@ -1,0 +1,159 @@
+{
+  "id": "star_wars_republic_commando",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Star Wars: Republic Commando",
+  "playstation_version": "PS4",
+  "exe": [
+    "SWRepublicCommando.exe"
+  ],
+  "steam_appid": "6000",
+  "wikidata": "Q862542",
+  "overlay_button": "ps",
+  "config_hints": [
+    "GameData\\Save\\Profile_*\\User.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "republic",
+      "commando"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tapsquatch maps your DualSense controller layout to match the PlayStation version of Star Wars: Republic Commando.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Star_Wars:_Republic_Commando/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Star_Wars:_Republic_Commando"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Melee Attack",
+      "commands": [
+        "Melee Attack"
+      ],
+      "default_key": "E"
+    },
+    "square": {
+      "action": "Reload",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Use",
+      "commands": [
+        "Use"
+      ],
+      "default_key": "F"
+    },
+    "l1": {
+      "action": "Cycle Detonator",
+      "commands": [
+        "Cycle Detonator"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Cycle Visor Mode",
+      "commands": [
+        "Cycle Visor Mode"
+      ],
+      "default_key": "X"
+    },
+    "l2": {
+      "action": "Throw Detonator",
+      "commands": [
+        "Throw Detonator"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Fire",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l3": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "C"
+    },
+    "r3": {
+      "action": "Zoom",
+      "commands": [
+        "Zoom"
+      ],
+      "default_key": "Z"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "touchpad": {
+      "action": "Quick Save",
+      "commands": [
+        "Quick Save"
+      ],
+      "default_key": "F5"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

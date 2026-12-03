@@ -1,0 +1,169 @@
+{
+  "id": "enslaved_odyssey_to_the_west",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Enslaved: Odyssey to the West",
+  "playstation_version": "PS3",
+  "exe": [
+    "Enslaved.exe"
+  ],
+  "steam_appid": "245280",
+  "wikidata": "Q379438",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\My Games\\UnrealEngine3\\MonkeyGame\\Config\\MonkeyInput.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "odyssey",
+      "west"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controller mappings can be customized in MonkeyInput.ini.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Enslaved:_Odyssey_to_the_West/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Enslaved:_Odyssey_to_the_West"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump, climb",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Normal attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "J",
+      "check": true
+    },
+    "triangle": {
+      "action": "Strong attack",
+      "commands": [
+        "StrongAttack"
+      ],
+      "default_key": "K",
+      "check": true
+    },
+    "circle": {
+      "action": "Takedown",
+      "commands": [
+        "Takedown"
+      ],
+      "default_key": "L",
+      "check": true
+    },
+    "l1": {
+      "action": "Look at trip, Command Menu",
+      "commands": [
+        "CommandMenu"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Yell",
+      "commands": [
+        "Yell"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l2": {
+      "action": "Aim staff",
+      "commands": [
+        "Aim"
+      ],
+      "default_key": "LALT",
+      "check": true
+    },
+    "r2": {
+      "action": "Shield",
+      "commands": [
+        "Shield"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r3": {
+      "action": "Get on/off Cloud",
+      "commands": [
+        "Cloud"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Select Plasma Blast ammo",
+      "commands": [
+        "PlasmaBlast"
+      ],
+      "default_key": "1",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Select Stun Blast ammo",
+      "commands": [
+        "StunBlast"
+      ],
+      "default_key": "2",
+      "check": true
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

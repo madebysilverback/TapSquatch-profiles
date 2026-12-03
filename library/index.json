@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-03T20:40:06Z",
- "count": 192,
+ "updated": "2026-12-03T23:40:34Z",
+ "count": 198,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -309,6 +309,18 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "borderlands_the_pre_sequel",
+   "name": "Borderlands: The Pre-Sequel",
+   "file": "profiles/borderlands_the_pre_sequel.json",
+   "sha256": "cd279ae2bb61c8b71fcfa8dd6233f7db7b6a98932bb4f9abf7a2df6232c6c535",
+   "exe": [
+    "Launcher.exe"
+   ],
+   "steam_appid": "261640",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "brave",
    "name": "Brave",
    "file": "profiles/brave.json",
@@ -416,6 +428,18 @@
    "steam_appid": "331160",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "castle_crashers",
+   "name": "Castle Crashers",
+   "file": "profiles/castle_crashers.json",
+   "sha256": "1ba20df84345ed5f611f9495b0ceb3bef680a93c3ced94a8907ddca4efa08557",
+   "exe": [
+    "castle.exe"
+   ],
+   "steam_appid": "204360",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "catwoman",
@@ -711,6 +735,18 @@
    "steam_appid": "38490",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "enslaved_odyssey_to_the_west",
+   "name": "Enslaved: Odyssey to the West",
+   "file": "profiles/enslaved_odyssey_to_the_west.json",
+   "sha256": "cff434ad6e7a7b658f8a89dd3e297f9fbb4322c6d83492679984bd54260e5966",
+   "exe": [
+    "Enslaved.exe"
+   ],
+   "steam_appid": "245280",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "enter_the_matrix",
@@ -1922,6 +1958,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "star_wars_republic_commando",
+   "name": "Star Wars: Republic Commando",
+   "file": "profiles/star_wars_republic_commando.json",
+   "sha256": "711716778e7502fd1c6a0488df7a4741dcb0504cba58418920268596aece5beb",
+   "exe": [
+    "SWRepublicCommando.exe"
+   ],
+   "steam_appid": "6000",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "star_wars_starfighter",
    "name": "Star Wars: Starfighter",
    "file": "profiles/star_wars_starfighter.json",
@@ -1944,6 +1992,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "tales_of_arise",
+   "name": "Tales of Arise",
+   "file": "profiles/tales_of_arise.json",
+   "sha256": "17d6a7c1121fadb41c6976d4ace6d1f9cac9b3f84aa57f6e5b13f09c866561c0",
+   "exe": [
+    "Tales of Arise.exe"
+   ],
+   "steam_appid": "740130",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
   },
   {
    "id": "tales_of_symphonia",
@@ -2065,6 +2125,18 @@
    "steam_appid": "212630",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "tom_clancy_s_rainbow_six_vegas",
+   "name": "Tom Clancy's Rainbow Six: Vegas",
+   "file": "profiles/tom_clancy_s_rainbow_six_vegas.json",
+   "sha256": "9b9d775c4eb0fd030dac0563982c6c0c87276c1966b5da9e94cc560b02d2219d",
+   "exe": [
+    "R6Vegas_Game.exe"
+   ],
+   "steam_appid": "13540",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "tom_clancy_s_rainbow_six_vegas_2",
