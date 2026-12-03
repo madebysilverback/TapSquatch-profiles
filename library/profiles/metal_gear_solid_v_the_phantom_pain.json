@@ -1,0 +1,116 @@
+{
+  "id": "metal_gear_solid_v_the_phantom_pain",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-03",
+  "name": "Metal Gear Solid V: The Phantom Pain",
+  "playstation_version": "PS3",
+  "exe": [
+    "mgsvtpp.exe"
+  ],
+  "steam_appid": "287700",
+  "wikidata": "Q717600",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "phantom",
+      "pain"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Metal_Gear_Solid_V:_The_Phantom_Pain/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_V:_The_Phantom_Pain"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "desc Change Stance",
+      "commands": [
+        "DescChangeStance"
+      ],
+      "default_key": "C"
+    },
+    "l1": {
+      "action": "desc Radio",
+      "commands": [
+        "DescRadio"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "desc Binoculars",
+      "commands": [
+        "DescBinoculars",
+        "ChangeView"
+      ],
+      "default_key": "F"
+    },
+    "l3": {
+      "action": "desc Dash",
+      "commands": [
+        "DescDash"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r3": {
+      "action": "desc Switch Shoulder View",
+      "commands": [
+        "DescSwitchShoulderView",
+        "Zoom"
+      ],
+      "default_key": "V"
+    },
+    "create": {
+      "action": "desc Pause",
+      "commands": [
+        "DescPause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "options": {
+      "action": "desc iDroid",
+      "commands": [
+        "DescIdroid"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

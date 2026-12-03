@@ -1,0 +1,188 @@
+{
+  "id": "dark_souls_ii",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Dark Souls II",
+  "playstation_version": "PS3",
+  "exe": [
+    "DarkSoulsII.exe"
+  ],
+  "steam_appid": "236430",
+  "wikidata": "Q3702740",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%APPDATA%\\DarkSoulsII\\GraphicsConfig.xml"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "souls",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure you configure your key bindings in the in-game settings to match the profile defaults.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Dark_Souls_II/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Dark_Souls_II"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Interact",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "ENTER"
+    },
+    "circle": {
+      "action": "Backstep / Roll / Dash",
+      "commands": [
+        "Backstep",
+        "Roll",
+        "Dash"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Use item",
+      "commands": [
+        "UseItem"
+      ],
+      "default_key": "Q"
+    },
+    "triangle": {
+      "action": "Wield weapon two-handed",
+      "commands": [
+        "TwoHandWeapon"
+      ],
+      "default_key": "E"
+    },
+    "l1": {
+      "action": "Regular attack with left-hand weapon",
+      "commands": [
+        "LeftAttack"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r1": {
+      "action": "Regular attack with right-hand weapon",
+      "commands": [
+        "RightAttack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Strong attack with left-hand weapon",
+      "commands": [
+        "LeftStrongAttack"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r2": {
+      "action": "Strong attack with right-hand weapon",
+      "commands": [
+        "RightStrongAttack"
+      ],
+      "default_key": "LALT"
+    },
+    "l3": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "F"
+    },
+    "r3": {
+      "action": "Reset camera",
+      "commands": [
+        "ResetCamera"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Switch spell",
+      "commands": [
+        "SwitchSpell"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Switch left-hand weapon",
+      "commands": [
+        "SwitchLeftWeapon"
+      ],
+      "default_key": "LEFT",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Switch right-hand weapon",
+      "commands": [
+        "SwitchRightWeapon"
+      ],
+      "default_key": "RIGHT",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Switch item",
+      "commands": [
+        "SwitchItem"
+      ],
+      "default_key": "DOWN",
+      "check": true
+    },
+    "options": {
+      "action": "Open Gesture menu",
+      "commands": [
+        "OpenGestureMenu"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

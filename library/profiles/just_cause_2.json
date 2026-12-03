@@ -1,0 +1,157 @@
+{
+  "id": "just_cause_2",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Just Cause 2",
+  "playstation_version": "PS3",
+  "exe": [
+    "JustCause2.exe"
+  ],
+  "steam_appid": "8190",
+  "wikidata": "Q1114167",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Square Enix\\Just Cause 2\\Saves\\JC2Settings"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "cause",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Just Cause 2 natively supports XInput controllers only; an XInput wrapper is required for DualSense.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Just_Cause_2/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Just_Cause_2"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump/Open Parachute",
+      "commands": [
+        "Jump",
+        "Open Parachute"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Melee Attack/Stunt Jump",
+      "commands": [
+        "Melee",
+        "Stunt Jump"
+      ],
+      "default_key": "V",
+      "check": true
+    },
+    "square": {
+      "action": "Reload",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Action",
+      "commands": [
+        "Action",
+        "Exit Vehicle"
+      ],
+      "default_key": "E"
+    },
+    "l1": {
+      "action": "Grappling Hook",
+      "commands": [
+        "Grapple"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Dodge/Sprint",
+      "commands": [
+        "Sprint",
+        "Dodge"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "l2": {
+      "action": "Throw Grenade/Fire Second Weapon",
+      "commands": [
+        "Throw Grenade",
+        "Secondary Fire"
+      ],
+      "default_key": "MOUSE_RIGHT",
+      "check": true
+    },
+    "r2": {
+      "action": "Fire Weapon",
+      "commands": [
+        "Fire",
+        "Accelerate"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l3": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r3": {
+      "action": "Fine Aim/Use Scope",
+      "commands": [
+        "Zoom",
+        "Fine Aim"
+      ],
+      "default_key": "CAPSLOCK",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

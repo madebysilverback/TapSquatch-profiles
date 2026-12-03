@@ -1,0 +1,152 @@
+{
+  "id": "borderlands_2",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Borderlands 2",
+  "playstation_version": "PS3",
+  "exe": [
+    "Launcher.exe"
+  ],
+  "steam_appid": "49520",
+  "wikidata": "Q893422",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%DOCUMENTS%\\My Games\\Borderlands 2\\WillowGame\\Config\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "borderlands",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Uses PS3 layout mapped to default PC key bindings.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Borderlands_2/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Borderlands_2"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "C"
+    },
+    "square": {
+      "action": "Reload weapon",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Cycle weapon",
+      "commands": [
+        "CycleWeapon"
+      ],
+      "default_key": "WHEEL_UP"
+    },
+    "l1": {
+      "action": "Aim",
+      "commands": [
+        "Aim"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r1": {
+      "action": "Fire weapon",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Use action skill",
+      "commands": [
+        "ActionSkill"
+      ],
+      "default_key": "F"
+    },
+    "r2": {
+      "action": "Grenade",
+      "commands": [
+        "Grenade"
+      ],
+      "default_key": "G"
+    },
+    "l3": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r3": {
+      "action": "Melee",
+      "commands": [
+        "Melee"
+      ],
+      "default_key": "V"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

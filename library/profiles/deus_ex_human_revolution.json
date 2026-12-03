@@ -1,0 +1,109 @@
+{
+  "id": "deus_ex_human_revolution",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-03",
+  "name": "Deus Ex: Human Revolution",
+  "playstation_version": "PS3",
+  "exe": [
+    "dxhr.exe"
+  ],
+  "steam_appid": "28050",
+  "wikidata": "Q642107",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "human",
+      "revolution"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Deus_Ex:_Human_Revolution/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Deus_Ex:_Human_Revolution"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "desc Jump",
+      "commands": [
+        "DescJump"
+      ],
+      "default_key": "SPACE"
+    },
+    "l2": {
+      "action": "desc Sprint",
+      "commands": [
+        "DescSprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l3": {
+      "action": "desc Crouch",
+      "commands": [
+        "DescCrouch"
+      ],
+      "default_key": "C"
+    },
+    "r2": {
+      "action": "desc Throw",
+      "commands": [
+        "DescThrow",
+        "DetonateGrenade"
+      ],
+      "default_key": "G"
+    },
+    "options": {
+      "action": "desc Pause Menu",
+      "commands": [
+        "DescPauseMenu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "create": {
+      "action": "desc Game Menu",
+      "commands": [
+        "DescGameMenu",
+        "Inventory"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

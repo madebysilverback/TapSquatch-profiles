@@ -1,0 +1,190 @@
+{
+  "id": "spider_man_miles_morales",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Spider-Man: Miles Morales",
+  "playstation_version": "PlayStation 4/5",
+  "exe": [
+    "MilesMorales.exe",
+    "i31_steam_Final.exe",
+    "i31_steam_FinalDM.exe",
+    "i31_steam_Release.exe"
+  ],
+  "steam_appid": "1817190",
+  "wikidata": "Q96216165",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Marvel's Spider-Man Miles Morales\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "miles",
+      "morales"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure your in-game key bindings match the default PC settings for proper mapping.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Marvel's_Spider-Man:_Miles_Morales/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Marvel's_Spider-Man:_Miles_Morales"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump/Web Zip",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Dodge",
+      "commands": [
+        "Dodge"
+      ],
+      "default_key": "LCTRL"
+    },
+    "square": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "triangle": {
+      "action": "Webstrike",
+      "commands": [
+        "Webstrike"
+      ],
+      "default_key": "F"
+    },
+    "l1": {
+      "action": "Venom Modifier",
+      "commands": [
+        "Venom Modifier"
+      ],
+      "default_key": "M"
+    },
+    "r1": {
+      "action": "Use Gadget/Select Gadget",
+      "commands": [
+        "Use Gadget"
+      ],
+      "default_key": "E"
+    },
+    "l2": {
+      "action": "Aim",
+      "commands": [
+        "Aim"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Swing/Sprint",
+      "commands": [
+        "Swing/Sprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l3": {
+      "action": "Perch/Dive",
+      "commands": [
+        "Perch/Dive"
+      ],
+      "default_key": "X"
+    },
+    "r3": {
+      "action": "Show Objectives",
+      "commands": [
+        "Show Objectives"
+      ],
+      "default_key": "V"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "touchpad": {
+      "action": "Open Map",
+      "commands": [
+        "Open Map"
+      ],
+      "default_key": "TAB"
+    },
+    "dpad_up": {
+      "action": "Camouflage",
+      "commands": [
+        "Camouflage"
+      ],
+      "default_key": "R"
+    },
+    "dpad_down": {
+      "action": "Heal",
+      "commands": [
+        "Heal"
+      ],
+      "default_key": "1"
+    },
+    "dpad_left": {
+      "action": "Photo Mode Shortcut",
+      "commands": [
+        "Photo Mode"
+      ],
+      "default_key": "P"
+    },
+    "dpad_right": {
+      "action": "Toggle Accessibility Contrast",
+      "commands": [
+        "Toggle Accessibility Contrast"
+      ],
+      "default_key": "G"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

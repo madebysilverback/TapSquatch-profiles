@@ -1,0 +1,103 @@
+{
+  "id": "resident_evil_zero",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Resident Evil Zero",
+  "playstation_version": "PS3",
+  "exe": [
+    "re0hd.exe"
+  ],
+  "steam_appid": "339340",
+  "wikidata": "Q1056069",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\CAPCOM\\RESIDENT EVIL 0 HD REMASTER\\config.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "evil",
+      "zero"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure your in-game key bindings match the default PC settings for proper layout mapping.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Resident_Evil/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Zero_HD_Remaster"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Action",
+      "commands": [
+        "Action"
+      ],
+      "default_key": "C"
+    },
+    "square": {
+      "action": "Run",
+      "commands": [
+        "Run"
+      ],
+      "default_key": "V"
+    },
+    "r1": {
+      "action": "Aim current weapon",
+      "commands": [
+        "Aim"
+      ],
+      "default_key": "X"
+    },
+    "options": {
+      "action": "Inventory screen",
+      "commands": [
+        "Inventory"
+      ],
+      "default_key": "Z"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Turn"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Turn"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

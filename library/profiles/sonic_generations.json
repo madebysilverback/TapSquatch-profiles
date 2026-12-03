@@ -1,0 +1,138 @@
+{
+  "id": "sonic_generations",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Sonic Generations",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "SonicGenerations.exe"
+  ],
+  "steam_appid": "71340",
+  "wikidata": "Q969764",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\My Games\\Sonic Generations\\Saved Games\\*.cfg"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "sonic",
+      "generations"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Keys can be remapped in the game's external configuration tool.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Sonic_Generations/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Sonic_Generations"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump",
+        "Air Dash",
+        "Homing Attack"
+      ],
+      "default_key": "S"
+    },
+    "square": {
+      "action": "Spin Dash",
+      "commands": [
+        "Spin Dash",
+        "Boost"
+      ],
+      "default_key": "A"
+    },
+    "circle": {
+      "action": "Duck",
+      "commands": [
+        "Duck",
+        "Spin Attack",
+        "Stomp",
+        "Slide"
+      ],
+      "default_key": "D"
+    },
+    "triangle": {
+      "action": "Special actions",
+      "commands": [
+        "Special actions",
+        "Lightspeed Dash"
+      ],
+      "default_key": "W"
+    },
+    "l1": {
+      "action": "Quick Step",
+      "commands": [
+        "Quick Step"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Quick Step",
+      "commands": [
+        "Quick Step"
+      ],
+      "default_key": "E"
+    },
+    "l2": {
+      "action": "Drift",
+      "commands": [
+        "Drift"
+      ],
+      "default_key": "1"
+    },
+    "r2": {
+      "action": "Drift",
+      "commands": [
+        "Drift"
+      ],
+      "default_key": "3"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

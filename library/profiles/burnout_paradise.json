@@ -1,0 +1,156 @@
+{
+  "id": "burnout_paradise",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Burnout Paradise",
+  "playstation_version": "PS3",
+  "exe": [
+    "BurnoutParadise.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q1016838",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\Criterion Games\\Burnout Paradise\\settings.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "burnout",
+      "paradise"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller options are enabled in Burnout Paradise before playing.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Burnout_Paradise/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Burnout_Paradise"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "l2": {
+      "action": "Brake/reverse",
+      "commands": [
+        "Brake",
+        "Reverse"
+      ],
+      "default_key": "S",
+      "check": true
+    },
+    "r2": {
+      "action": "Accelerate",
+      "commands": [
+        "Accelerate"
+      ],
+      "default_key": "W",
+      "check": true
+    },
+    "l1": {
+      "action": "Rear View",
+      "commands": [
+        "RearView"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Next Song",
+      "commands": [
+        "NextSong"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "cross": {
+      "action": "Boost",
+      "commands": [
+        "Boost"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "square": {
+      "action": "E-Brake or Handbrake",
+      "commands": [
+        "Handbrake"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "triangle": {
+      "action": "Change View",
+      "commands": [
+        "ChangeView"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Road Rules",
+      "commands": [
+        "RoadRules"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Easy Drive Menu",
+      "commands": [
+        "EasyDrive"
+      ],
+      "default_key": "RIGHT",
+      "check": true
+    },
+    "options": {
+      "action": "Details",
+      "commands": [
+        "Details"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "SteerForward"
+    ],
+    "up_default": "NONE",
+    "down_commands": [
+      "SteerBackward"
+    ],
+    "down_default": "NONE",
+    "left_commands": [
+      "SteerLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "SteerRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

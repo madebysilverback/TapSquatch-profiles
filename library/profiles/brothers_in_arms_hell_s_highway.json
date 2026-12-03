@@ -1,0 +1,176 @@
+{
+  "id": "brothers_in_arms_hell_s_highway",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Brothers in Arms: Hell's Highway",
+  "playstation_version": "PS3",
+  "exe": [
+    "biahh.exe"
+  ],
+  "steam_appid": "15390",
+  "wikidata": "Q850092",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\My Games\\BIA Hells Highway\\SumacGame\\Config\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "hell",
+      "highway"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls mapped from the Windows version to match standard PS3 layout equivalents.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Brothers_in_Arms:_Hell's_Highway/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Brothers_in_Arms:_Hell's_Highway"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "triangle": {
+      "action": "Use/Reload",
+      "commands": [
+        "Use",
+        "Reload"
+      ],
+      "default_key": "E"
+    },
+    "circle": {
+      "action": "Throw Grenade",
+      "commands": [
+        "ThrowGrenade"
+      ],
+      "default_key": "F"
+    },
+    "square": {
+      "action": "Reload",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "cross": {
+      "action": "Vault/Sprint",
+      "commands": [
+        "Vault",
+        "Sprint"
+      ],
+      "default_key": "SPACE"
+    },
+    "l1": {
+      "action": "Cycle Team",
+      "commands": [
+        "CycleTeam"
+      ],
+      "default_key": "TAB"
+    },
+    "r1": {
+      "action": "Fire",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Zoom",
+      "commands": [
+        "Zoom"
+      ],
+      "default_key": "M"
+    },
+    "r2": {
+      "action": "Alt Fire/Command",
+      "commands": [
+        "AltFire",
+        "Command"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "l3": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "C"
+    },
+    "r3": {
+      "action": "Dig In",
+      "commands": [
+        "DigIn"
+      ],
+      "default_key": "Q"
+    },
+    "dpad_up": {
+      "action": "Fall In",
+      "commands": [
+        "FallIn"
+      ],
+      "default_key": "4"
+    },
+    "dpad_left": {
+      "action": "Select Team 1",
+      "commands": [
+        "SelectTeam1"
+      ],
+      "default_key": "1"
+    },
+    "dpad_down": {
+      "action": "Select Team 2",
+      "commands": [
+        "SelectTeam2"
+      ],
+      "default_key": "2"
+    },
+    "dpad_right": {
+      "action": "Select Team 3",
+      "commands": [
+        "SelectTeam3"
+      ],
+      "default_key": "3"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-03T09:16:39Z",
- "count": 146,
+ "updated": "2026-12-03T12:40:39Z",
+ "count": 173,
  "profiles": [
   {
    "id": "ace_combat_zero_the_belkan_war",
@@ -125,6 +125,31 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "batman_arkham_knight",
+   "name": "Batman: Arkham Knight",
+   "file": "profiles/batman_arkham_knight.json",
+   "sha256": "bda6f1e4fb730b2c72b3de721adf652c80a06d3bcb096c35a831aa76f22b8354",
+   "exe": [
+    "BatmanAK.exe"
+   ],
+   "steam_appid": "208650",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "batman_arkham_origins",
+   "name": "Batman: Arkham Origins",
+   "file": "profiles/batman_arkham_origins.json",
+   "sha256": "072a825ea9223b198bd39afe47aa9e52223ec4ca60405737d475056ccbc57955",
+   "exe": [
+    "BatmanOrigins.exe",
+    "BatmanOriginsOnline.exe"
+   ],
+   "steam_appid": "209000",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "battlefield_3",
    "name": "Battlefield 3",
    "file": "profiles/battlefield_3.json",
@@ -133,6 +158,18 @@
     "bf3.exe"
    ],
    "steam_appid": "1238820",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "bayonetta",
+   "name": "Bayonetta",
+   "file": "profiles/bayonetta.json",
+   "sha256": "7b5f6ce4b96a3e9cce7700b41094c9032d65570b882deb2673a358e333eecf70",
+   "exe": [
+    "Bayonetta.exe"
+   ],
+   "steam_appid": "460790",
    "status": "made with AI",
    "updated": "2026-12-03"
   },
@@ -159,6 +196,18 @@
    ],
    "steam_appid": "7670",
    "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "bioshock_2",
+   "name": "BioShock 2",
+   "file": "profiles/bioshock_2.json",
+   "sha256": "c91c6577b7fcf612d60e176dda004af37c93c564d1e6fdad64794a5cdcdfa3a0",
+   "exe": [
+    "Bioshock2Launcher.exe"
+   ],
+   "steam_appid": "8850",
+   "status": "read from a public controls table",
    "updated": "2026-12-03"
   },
   {
@@ -199,6 +248,30 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "borderlands",
+   "name": "Borderlands",
+   "file": "profiles/borderlands.json",
+   "sha256": "64bd0037e1859f2abc4f19bf03488b927195dda3f5eaba7527774abd95107ca9",
+   "exe": [
+    "Borderlands.exe"
+   ],
+   "steam_appid": "8980",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "borderlands_2",
+   "name": "Borderlands 2",
+   "file": "profiles/borderlands_2.json",
+   "sha256": "109fa47681a1bf5bb91c69be68afae1423dfa91b084affcb42d42e0167df829a",
+   "exe": [
+    "Launcher.exe"
+   ],
+   "steam_appid": "49520",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "brave",
    "name": "Brave",
    "file": "profiles/brave.json",
@@ -211,6 +284,18 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "brothers_in_arms_hell_s_highway",
+   "name": "Brothers in Arms: Hell's Highway",
+   "file": "profiles/brothers_in_arms_hell_s_highway.json",
+   "sha256": "34983c073f190b7eb65c0f28f627e72cdaeb279216285e314da77267e15c3fe8",
+   "exe": [
+    "biahh.exe"
+   ],
+   "steam_appid": "15390",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "bully",
    "name": "Bully",
    "file": "profiles/bully.json",
@@ -221,6 +306,18 @@
    "steam_appid": "12200",
    "status": "read from a public controls table",
    "updated": "2026-11-25"
+  },
+  {
+   "id": "burnout_paradise",
+   "name": "Burnout Paradise",
+   "file": "profiles/burnout_paradise.json",
+   "sha256": "ec05463e26a0ee0bbbaab2a2f7822c73e8423c56fb9fd7dbad1275a4db06ad8c",
+   "exe": [
+    "BurnoutParadise.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "call_of_duty_advanced_warfare",
@@ -345,6 +442,30 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "dark_souls_ii",
+   "name": "Dark Souls II",
+   "file": "profiles/dark_souls_ii.json",
+   "sha256": "74a6a2e067979b65badc90bfb0604d804fd56bd0a8645216c46be20a730edb6b",
+   "exe": [
+    "DarkSoulsII.exe"
+   ],
+   "steam_appid": "236430",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "dark_souls_iii",
+   "name": "Dark Souls III",
+   "file": "profiles/dark_souls_iii.json",
+   "sha256": "86256971334c2e55e39eb3a6acb6cd75258528954d0af6aba796ecae77fde014",
+   "exe": [
+    "DarkSoulsIII.exe"
+   ],
+   "steam_appid": "374320",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "de_blob_2",
    "name": "de Blob 2",
    "file": "profiles/de_blob_2.json",
@@ -356,6 +477,18 @@
    "steam_appid": "563190",
    "status": "read from a public controls table",
    "updated": "2026-12-02"
+  },
+  {
+   "id": "dead_rising_2",
+   "name": "Dead Rising 2",
+   "file": "profiles/dead_rising_2.json",
+   "sha256": "72ca671561e2f9fec8ec69957d25c8afbf68522c8fc9ffd4240aecf33c0ecd8b",
+   "exe": [
+    "deadrising2.exe"
+   ],
+   "steam_appid": "45740",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "death_stranding",
@@ -381,6 +514,31 @@
     "DELTARUNE.exe"
    ],
    "steam_appid": "1671210",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "deus_ex_human_revolution",
+   "name": "Deus Ex: Human Revolution",
+   "file": "profiles/deus_ex_human_revolution.json",
+   "sha256": "a34f23b46e7f7a639e00b0ce14a942dc5668bd986f9b94252b6f383a5f04d9ce",
+   "exe": [
+    "dxhr.exe"
+   ],
+   "steam_appid": "28050",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "devil_may_cry_4",
+   "name": "Devil May Cry 4",
+   "file": "profiles/devil_may_cry_4.json",
+   "sha256": "8e232cf4a8f0bb4f654df46cd27c1a471b6bbd224e2da59578a51d40b805ad22",
+   "exe": [
+    "DevilMayCry4_DX10.exe",
+    "DevilMayCry4_DX9.exe"
+   ],
+   "steam_appid": "45700",
    "status": "made with AI",
    "updated": "2026-12-03"
   },
@@ -432,6 +590,18 @@
    "steam_appid": "225140",
    "status": "made with AI",
    "updated": "2026-11-27"
+  },
+  {
+   "id": "duke_nukem_forever",
+   "name": "Duke Nukem Forever",
+   "file": "profiles/duke_nukem_forever.json",
+   "sha256": "a16d2c324cc1a73eab536e7611a6f717990ed362c69d354cd1e03a36018d7085",
+   "exe": [
+    "DukeForever.exe"
+   ],
+   "steam_appid": "57900",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
   },
   {
    "id": "dynasty_warriors_5",
@@ -750,6 +920,19 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "injustice_gods_among_us",
+   "name": "Injustice: Gods Among Us",
+   "file": "profiles/injustice_gods_among_us.json",
+   "sha256": "666fe9b79c5ab0ac9be49e815491a71ca61187273de6498eb164ae696dfed22b",
+   "exe": [
+    "Injustice.exe",
+    "InjusticeLauncher.exe"
+   ],
+   "steam_appid": "242700",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "jersey_devil",
    "name": "Jersey Devil",
    "file": "profiles/jersey_devil.json",
@@ -772,6 +955,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "just_cause_2",
+   "name": "Just Cause 2",
+   "file": "profiles/just_cause_2.json",
+   "sha256": "a73298269b846ca34561a34015a51f5ae1f2bd9b430b425fa971e89a0acf1745",
+   "exe": [
+    "JustCause2.exe"
+   ],
+   "steam_appid": "8190",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "legacy_of_kain_soul_reaver",
@@ -955,6 +1150,18 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "medal_of_honor",
+   "name": "Medal of Honor",
+   "file": "profiles/medal_of_honor.json",
+   "sha256": "b97952fef73b7523982d045a71488c6f808eec08fa01fd140d9c16436c14c8c0",
+   "exe": [
+    "moh.exe"
+   ],
+   "steam_appid": "47790",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "mega_man_legends",
    "name": "Mega Man Legends",
    "file": "profiles/mega_man_legends.json",
@@ -1015,6 +1222,30 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "metal_gear_rising_revengeance",
+   "name": "Metal Gear Rising: Revengeance",
+   "file": "profiles/metal_gear_rising_revengeance.json",
+   "sha256": "29c27bd6dc2df4a8ea6c18949ad93850f922aec55651e82c6b119b63d2b126fc",
+   "exe": [
+    "METAL GEAR RISING REVENGEANCE.exe"
+   ],
+   "steam_appid": "235460",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "metal_gear_solid_v_the_phantom_pain",
+   "name": "Metal Gear Solid V: The Phantom Pain",
+   "file": "profiles/metal_gear_solid_v_the_phantom_pain.json",
+   "sha256": "c0e7e455e7f077244c84313edd96eae9b12f07e2c4fd365355394bd4e526e761",
+   "exe": [
+    "mgsvtpp.exe"
+   ],
+   "steam_appid": "287700",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "metal_slug_3",
    "name": "Metal Slug 3",
    "file": "profiles/metal_slug_3.json",
@@ -1073,6 +1304,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-02"
+  },
+  {
+   "id": "need_for_speed_hot_pursuit",
+   "name": "Need for Speed: Hot Pursuit",
+   "file": "profiles/need_for_speed_hot_pursuit.json",
+   "sha256": "b301c465178b871e2df3a0aa0559ee1d34f7ef6d6e56ac2e7f12b09c30291a65",
+   "exe": [
+    "NFS11.exe"
+   ],
+   "steam_appid": "47870",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "nights_into_dreams",
@@ -1196,6 +1439,18 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "prototype",
+   "name": "Prototype",
+   "file": "profiles/prototype.json",
+   "sha256": "820e6ade098e1d01f784eebf1eec5a7535005527b37c5663b6714a57f05dce15",
+   "exe": [
+    "prototypef.exe"
+   ],
+   "steam_appid": "10150",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "quake",
    "name": "Quake",
    "file": "profiles/quake.json",
@@ -1221,6 +1476,30 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "rayman_legends",
+   "name": "Rayman Legends",
+   "file": "profiles/rayman_legends.json",
+   "sha256": "f01f22afedb47c16b387bbb16c56fbc27ab4c0a95351fb22101035efe9b23465",
+   "exe": [
+    "Rayman Legends.exe"
+   ],
+   "steam_appid": "242550",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "rayman_origins",
+   "name": "Rayman Origins",
+   "file": "profiles/rayman_origins.json",
+   "sha256": "dac5f44d6558ff664b42c1be4dea79e5915a75d40eca90aeea76c061ecdec44e",
+   "exe": [
+    "Rayman Origins.exe"
+   ],
+   "steam_appid": "207490",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "red_dead_redemption",
    "name": "Red Dead Redemption",
    "file": "profiles/red_dead_redemption.json",
@@ -1244,6 +1523,18 @@
    "steam_appid": "4249120",
    "status": "made with AI",
    "updated": "2026-11-26"
+  },
+  {
+   "id": "resident_evil_zero",
+   "name": "Resident Evil Zero",
+   "file": "profiles/resident_evil_zero.json",
+   "sha256": "2a615c88c581c4fdf7a22b6106260490ee019ae9a855bcb3ff926c6cf76afa45",
+   "exe": [
+    "re0hd.exe"
+   ],
+   "steam_appid": "339340",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "samurai_warriors_2",
@@ -1318,6 +1609,18 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "sonic_generations",
+   "name": "Sonic Generations",
+   "file": "profiles/sonic_generations.json",
+   "sha256": "b0007ab06f8d9a42260e2d7e7b4e7328a53e43ba1c4c2ca9affde579a7d6ecf9",
+   "exe": [
+    "SonicGenerations.exe"
+   ],
+   "steam_appid": "71340",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "sonic_riders",
    "name": "Sonic Riders",
    "file": "profiles/sonic_riders.json",
@@ -1365,6 +1668,21 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "spider_man_miles_morales",
+   "name": "Spider-Man: Miles Morales",
+   "file": "profiles/spider_man_miles_morales.json",
+   "sha256": "2355d031acb3312e0c3955b6469735fec1451bf6643f3a2dc7c10a157bd12361",
+   "exe": [
+    "MilesMorales.exe",
+    "i31_steam_Final.exe",
+    "i31_steam_FinalDM.exe",
+    "i31_steam_Release.exe"
+   ],
+   "steam_appid": "1817190",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "spider_man_shattered_dimensions",
@@ -1741,6 +2059,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "wolfenstein_the_new_order",
+   "name": "Wolfenstein: The New Order",
+   "file": "profiles/wolfenstein_the_new_order.json",
+   "sha256": "2d46f7db980dd18017412dc6c55d20b6a6db3e9b4b107951a560ae8ff810fe7b",
+   "exe": [
+    "WolfNewOrder_x64.exe"
+   ],
+   "steam_appid": "201810",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "x_men_legends_ii_rise_of_apocalypse",

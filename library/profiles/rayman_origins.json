@@ -1,0 +1,147 @@
+{
+  "id": "rayman_origins",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Rayman Origins",
+  "playstation_version": "PS3",
+  "exe": [
+    "Rayman Origins.exe"
+  ],
+  "steam_appid": "207490",
+  "wikidata": "Q606894",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%HKCU%\\Software\\Ubisoft\\RaymanOrigins\\Settings\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "rayman",
+      "origins"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Select button mapping reflects Player 2 default (F2).",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Rayman_Origins/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Rayman_Origins"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "dpad_up": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Move",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "RIGHT"
+    },
+    "r2": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "cross": {
+      "action": "Jump / Hold to fly / Fire",
+      "commands": [
+        "Jump",
+        "Fire"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Hit / Hold for power attack / Inhale",
+      "commands": [
+        "Hit",
+        "Inhale"
+      ],
+      "default_key": "S"
+    },
+    "circle": {
+      "action": "Back",
+      "commands": [
+        "Back"
+      ],
+      "default_key": "BACKSPACE"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "create": {
+      "action": "Multiplayer bubble / leave game",
+      "commands": [
+        "Multiplayer bubble"
+      ],
+      "default_key": "F2"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

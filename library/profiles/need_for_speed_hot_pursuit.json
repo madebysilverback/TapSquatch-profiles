@@ -1,0 +1,166 @@
+{
+  "id": "need_for_speed_hot_pursuit",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Need for Speed: Hot Pursuit",
+  "playstation_version": "PS3",
+  "exe": [
+    "NFS11.exe"
+  ],
+  "steam_appid": "47870",
+  "wikidata": "Q837931",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Criterion Games\\Need for Speed(TM) Hot Pursuit\\config.NFS11Save"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "hot",
+      "pursuit"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls are fully remappable in-game.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Need_for_Speed:_Hot_Pursuit/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Need_for_Speed:_Hot_Pursuit"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "l2": {
+      "action": "Brake/Reverse",
+      "commands": [
+        "Brake/Reverse"
+      ],
+      "default_key": "S"
+    },
+    "r2": {
+      "action": "Accelerate",
+      "commands": [
+        "Accelerate"
+      ],
+      "default_key": "W"
+    },
+    "l1": {
+      "action": "Skip song / Hold to pause song",
+      "commands": [
+        "Skip song",
+        "Hold to pause song"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r1": {
+      "action": "Cycle camera position",
+      "commands": [
+        "Cycle camera position"
+      ],
+      "default_key": "V"
+    },
+    "cross": {
+      "action": "Nitro",
+      "commands": [
+        "Nitro"
+      ],
+      "default_key": "ENTER"
+    },
+    "square": {
+      "action": "Handbrake",
+      "commands": [
+        "Handbrake"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Toggle Headlights",
+      "commands": [
+        "Toggle Headlights"
+      ],
+      "default_key": "E"
+    },
+    "r3": {
+      "action": "Take Snapshot",
+      "commands": [
+        "Take Snapshot"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "dpad_up": {
+      "action": "Activate Turbo / Call for Helicopter",
+      "commands": [
+        "Activate Turbo (Racer)",
+        "Call for Helicopter (Cop)"
+      ],
+      "default_key": "I"
+    },
+    "dpad_left": {
+      "action": "Use EMP",
+      "commands": [
+        "Use EMP"
+      ],
+      "default_key": "J"
+    },
+    "dpad_right": {
+      "action": "Activate Jammer / Call for Roadblock",
+      "commands": [
+        "Activate Jammer (Racer)",
+        "Call for Roadblock (Cop)"
+      ],
+      "default_key": "L"
+    },
+    "dpad_down": {
+      "action": "Use Spike Strip",
+      "commands": [
+        "Use Spike Strip"
+      ],
+      "default_key": "K"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "NONE",
+    "down_commands": [],
+    "down_default": "NONE",
+    "left_commands": [
+      "Steer Left"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Steer Right"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

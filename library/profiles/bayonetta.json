@@ -1,0 +1,152 @@
+{
+  "id": "bayonetta",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Bayonetta",
+  "playstation_version": "PS3",
+  "exe": [
+    "Bayonetta.exe"
+  ],
+  "steam_appid": "460790",
+  "wikidata": "Q791569",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Bayonetta\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "bayonetta"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Uses PS3 button layout mappings for Bayonetta on PC.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Bayonetta/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Bayonetta"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Interact/Shoot",
+      "commands": [
+        "Interact",
+        "Shoot"
+      ],
+      "default_key": "E"
+    },
+    "triangle": {
+      "action": "Punch",
+      "commands": [
+        "Punch"
+      ],
+      "default_key": "I"
+    },
+    "circle": {
+      "action": "Kick",
+      "commands": [
+        "Kick"
+      ],
+      "default_key": "K"
+    },
+    "r2": {
+      "action": "Dodge",
+      "commands": [
+        "Dodge"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l2": {
+      "action": "Swap weapons",
+      "commands": [
+        "SwapWeapons"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Lock On",
+      "commands": [
+        "LockOn"
+      ],
+      "default_key": "LCTRL"
+    },
+    "l1": {
+      "action": "Taunt",
+      "commands": [
+        "Taunt"
+      ],
+      "default_key": "T"
+    },
+    "l3": {
+      "action": "Disengage Witch Walk",
+      "commands": [
+        "DisengageWitchWalk"
+      ],
+      "default_key": "C"
+    },
+    "options": {
+      "action": "Pause Menu",
+      "commands": [
+        "PauseMenu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "create": {
+      "action": "Game Menu",
+      "commands": [
+        "GameMenu"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "CharacterMovementForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "CharacterMovementBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "CharacterMovementLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "CharacterMovementRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

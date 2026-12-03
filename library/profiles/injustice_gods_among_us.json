@@ -1,0 +1,101 @@
+{
+  "id": "injustice_gods_among_us",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-03",
+  "name": "Injustice: Gods Among Us",
+  "playstation_version": "PS1",
+  "exe": [
+    "Injustice.exe",
+    "InjusticeLauncher.exe"
+  ],
+  "steam_appid": "242700",
+  "wikidata": "Q619427",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "gods",
+      "among"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Injustice:_Gods_Among_Us/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Injustice:_Gods_Among_Us"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "desc",
+      "commands": [
+        "Desc"
+      ],
+      "default_key": "G"
+    },
+    "r1": {
+      "action": "desc Interact",
+      "commands": [
+        "DescInteract"
+      ],
+      "default_key": "SPACE"
+    },
+    "l1": {
+      "action": "desc Meter Burn",
+      "commands": [
+        "DescMeterBurn"
+      ],
+      "default_key": "TAB"
+    },
+    "options": {
+      "action": "desc Pause Menu",
+      "commands": [
+        "DescPauseMenu"
+      ],
+      "default_key": "4"
+    },
+    "create": {
+      "action": "desc Reset When Training",
+      "commands": [
+        "DescResetWhenTraining"
+      ],
+      "default_key": "1"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
