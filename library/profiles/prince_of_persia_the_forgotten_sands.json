@@ -1,0 +1,184 @@
+{
+  "id": "prince_of_persia_the_forgotten_sands",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Prince of Persia: The Forgotten Sands",
+  "playstation_version": "PS3",
+  "exe": [
+    "Prince of Persia.exe"
+  ],
+  "steam_appid": "33320",
+  "wikidata": "Q917588",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKCU\\Software\\Ubisoft\\Prince of Persia - The Forgotten Sands\\1.0\\Engine\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "forgotten",
+      "sands"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller support is enabled in the game options.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Prince_of_Persia:_The_Forgotten_Sands/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Prince_of_Persia:_The_Forgotten_Sands"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "square": {
+      "action": "Sword (Attack)",
+      "commands": [
+        "Sword",
+        "Attack"
+      ],
+      "default_key": "MOUSE_LEFT",
+      "check": true
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "triangle": {
+      "action": "Kick, Dagger",
+      "commands": [
+        "Kick",
+        "Dagger"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "circle": {
+      "action": "Cancel Action (Let go), Roll/Dash (in ai",
+      "commands": [
+        "Cancel",
+        "Roll",
+        "Dash"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "l1": {
+      "action": "Recall",
+      "commands": [
+        "Recall"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Rewind",
+      "commands": [
+        "Rewind"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l2": {
+      "action": "Freeze",
+      "commands": [
+        "Freeze"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "r2": {
+      "action": "Wall run/interact",
+      "commands": [
+        "Interact",
+        "WallRun"
+      ],
+      "default_key": "MOUSE_RIGHT",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Stone Armor",
+      "commands": [
+        "StoneArmor"
+      ],
+      "default_key": "1",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Ice Blast",
+      "commands": [
+        "IceBlast"
+      ],
+      "default_key": "2",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Trail of Flame",
+      "commands": [
+        "TrailOfFlame"
+      ],
+      "default_key": "3",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Whirlwind",
+      "commands": [
+        "Whirlwind"
+      ],
+      "default_key": "4",
+      "check": true
+    },
+    "options": {
+      "action": "Pause/Menu",
+      "commands": [
+        "Pause",
+        "Menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

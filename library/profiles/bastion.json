@@ -1,0 +1,120 @@
+{
+  "id": "bastion",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-03",
+  "name": "Bastion",
+  "playstation_version": "PS1",
+  "exe": [
+    "Bastion.exe"
+  ],
+  "steam_appid": "107100",
+  "wikidata": "Q810662",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "bastion"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Bastion/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Bastion"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "desc Evade",
+      "commands": [
+        "DescEvade"
+      ],
+      "default_key": "SPACE"
+    },
+    "r2": {
+      "action": "desc Secret Skill",
+      "commands": [
+        "DescSecretSkill"
+      ],
+      "default_key": "Q"
+    },
+    "l2": {
+      "action": "desc Defend",
+      "commands": [
+        "DescDefend"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r3": {
+      "action": "desc Reload",
+      "commands": [
+        "DescReload"
+      ],
+      "default_key": "R"
+    },
+    "touchpad": {
+      "action": "desc Open pack",
+      "commands": [
+        "DescOpenPack"
+      ],
+      "default_key": "TAB"
+    },
+    "l1": {
+      "action": "desc Next target",
+      "commands": [
+        "DescNextTarget"
+      ],
+      "default_key": "PAGEUP"
+    },
+    "r1": {
+      "action": "desc Previous target",
+      "commands": [
+        "DescPreviousTarget"
+      ],
+      "default_key": "PAGEDOWN"
+    },
+    "options": {
+      "action": "desc Pause",
+      "commands": [
+        "DescPause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

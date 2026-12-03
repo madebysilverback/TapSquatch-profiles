@@ -1,0 +1,148 @@
+{
+  "id": "dead_space",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Dead Space",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "Dead Space.exe"
+  ],
+  "steam_appid": "1693980",
+  "wikidata": "Q107616212",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Dead Space (2023)\\settings\\steam"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "dead",
+      "space"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Dead Space uses custom keybindings and settings stored in your Documents folder.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Dead_Space/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Dead_Space_(2023)"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Action / Shake Off",
+      "commands": [
+        "Action",
+        "Shake Off"
+      ],
+      "default_key": "E"
+    },
+    "circle": {
+      "action": "Back",
+      "commands": [
+        "Back"
+      ],
+      "default_key": "F"
+    },
+    "square": {
+      "action": "Health",
+      "commands": [
+        "Health"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "triangle": {
+      "action": "RIG",
+      "commands": [
+        "RIG"
+      ],
+      "default_key": "TAB"
+    },
+    "l2": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r2": {
+      "action": "Foot Stomp",
+      "commands": [
+        "Foot Stomp"
+      ],
+      "default_key": "SPACE"
+    },
+    "l1": {
+      "action": "Aim",
+      "commands": [
+        "Aim"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r1": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "r3": {
+      "action": "Deck Nav",
+      "commands": [
+        "Deck Nav"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

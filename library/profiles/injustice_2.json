@@ -1,0 +1,179 @@
+{
+  "id": "injustice_2",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Injustice 2",
+  "playstation_version": "PS4",
+  "exe": [
+    "Injustice2.exe"
+  ],
+  "steam_appid": "627270",
+  "wikidata": "Q24717189",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\Injustice2\\UserSettings.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "injustice",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller settings match your preferred layout in-game.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Injustice_2/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Injustice_2"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "dpad_up": {
+      "action": "Up",
+      "commands": [
+        "Up",
+        "Jump"
+      ],
+      "default_key": "W"
+    },
+    "dpad_down": {
+      "action": "Down",
+      "commands": [
+        "Down",
+        "Crouch"
+      ],
+      "default_key": "S"
+    },
+    "dpad_left": {
+      "action": "Left",
+      "commands": [
+        "Left",
+        "Block"
+      ],
+      "default_key": "A"
+    },
+    "dpad_right": {
+      "action": "Right",
+      "commands": [
+        "Right",
+        "Block"
+      ],
+      "default_key": "D"
+    },
+    "square": {
+      "action": "Light Attack",
+      "commands": [
+        "Light Attack"
+      ],
+      "default_key": "J"
+    },
+    "triangle": {
+      "action": "Medium Attack",
+      "commands": [
+        "Medium Attack"
+      ],
+      "default_key": "U"
+    },
+    "cross": {
+      "action": "Heavy Attack",
+      "commands": [
+        "Heavy Attack",
+        "Accept"
+      ],
+      "default_key": "G"
+    },
+    "circle": {
+      "action": "Power",
+      "commands": [
+        "Power",
+        "Back/Cancel"
+      ],
+      "default_key": "T"
+    },
+    "r1": {
+      "action": "Interact",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "SPACE"
+    },
+    "l1": {
+      "action": "Throw",
+      "commands": [
+        "Throw"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l2": {
+      "action": "Flip Stance",
+      "commands": [
+        "Flip Stance"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r2": {
+      "action": "Meter Burn",
+      "commands": [
+        "Meter Burn"
+      ],
+      "default_key": "TAB"
+    },
+    "options": {
+      "action": "Pause Menu",
+      "commands": [
+        "Pause Menu"
+      ],
+      "default_key": "4"
+    },
+    "create": {
+      "action": "Reset When Training",
+      "commands": [
+        "Reset When Training"
+      ],
+      "default_key": "1"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Up"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Down"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Left"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Right"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

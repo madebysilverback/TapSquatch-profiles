@@ -1,0 +1,188 @@
+{
+  "id": "no_more_heroes",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "No More Heroes",
+  "playstation_version": "PS3",
+  "exe": [
+    "ConfigurationTool.exe",
+    "nmh.exe"
+  ],
+  "steam_appid": "1420290",
+  "wikidata": "Q1071092",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Saved Games\\NMH\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "more",
+      "heroes"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Select PlayStation button prompts in the external ConfigurationTool application.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/No_More_Heroes/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/No_More_Heroes"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "triangle": {
+      "action": "High Slash Attack",
+      "commands": [
+        "High Slash Attack"
+      ],
+      "default_key": "I",
+      "check": true
+    },
+    "cross": {
+      "action": "Low Slash Attack",
+      "commands": [
+        "Low Slash Attack"
+      ],
+      "default_key": "K",
+      "check": true
+    },
+    "square": {
+      "action": "High Beat Attack",
+      "commands": [
+        "High Beat Attack"
+      ],
+      "default_key": "J",
+      "check": true
+    },
+    "circle": {
+      "action": "Grab",
+      "commands": [
+        "Grab"
+      ],
+      "default_key": "L",
+      "check": true
+    },
+    "options": {
+      "action": "Pause the game",
+      "commands": [
+        "Pause the game"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "create": {
+      "action": "Activate Anarchy in the Galaxy",
+      "commands": [
+        "Activate Anarchy in the Galaxy"
+      ],
+      "default_key": "BACKSPACE",
+      "check": true
+    },
+    "l1": {
+      "action": "Lock on/Block",
+      "commands": [
+        "Lock on/Block"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r1": {
+      "action": "Charge beam katana",
+      "commands": [
+        "Charge beam katana"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "touchpad": {
+      "action": "Switch mini-map on/off",
+      "commands": [
+        "Switch mini-map on/off"
+      ],
+      "default_key": "M",
+      "check": true
+    },
+    "l3": {
+      "action": "Center camera",
+      "commands": [
+        "Center camera"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Switch to a different enemy",
+      "commands": [
+        "Switch to a different enemy"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Emergency Evade",
+      "commands": [
+        "Emergency Evade"
+      ],
+      "default_key": "DOWN",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Emergency Evade",
+      "commands": [
+        "Emergency Evade"
+      ],
+      "default_key": "LEFT",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Emergency Evade",
+      "commands": [
+        "Emergency Evade"
+      ],
+      "default_key": "RIGHT",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

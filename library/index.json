@@ -1,8 +1,33 @@
 {
  "version": 1,
- "updated": "2026-12-03T14:59:40Z",
- "count": 173,
+ "updated": "2026-12-03T18:22:13Z",
+ "count": 192,
  "profiles": [
+  {
+   "id": "a_hat_in_time",
+   "name": "A Hat in Time",
+   "file": "profiles/a_hat_in_time.json",
+   "sha256": "344292318cfe2afe08d135b41d91112130f2fe567b468e6e24a1a4c6c3ef87ae",
+   "exe": [
+    "HatinTimeGame-Win64-Debug.exe",
+    "HatinTimeGame.exe"
+   ],
+   "steam_appid": "253230",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "ace_combat_7_skies_unknown",
+   "name": "Ace Combat 7: Skies Unknown",
+   "file": "profiles/ace_combat_7_skies_unknown.json",
+   "sha256": "e7514e5c9e83b9df2bb8a5f4a2530ee080b800fa12d1be338f1fc89a1395da20",
+   "exe": [
+    "Ace7Game.exe"
+   ],
+   "steam_appid": "502500",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
   {
    "id": "ace_combat_zero_the_belkan_war",
    "name": "Ace Combat Zero: The Belkan War",
@@ -99,6 +124,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-02"
+  },
+  {
+   "id": "bastion",
+   "name": "Bastion",
+   "file": "profiles/bastion.json",
+   "sha256": "740b6cd7af9d146fc052af11fa5463e9e9f657301c03f2b5876d8c1a687df91e",
+   "exe": [
+    "Bastion.exe"
+   ],
+   "steam_appid": "107100",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
   },
   {
    "id": "batman_arkham_asylum",
@@ -466,6 +503,30 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "darksiders_ii",
+   "name": "Darksiders II",
+   "file": "profiles/darksiders_ii.json",
+   "sha256": "429dfb06851ef5c33c559ba2ae065da1637fe7268a43e549eb9117af5cb9fad8",
+   "exe": [
+    "Darksiders2.exe"
+   ],
+   "steam_appid": "50650",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "daytona_usa",
+   "name": "Daytona USA",
+   "file": "profiles/daytona_usa.json",
+   "sha256": "5e93dea14a46876d0e8ddcfb2862c5387f5f9fb3b829bddcbf4c482553c3c13c",
+   "exe": [
+    "DAYTONA.EXE"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "de_blob_2",
    "name": "de Blob 2",
    "file": "profiles/de_blob_2.json",
@@ -487,6 +548,18 @@
     "deadrising2.exe"
    ],
    "steam_appid": "45740",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "dead_space",
+   "name": "Dead Space",
+   "file": "profiles/dead_space.json",
+   "sha256": "b792ac43afdba3c2fdd6d1c817620c3afca2f710eee8efef4e38da5ca13b08c2",
+   "exe": [
+    "Dead Space.exe"
+   ],
+   "steam_appid": "1693980",
    "status": "made with AI",
    "updated": "2026-12-03"
   },
@@ -553,6 +626,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "disney_infinity",
+   "name": "Disney Infinity",
+   "file": "profiles/disney_infinity.json",
+   "sha256": "6ebef945c4d3171abe61db9fb92d4c4fe9acf8331373c4a35e92c1e782a30851",
+   "exe": [
+    "DisneyInfinity1.exe"
+   ],
+   "steam_appid": "541640",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "doom_3",
@@ -920,6 +1005,30 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "indiana_jones_and_the_great_circle",
+   "name": "Indiana Jones and the Great Circle",
+   "file": "profiles/indiana_jones_and_the_great_circle.json",
+   "sha256": "ff56f552a1398e46d7b65f124b8a48b0fa686ef2363db66fd0a8928318d7ed11",
+   "exe": [
+    "TheGreatCircle.exe"
+   ],
+   "steam_appid": "2677660",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "injustice_2",
+   "name": "Injustice 2",
+   "file": "profiles/injustice_2.json",
+   "sha256": "e67faa6dbf384464e73ce716351fd806d49aa719c687931b8690973fec9bdc99",
+   "exe": [
+    "Injustice2.exe"
+   ],
+   "steam_appid": "627270",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "injustice_gods_among_us",
    "name": "Injustice: Gods Among Us",
    "file": "profiles/injustice_gods_among_us.json",
@@ -1100,6 +1209,23 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-02"
+  },
+  {
+   "id": "mafia_definitive_edition",
+   "name": "Mafia: Definitive Edition",
+   "file": "profiles/mafia_definitive_edition.json",
+   "sha256": "4cd01406749df6930ec7ed99325d7c8ed364dfb6a7c6ea629331a764978daa52",
+   "exe": [
+    "Scotch_Master.exe",
+    "Scotch_release.exe",
+    "launcher.exe",
+    "mafiadefinitiveedition.exe",
+    "scotch_profiling.exe",
+    "scotch_showcase.exe"
+   ],
+   "steam_appid": "1030840",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "mafia_ii",
@@ -1330,6 +1456,19 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "no_more_heroes",
+   "name": "No More Heroes",
+   "file": "profiles/no_more_heroes.json",
+   "sha256": "bd4f27144c3d56285aba47fb9498b2509f1e7c0f13f69e9cb3eb407ad6bc8d79",
+   "exe": [
+    "ConfigurationTool.exe",
+    "nmh.exe"
+   ],
+   "steam_appid": "1420290",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "oddworld_abe_s_oddysee",
    "name": "Oddworld: Abe's Oddysee",
    "file": "profiles/oddworld_abe_s_oddysee.json",
@@ -1364,6 +1503,19 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-02"
+  },
+  {
+   "id": "overlord",
+   "name": "Overlord",
+   "file": "profiles/overlord.json",
+   "sha256": "e5d45ed352d52dd634aa86c0985b410433ba7200360c9300015d5d9b0944a673",
+   "exe": [
+    "Config.exe",
+    "Overlord.exe"
+   ],
+   "steam_appid": "11450",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "pandemonium",
@@ -1412,6 +1564,18 @@
    "steam_appid": "1260020",
    "status": "made with AI",
    "updated": "2026-12-02"
+  },
+  {
+   "id": "prince_of_persia_the_forgotten_sands",
+   "name": "Prince of Persia: The Forgotten Sands",
+   "file": "profiles/prince_of_persia_the_forgotten_sands.json",
+   "sha256": "3eb10ceca1724f423633560fca282b87a2a0978364aa84b3dff7af3103c9717e",
+   "exe": [
+    "Prince of Persia.exe"
+   ],
+   "steam_appid": "33320",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "prince_of_persia_the_two_thrones",
@@ -1525,6 +1689,18 @@
    "updated": "2026-11-26"
   },
   {
+   "id": "resident_evil_revelations",
+   "name": "Resident Evil: Revelations",
+   "file": "profiles/resident_evil_revelations.json",
+   "sha256": "3d7056aaabecb2a2fcdc878cecfb3cc3f3049145f8b9d78e85a31e99ee4794ae",
+   "exe": [
+    "rerev.exe"
+   ],
+   "steam_appid": "222480",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "resident_evil_zero",
    "name": "Resident Evil Zero",
    "file": "profiles/resident_evil_zero.json",
@@ -1609,6 +1785,19 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "sonic_frontiers",
+   "name": "Sonic Frontiers",
+   "file": "profiles/sonic_frontiers.json",
+   "sha256": "935fe64454676da7fe39ae2ce7e7dce1327676c08e3e9b423550616989c4a2fd",
+   "exe": [
+    "SonicFrontiers.exe",
+    "SonicFrontiersArtAndMusic.exe"
+   ],
+   "steam_appid": "1237320",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "sonic_generations",
    "name": "Sonic Generations",
    "file": "profiles/sonic_generations.json",
@@ -1644,6 +1833,18 @@
    "steam_appid": "34190",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "sonic_the_hedgehog_4_episode_i",
+   "name": "Sonic the Hedgehog 4: Episode I",
+   "file": "profiles/sonic_the_hedgehog_4_episode_i.json",
+   "sha256": "28b481a4bc372e4465e41513416d45ed227616f3727de3a2c2ee76134e557240",
+   "exe": [
+    "SonicLauncher.exe"
+   ],
+   "steam_appid": "202530",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "spider_man_2",
@@ -1866,6 +2067,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "tom_clancy_s_rainbow_six_vegas_2",
+   "name": "Tom Clancy's Rainbow Six: Vegas 2",
+   "file": "profiles/tom_clancy_s_rainbow_six_vegas_2.json",
+   "sha256": "98c0b463283e68c27998f595115b8e042eb1dd4014c3c4ce8857ce9445cdb9fd",
+   "exe": [
+    "R6Vegas2_Game.exe"
+   ],
+   "steam_appid": "15120",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "tom_clancy_s_splinter_cell_pandora_tomorrow",
    "name": "Tom Clancy's Splinter Cell: Pandora Tomorrow",
    "file": "profiles/tom_clancy_s_splinter_cell_pandora_tomorrow.json",
@@ -2000,6 +2213,20 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "unreal_tournament_3",
+   "name": "Unreal Tournament 3",
+   "file": "profiles/unreal_tournament_3.json",
+   "sha256": "880a09229b8c0e97ff8d2c659a49f7b0d1a4aa0f9167578ff11bc9d4c55ec1be",
+   "exe": [
+    "EOSBootstrapper.exe",
+    "UT3.exe",
+    "ut3.exe"
+   ],
+   "steam_appid": "13210",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "up",
    "name": "Up",
    "file": "profiles/up.json",
@@ -2095,6 +2322,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "yooka_laylee",
+   "name": "Yooka-Laylee",
+   "file": "profiles/yooka_laylee.json",
+   "sha256": "0689ab3e106df4db22c44d57a92a59455d65449ec733ca26a819f7edd76e6763",
+   "exe": [
+    "YookaLaylee64.exe"
+   ],
+   "steam_appid": "360830",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
   },
   {
    "id": "zapper_one_wicked_cricket",

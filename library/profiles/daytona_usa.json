@@ -1,0 +1,147 @@
+{
+  "id": "daytona_usa",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Daytona USA",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "DAYTONA.EXE"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q1326048",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%WINDIR%\\DAYTONA.INI"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "daytona",
+      "usa"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Daytona USA PC mapping based on arcade and console port layouts.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Daytona_USA/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Daytona_USA"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "dpad_left": {
+      "action": "Guides car on course",
+      "commands": [
+        "SteerLeft"
+      ],
+      "default_key": "LEFT",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Guides car on course",
+      "commands": [
+        "SteerRight"
+      ],
+      "default_key": "RIGHT",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Shifts to a lower gear",
+      "commands": [
+        "ShiftDown"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Shifts to a higher gear",
+      "commands": [
+        "ShiftUp"
+      ],
+      "default_key": "DOWN",
+      "check": true
+    },
+    "options": {
+      "action": "Pauses/resumes game",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ENTER",
+      "check": true
+    },
+    "cross": {
+      "action": "Accelerates",
+      "commands": [
+        "Accelerate"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "square": {
+      "action": "Brakes",
+      "commands": [
+        "Brake"
+      ],
+      "default_key": "X",
+      "check": true
+    },
+    "l1": {
+      "action": "Changes view (zooms in)",
+      "commands": [
+        "ViewZoomIn"
+      ],
+      "default_key": "L",
+      "check": true
+    },
+    "r1": {
+      "action": "Changes view (pulls out)",
+      "commands": [
+        "ViewZoomOut"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "ShiftDown"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "ShiftUp"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "SteerLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "SteerRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

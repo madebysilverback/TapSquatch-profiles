@@ -1,0 +1,118 @@
+{
+  "id": "sonic_frontiers",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Sonic Frontiers",
+  "playstation_version": "PlayStation 4",
+  "exe": [
+    "SonicFrontiers.exe",
+    "SonicFrontiersArtAndMusic.exe"
+  ],
+  "steam_appid": "1237320",
+  "wikidata": "Q109502429",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%APPDATA%\\SEGA\\SonicFrontiers\\steam\\x64\\screen_setting.xml"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "sonic",
+      "frontiers"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure Steam Input is enabled for your PlayStation controller to use native prompts.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Sonic_Frontiers/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Sonic_Frontiers"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "circle": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "triangle": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "E"
+    },
+    "l1": {
+      "action": "Roll left",
+      "commands": [
+        "RollLeft"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Roll right",
+      "commands": [
+        "RollRight"
+      ],
+      "default_key": "R"
+    },
+    "create": {
+      "action": "Map",
+      "commands": [
+        "Map"
+      ],
+      "default_key": "M"
+    },
+    "options": {
+      "action": "Menu",
+      "commands": [
+        "Menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

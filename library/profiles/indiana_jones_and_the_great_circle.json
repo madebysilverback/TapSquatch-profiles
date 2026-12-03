@@ -1,0 +1,213 @@
+{
+  "id": "indiana_jones_and_the_great_circle",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Indiana Jones and the Great Circle",
+  "playstation_version": "PS5",
+  "exe": [
+    "TheGreatCircle.exe"
+  ],
+  "steam_appid": "2677660",
+  "wikidata": "Q124312399",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Saved Games\\MachineGames\\TheGreatCircle\\base\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "great",
+      "circle"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tapsquatch will map your DualSense to match the PlayStation layout used in Indiana Jones and the Great Circle.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Indiana_Jones_and_the_Great_Circle/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Indiana_Jones_and_the_Great_Circle"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "l2": {
+      "action": "Left punch, aim, throw prime",
+      "commands": [
+        "Aim",
+        "LeftPunch",
+        "ThrowPrime"
+      ],
+      "default_key": "MOUSE_RIGHT",
+      "check": true
+    },
+    "r2": {
+      "action": "Right punch, shoot, throw, reload",
+      "commands": [
+        "Fire",
+        "RightPunch",
+        "Throw",
+        "Reload"
+      ],
+      "default_key": "MOUSE_LEFT",
+      "check": true
+    },
+    "l1": {
+      "action": "Block, parry, previous tab",
+      "commands": [
+        "Block",
+        "Parry",
+        "PreviousTab"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Whip, grab enemy, next tab",
+      "commands": [
+        "Whip",
+        "GrabEnemy",
+        "NextTab"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "C"
+    },
+    "square": {
+      "action": "Pickup, use",
+      "commands": [
+        "Pickup",
+        "Use"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "triangle": {
+      "action": "Drop, unequip",
+      "commands": [
+        "Drop",
+        "Unequip"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "l3": {
+      "action": "Sprint, lean left",
+      "commands": [
+        "Sprint",
+        "LeanLeft"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r3": {
+      "action": "Push, lean right",
+      "commands": [
+        "Push",
+        "LeanRight"
+      ],
+      "default_key": "V",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Key tools",
+      "commands": [
+        "KeyTools"
+      ],
+      "default_key": "1",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Weapon",
+      "commands": [
+        "Weapon"
+      ],
+      "default_key": "2",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Inventory",
+      "commands": [
+        "Inventory"
+      ],
+      "default_key": "3",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Consumables",
+      "commands": [
+        "Consumables"
+      ],
+      "default_key": "4",
+      "check": true
+    },
+    "touchpad": {
+      "action": "Journal",
+      "commands": [
+        "Journal"
+      ],
+      "default_key": "J",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

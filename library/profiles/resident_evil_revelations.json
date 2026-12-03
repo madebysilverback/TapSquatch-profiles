@@ -1,0 +1,156 @@
+{
+  "id": "resident_evil_revelations",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Resident Evil: Revelations",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "rerev.exe"
+  ],
+  "steam_appid": "222480",
+  "wikidata": "Q1138864",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\CAPCOM\\RESIDENT EVIL REVELATIONS\\config.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "evil",
+      "revelations"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tapsquatch maps the PlayStation layout directly to Resident Evil: Revelations PC settings.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Resident_Evil:_Revelations/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Resident_Evil:_Revelations"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "dpad_up": {
+      "action": "Equip / unequip Genesis",
+      "commands": [
+        "Genesis"
+      ],
+      "default_key": "NUMPAD_MULTIPLY",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Switch weapon",
+      "commands": [
+        "SwitchWeapon"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Switch subweapon",
+      "commands": [
+        "SwitchSubWeapon"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Reload",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "r1": {
+      "action": "Ready weapon",
+      "commands": [
+        "Aim"
+      ],
+      "default_key": "MOUSE_RIGHT",
+      "check": true
+    },
+    "triangle": {
+      "action": "Investigate, Fire weapon",
+      "commands": [
+        "Fire",
+        "Action"
+      ],
+      "default_key": "MOUSE_LEFT",
+      "check": true
+    },
+    "square": {
+      "action": "Subweapon",
+      "commands": [
+        "SubWeapon"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "circle": {
+      "action": "Herb",
+      "commands": [
+        "Herb"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "cross": {
+      "action": "Reload",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

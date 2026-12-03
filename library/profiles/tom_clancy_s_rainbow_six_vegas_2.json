@@ -1,0 +1,169 @@
+{
+  "id": "tom_clancy_s_rainbow_six_vegas_2",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Tom Clancy's Rainbow Six: Vegas 2",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "R6Vegas2_Game.exe"
+  ],
+  "steam_appid": "15120",
+  "wikidata": "Q1148672",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\My Games\\Ubisoft\\R6Vegas2\\KellerGame\\Config\\R6GameConfig.bin"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "vegas",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Key bindings are read directly from R6GameConfig.bin in your My Games folder.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Tom_Clancy's_Rainbow_Six:_Vegas_2/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six:_Vegas_2"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "l1": {
+      "action": "Take Cover",
+      "commands": [
+        "Take Cover"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r1": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "cross": {
+      "action": "Interact/Team Mode",
+      "commands": [
+        "Interact",
+        "Team Mode"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Use Grenade",
+      "commands": [
+        "Use Grenade"
+      ],
+      "default_key": "Q"
+    },
+    "triangle": {
+      "action": "Reload",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "l2": {
+      "action": "Tag",
+      "commands": [
+        "Tag",
+        "Sprint"
+      ],
+      "default_key": "T"
+    },
+    "r2": {
+      "action": "Heat and Night Vision",
+      "commands": [
+        "Heat and Night Vision"
+      ],
+      "default_key": "X"
+    },
+    "l3": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "C"
+    },
+    "dpad_left": {
+      "action": "Team Order Left",
+      "commands": [
+        "Team Order Left"
+      ],
+      "default_key": "V"
+    },
+    "dpad_right": {
+      "action": "Team Order Right",
+      "commands": [
+        "Team Order Right"
+      ],
+      "default_key": "N"
+    },
+    "dpad_up": {
+      "action": "Team Order Up",
+      "commands": [
+        "Team Order Up"
+      ],
+      "default_key": "B"
+    },
+    "dpad_down": {
+      "action": "Hold/Regroup",
+      "commands": [
+        "Hold",
+        "Regroup"
+      ],
+      "default_key": "LALT"
+    },
+    "r3": {
+      "action": "Zoom",
+      "commands": [
+        "Zoom"
+      ],
+      "default_key": "M"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
