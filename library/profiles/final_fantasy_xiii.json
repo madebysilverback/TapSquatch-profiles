@@ -1,0 +1,143 @@
+{
+  "id": "final_fantasy_xiii",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Final Fantasy XIII",
+  "playstation_version": "PS3",
+  "exe": [
+    "FFXIIIInstaller.exe",
+    "FFXiiiLauncher.exe"
+  ],
+  "steam_appid": "292120",
+  "wikidata": "Q390595",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\SquareEnix\\FinalFantasyXIII\\save\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "xiii"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller settings are configured before loading a saved game as in-game configurations are stored in saves.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Final_Fantasy_XIII/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Final_Fantasy_XIII"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Inspect an object",
+      "commands": [
+        "Inspect",
+        "Confirm",
+        "Interact"
+      ],
+      "default_key": "ENTER",
+      "check": true
+    },
+    "triangle": {
+      "action": "Open the Menu",
+      "commands": [
+        "Menu",
+        "Main Menu"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "circle": {
+      "action": "Cancel",
+      "commands": [
+        "Cancel",
+        "Back"
+      ],
+      "default_key": "BACKSPACE",
+      "check": true
+    },
+    "square": {
+      "action": "Open the map",
+      "commands": [
+        "Map"
+      ],
+      "default_key": "M",
+      "check": true
+    },
+    "l1": {
+      "action": "Open the Paradigm menu",
+      "commands": [
+        "Paradigm Menu"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Check stats",
+      "commands": [
+        "Check Stats"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "r3": {
+      "action": "Return the camera to default position",
+      "commands": [
+        "Reset Camera"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "options": {
+      "action": "Pause the game",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "P",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

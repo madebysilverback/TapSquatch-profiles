@@ -1,0 +1,181 @@
+{
+  "id": "grand_theft_auto_v",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Grand Theft Auto V",
+  "playstation_version": "PS3",
+  "exe": [
+    "GTA5.exe",
+    "PlayGTAV.exe"
+  ],
+  "steam_appid": "271590",
+  "wikidata": "Q17452",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Rockstar Games\\GTA V\\settings.xml"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "5"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tapsquatch maps your DualSense controller using Grand Theft Auto V's default PlayStation layout.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Grand_Theft_Auto_V/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Grand_Theft_Auto_V"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "square": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "triangle": {
+      "action": "Enter Vehicle",
+      "commands": [
+        "Enter Vehicle"
+      ],
+      "default_key": "F"
+    },
+    "circle": {
+      "action": "Light Melee Attack",
+      "commands": [
+        "Light Melee Attack",
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "l1": {
+      "action": "Weapon Wheel",
+      "commands": [
+        "Weapon Wheel"
+      ],
+      "default_key": "TAB"
+    },
+    "r1": {
+      "action": "Take Cover",
+      "commands": [
+        "Take Cover"
+      ],
+      "default_key": "Q"
+    },
+    "l2": {
+      "action": "Aim Weapon / Lock-on",
+      "commands": [
+        "Aim Weapon / Lock-on"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Fire Weapon",
+      "commands": [
+        "Fire Weapon"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l3": {
+      "action": "Stealth Mode",
+      "commands": [
+        "Stealth Mode"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r3": {
+      "action": "Look Behind (On Foot)",
+      "commands": [
+        "Look Behind (On Foot)"
+      ],
+      "default_key": "C"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "dpad_up": {
+      "action": "Use Phone",
+      "commands": [
+        "Use Phone"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Character Selector",
+      "commands": [
+        "Character Selector"
+      ],
+      "default_key": "LALT"
+    },
+    "dpad_left": {
+      "action": "Throw Grenade / Detonate Sticky Bombs",
+      "commands": [
+        "Throw Grenade / Detonate Sticky Bombs"
+      ],
+      "default_key": "G"
+    },
+    "dpad_right": {
+      "action": "Context Action",
+      "commands": [
+        "Context Action"
+      ],
+      "default_key": "E"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

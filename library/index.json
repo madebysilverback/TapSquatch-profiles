@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-03T03:10:52Z",
- "count": 110,
+ "updated": "2026-12-03T06:03:41Z",
+ "count": 146,
  "profiles": [
   {
    "id": "ace_combat_zero_the_belkan_war",
@@ -27,6 +27,42 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-02"
+  },
+  {
+   "id": "assassin_s_creed",
+   "name": "Assassin's Creed",
+   "file": "profiles/assassin_s_creed.json",
+   "sha256": "ab63d9aa0fd02695ea143c7edc62f38ee5dc1c5543165cfdf3bfe478de270de4",
+   "exe": [
+    "AssassinsCreed_Game.exe"
+   ],
+   "steam_appid": "15100",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "assassin_s_creed_brotherhood",
+   "name": "Assassin's Creed: Brotherhood",
+   "file": "profiles/assassin_s_creed_brotherhood.json",
+   "sha256": "ca305c661bcff6dfce9e3291da1b8106eb741517a08200692aa0328197b22116",
+   "exe": [
+    "ACBSP.exe"
+   ],
+   "steam_appid": "48190",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "assassin_s_creed_ii",
+   "name": "Assassin's Creed II",
+   "file": "profiles/assassin_s_creed_ii.json",
+   "sha256": "93eb5a588d8e3ee97a8e58833046449a7d6f713d6df77914f426c197b8f36447",
+   "exe": [
+    "AssassinsCreedIIGame.exe"
+   ],
+   "steam_appid": "33230",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
   },
   {
    "id": "avatar_the_last_airbender",
@@ -65,6 +101,42 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "batman_arkham_asylum",
+   "name": "Batman: Arkham Asylum",
+   "file": "profiles/batman_arkham_asylum.json",
+   "sha256": "631881d7889f1a58cc15f8a72745e253b21b298e75e24ea0a5ed86d4581b4143",
+   "exe": [
+    "BmLauncher.exe"
+   ],
+   "steam_appid": "35140",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "batman_arkham_city",
+   "name": "Batman: Arkham City",
+   "file": "profiles/batman_arkham_city.json",
+   "sha256": "ebc760c49b11171ccbe29e668836880e1030a328ee4cf8d86217676060370801",
+   "exe": [
+    "BatmanAC.exe"
+   ],
+   "steam_appid": "200260",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "battlefield_3",
+   "name": "Battlefield 3",
+   "file": "profiles/battlefield_3.json",
+   "sha256": "8257a9b432275801a136c59d456468423a22417a374ce1e9bade4fa83a0e16e2",
+   "exe": [
+    "bf3.exe"
+   ],
+   "steam_appid": "1238820",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "beyond_good_evil",
    "name": "Beyond Good & Evil",
    "file": "profiles/beyond_good_evil.json",
@@ -76,6 +148,31 @@
    "steam_appid": "15130",
    "status": "read from a public controls table",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "bioshock",
+   "name": "BioShock",
+   "file": "profiles/bioshock.json",
+   "sha256": "711487de082a14a4ba17598338dbd4079f9a68e9e98b6f89a534866ead020623",
+   "exe": [
+    "bioshock.exe"
+   ],
+   "steam_appid": "7670",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "bioshock_infinite",
+   "name": "BioShock Infinite",
+   "file": "profiles/bioshock_infinite.json",
+   "sha256": "136d208479cd924f2229d1178793e586e9b8d14d4074d3ec192e2c3c592f1eae",
+   "exe": [
+    "BioShockInfinite.exe",
+    "LauncherPatcher.exe"
+   ],
+   "steam_appid": "8870",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
   },
   {
    "id": "bolt",
@@ -124,6 +221,55 @@
    "steam_appid": "12200",
    "status": "read from a public controls table",
    "updated": "2026-11-25"
+  },
+  {
+   "id": "call_of_duty_advanced_warfare",
+   "name": "Call of Duty: Advanced Warfare",
+   "file": "profiles/call_of_duty_advanced_warfare.json",
+   "sha256": "b733d1912c2d5be05907d1e2359ec4c2975d2162cbc7873c3a2338e12e4b3ae8",
+   "exe": [
+    "s1_sp64_ship.exe"
+   ],
+   "steam_appid": "209650",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "call_of_duty_black_ops_ii",
+   "name": "Call of Duty: Black Ops II",
+   "file": "profiles/call_of_duty_black_ops_ii.json",
+   "sha256": "97080a6b1193c6ac98390c9fb2ca75a3c0865a60c7aee6c936c4a5cec8427c8f",
+   "exe": [
+    "t6sp.exe"
+   ],
+   "steam_appid": "202970",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "call_of_duty_modern_warfare_2",
+   "name": "Call of Duty: Modern Warfare 2",
+   "file": "profiles/call_of_duty_modern_warfare_2.json",
+   "sha256": "debaf2ef8c3ce9735e839baf767f1e92760a7d4bb2dbb40ba8685cf742ebd7a6",
+   "exe": [
+    "iw4sp.exe"
+   ],
+   "steam_appid": "10180",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "call_of_duty_world_at_war",
+   "name": "Call of Duty: World at War",
+   "file": "profiles/call_of_duty_world_at_war.json",
+   "sha256": "3f6ab2e0e08460a92e3f3bb3a8478223f5f50246b1a06dcbc609299eea8a1320",
+   "exe": [
+    "CoDWaW.exe",
+    "CoDWaWmp.exe"
+   ],
+   "steam_appid": "10090",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "cars",
@@ -186,6 +332,19 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "cyberpunk_2077",
+   "name": "Cyberpunk 2077",
+   "file": "profiles/cyberpunk_2077.json",
+   "sha256": "7797642d269c9856cfcd5d943ead8dee147225990776ee609dd98f5b2ed14ad3",
+   "exe": [
+    "Cyberpunk2077.exe",
+    "redprelauncher.exe"
+   ],
+   "steam_appid": "1091500",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "de_blob_2",
    "name": "de Blob 2",
    "file": "profiles/de_blob_2.json",
@@ -199,6 +358,33 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "death_stranding",
+   "name": "Death Stranding",
+   "file": "profiles/death_stranding.json",
+   "sha256": "34ed8525f46d13b8db11b5ac2732f2830ecfaead8089ea2353f7663bfde01dd0",
+   "exe": [
+    "NIP.Win64.Submission.DX12.Steam.MiSecure.exe",
+    "ds.ReleaseSym.exe",
+    "ds.exe",
+    "ds.rtdbg.exe"
+   ],
+   "steam_appid": "1190460",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "deltarune",
+   "name": "Deltarune",
+   "file": "profiles/deltarune.json",
+   "sha256": "d42157cd085fc62830e225cb89c267616683f7b9493dcaac97956fd66e418747",
+   "exe": [
+    "DELTARUNE.exe"
+   ],
+   "steam_appid": "1671210",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "disgaea_hour_of_darkness",
    "name": "Disgaea: Hour of Darkness",
    "file": "profiles/disgaea_hour_of_darkness.json",
@@ -209,6 +395,30 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "doom_3",
+   "name": "Doom 3",
+   "file": "profiles/doom_3.json",
+   "sha256": "e68e3fd6a6dd82d4d097ed2931053f4126f166368fa99cc57fb561eca7fe723b",
+   "exe": [
+    "Doom3.exe"
+   ],
+   "steam_appid": "9050",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "dragon_age_inquisition",
+   "name": "Dragon Age: Inquisition",
+   "file": "profiles/dragon_age_inquisition.json",
+   "sha256": "2346f93b40166c6ae30ff6265539c1025a06ab96278e5f1516002bfdfdefa567",
+   "exe": [
+    "DragonAgeInquisition.exe"
+   ],
+   "steam_appid": "1222690",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "duke_nukem_3d",
@@ -272,6 +482,18 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "fallout_new_vegas",
+   "name": "Fallout: New Vegas",
+   "file": "profiles/fallout_new_vegas.json",
+   "sha256": "b8693d7da8e6e3b172e78e3532d14ab9ff39a0d8e772eaa7371b3dab9517cf18",
+   "exe": [
+    "FalloutNVLauncher.exe"
+   ],
+   "steam_appid": "22380",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "final_fantasy_iv",
    "name": "Final Fantasy IV",
    "file": "profiles/final_fantasy_iv.json",
@@ -294,6 +516,19 @@
    "steam_appid": "39140",
    "status": "read from a public controls table",
    "updated": "2026-11-25"
+  },
+  {
+   "id": "final_fantasy_xiii",
+   "name": "Final Fantasy XIII",
+   "file": "profiles/final_fantasy_xiii.json",
+   "sha256": "977d896a8483301fb8cea8259e19a05113f7aa27050bb4741af348b60cbef129",
+   "exe": [
+    "FFXIIIInstaller.exe",
+    "FFXiiiLauncher.exe"
+   ],
+   "steam_appid": "292120",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "forgotten_realms_demon_stone",
@@ -381,6 +616,18 @@
    "updated": "2026-11-24"
   },
   {
+   "id": "grand_theft_auto_iv",
+   "name": "Grand Theft Auto IV",
+   "file": "profiles/grand_theft_auto_iv.json",
+   "sha256": "0ad99a48b0eab62848539b67f4cc1e35983ee7391bb50a916418bd74f5da229b",
+   "exe": [
+    "PlayGTAIV.exe"
+   ],
+   "steam_appid": "12210",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "grand_theft_auto_san_andreas",
    "name": "Grand Theft Auto: San Andreas",
    "file": "profiles/grand_theft_auto_san_andreas.json",
@@ -391,6 +638,19 @@
    "steam_appid": "12120",
    "status": "read from a public controls table",
    "updated": "2026-11-24"
+  },
+  {
+   "id": "grand_theft_auto_v",
+   "name": "Grand Theft Auto V",
+   "file": "profiles/grand_theft_auto_v.json",
+   "sha256": "e3c0405374b732c32d948d2df95ceda82bde8c70758871cdd664b980fa77912a",
+   "exe": [
+    "GTA5.exe",
+    "PlayGTAV.exe"
+   ],
+   "steam_appid": "271590",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "grand_theft_auto_vice_city",
@@ -427,6 +687,30 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "half_life_2",
+   "name": "Half-Life 2",
+   "file": "profiles/half_life_2.json",
+   "sha256": "9bbc72cd4760e5bc3abeb3827e480b5d2b1b77645313d3fe8e0b76de982403bb",
+   "exe": [
+    "hl2.exe"
+   ],
+   "steam_appid": "220",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "heavy_rain",
+   "name": "Heavy Rain",
+   "file": "profiles/heavy_rain.json",
+   "sha256": "bbdc6eadaa39769109dbfd5f7490b31cec57bcae7302628f5790fcb58b4fff1e",
+   "exe": [
+    "HeavyRain.exe"
+   ],
+   "steam_appid": "960910",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "hitman_blood_money",
@@ -562,6 +846,31 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "like_life",
+   "name": "Like Life",
+   "file": "profiles/like_life.json",
+   "sha256": "fcbb692acf4635a91f4c39ad4e7a5daf6ed4ddcae3cd8d4c1c1d5c56f163090d",
+   "exe": [
+    "Half-Life.exe",
+    "hl.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "limbo",
+   "name": "Limbo",
+   "file": "profiles/limbo.json",
+   "sha256": "b3de7f9faad411d901b29777de84ba8fb23443853a5ddef97a2479a4cbe4c7bd",
+   "exe": [
+    "Limbo.exe"
+   ],
+   "steam_appid": "48000",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "madagascar",
    "name": "Madagascar",
    "file": "profiles/madagascar.json",
@@ -598,6 +907,18 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "mafia_ii",
+   "name": "Mafia II",
+   "file": "profiles/mafia_ii.json",
+   "sha256": "d8ae021396007bacb6f865d9ecd224c28f65d63b80eeab3ff9714f8ab101a779",
+   "exe": [
+    "mafia2.exe"
+   ],
+   "steam_appid": "50130",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "magical_drop_iii",
    "name": "Magical Drop III",
    "file": "profiles/magical_drop_iii.json",
@@ -620,6 +941,18 @@
    "steam_appid": "433300",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "mass_effect_3",
+   "name": "Mass Effect 3",
+   "file": "profiles/mass_effect_3.json",
+   "sha256": "d423664de7972925b94b5b6c2f1a9179077fdb7d3204dbfe26c74d69d2e725be",
+   "exe": [
+    "MassEffect3Config.exe"
+   ],
+   "steam_appid": "1238020",
+   "status": "read from a public controls table",
+   "updated": "2026-12-03"
   },
   {
    "id": "mega_man_legends",
@@ -718,6 +1051,18 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "minecraft",
+   "name": "Minecraft",
+   "file": "profiles/minecraft.json",
+   "sha256": "4020acfafc66afa1cede5d416bc3ca9319d4da6d802f97c291c8e305ba412a8a",
+   "exe": [
+    "minecraft.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "mr_driller",
    "name": "Mr. Driller",
    "file": "profiles/mr_driller.json",
@@ -802,6 +1147,18 @@
    "updated": "2026-12-02"
   },
   {
+   "id": "portal",
+   "name": "Portal",
+   "file": "profiles/portal.json",
+   "sha256": "74ff825eec5c5d3e1aa5dca86ea56d6cd627d2e08e6b590b4372be292832ee6f",
+   "exe": [
+    "hl2.exe"
+   ],
+   "steam_appid": "400",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "powerslave",
    "name": "PowerSlave",
    "file": "profiles/powerslave.json",
@@ -839,6 +1196,19 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "quake",
+   "name": "Quake",
+   "file": "profiles/quake.json",
+   "sha256": "b92aa8e4891b99f19a0810c54c5c05277bfd93fc2f7e33b3d903969e0199f075",
+   "exe": [
+    "Quake_x64_steam.exe",
+    "glquake.exe"
+   ],
+   "steam_appid": "2310",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "railroad_tycoon_ii",
    "name": "Railroad Tycoon II",
    "file": "profiles/railroad_tycoon_ii.json",
@@ -849,6 +1219,18 @@
    "steam_appid": "7620",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "red_dead_redemption",
+   "name": "Red Dead Redemption",
+   "file": "profiles/red_dead_redemption.json",
+   "sha256": "ad14d985461b076f74493f0e1a5caa59c01864d875e8cbf5d637a86bd1f2b149",
+   "exe": [
+    "PlayRDR.exe"
+   ],
+   "steam_appid": "2668510",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "resident_evil_3_nemesis",
@@ -1057,6 +1439,19 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "team_fortress_2",
+   "name": "Team Fortress 2",
+   "file": "profiles/team_fortress_2.json",
+   "sha256": "b3a61f5d4d5c5789d433c2b880b5b1f0fa120380ae16bbbfcd3de4efaa181757",
+   "exe": [
+    "tf.exe",
+    "tf_win64.exe"
+   ],
+   "steam_appid": "440",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "tempest_2000",
    "name": "Tempest 2000",
    "file": "profiles/tempest_2000.json",
@@ -1069,6 +1464,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "terraria",
+   "name": "Terraria",
+   "file": "profiles/terraria.json",
+   "sha256": "342cb185038bb143aaa72490ddeb3650969aa8532c7129c1103ef95cbeee28c6",
+   "exe": [
+    "Terraria.exe"
+   ],
+   "steam_appid": "105600",
+   "status": "made with AI",
+   "updated": "2026-12-03"
+  },
+  {
    "id": "the_amazing_spider_man",
    "name": "The Amazing Spider-Man",
    "file": "profiles/the_amazing_spider_man.json",
@@ -1079,6 +1486,18 @@
    "steam_appid": "212580",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "the_elder_scrolls_iv_oblivion",
+   "name": "The Elder Scrolls IV: Oblivion",
+   "file": "profiles/the_elder_scrolls_iv_oblivion.json",
+   "sha256": "c6b1221df9b3e2b1d0bc4b27602b1ca71244322a2d9232c28bb25f8c4540e491",
+   "exe": [
+    "OblivionLauncher.exe"
+   ],
+   "steam_appid": "22330",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "the_incredibles",
@@ -1103,6 +1522,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "tiger_woods_pga_tour_07",
+   "name": "Tiger Woods PGA Tour 07",
+   "file": "profiles/tiger_woods_pga_tour_07.json",
+   "sha256": "4b6bd9d697f7dea6eacacc635ae01ad5663307cbaa44115ea319126944701d87",
+   "exe": [
+    "twn07.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "tom_clancy_s_ghost_recon_future_soldier",
@@ -1225,6 +1656,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "undertale",
+   "name": "Undertale",
+   "file": "profiles/undertale.json",
+   "sha256": "3f802fe4ae866a49cfd61e54a3c1db29e1f8ac17c672c415a5ba900f0ca769b9",
+   "exe": [
+    "UNDERTALE.exe"
+   ],
+   "steam_appid": "391540",
+   "status": "made with AI",
+   "updated": "2026-12-03"
   },
   {
    "id": "unreal_tournament",

@@ -1,0 +1,107 @@
+{
+  "id": "mafia_ii",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-03",
+  "name": "Mafia II",
+  "playstation_version": "PS3",
+  "exe": [
+    "mafia2.exe"
+  ],
+  "steam_appid": "50130",
+  "wikidata": "Q59154",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "mafia",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Mafia_II/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Mafia_II"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "r1": {
+      "action": "Reload",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "l1": {
+      "action": "Climb",
+      "commands": [
+        "Climb"
+      ],
+      "default_key": "SPACE"
+    },
+    "cross": {
+      "action": "Cover",
+      "commands": [
+        "Cover"
+      ],
+      "default_key": "LCTRL"
+    },
+    "l3": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "C"
+    },
+    "create": {
+      "action": "View Map",
+      "commands": [
+        "ViewMap"
+      ],
+      "default_key": "M"
+    },
+    "options": {
+      "action": "Pause Game",
+      "commands": [
+        "PauseGame"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

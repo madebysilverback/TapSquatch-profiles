@@ -1,0 +1,147 @@
+{
+  "id": "heavy_rain",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Heavy Rain",
+  "playstation_version": "PS3",
+  "exe": [
+    "HeavyRain.exe"
+  ],
+  "steam_appid": "960910",
+  "wikidata": "Q647855",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Saved Games\\HeavyRain\\user_setting.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "heavy",
+      "rain"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure Steam Input is enabled for proper controller functionality in Heavy Rain.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Heavy_Rain/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Heavy_Rain"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Select one of the corresponding thought ",
+      "commands": [
+        "SelectOptionA"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "circle": {
+      "action": "Select one of the corresponding thought ",
+      "commands": [
+        "SelectOptionB"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "triangle": {
+      "action": "Select one of the corresponding thought ",
+      "commands": [
+        "SelectOptionC"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "square": {
+      "action": "Select one of the corresponding thought ",
+      "commands": [
+        "SelectOptionD"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l1": {
+      "action": "Cycle through camera angles",
+      "commands": [
+        "CameraCycle"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "l2": {
+      "action": "Listen to your character's thoughts",
+      "commands": [
+        "ListenThoughts"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r1": {
+      "action": "Perform an area search with ARI glasses",
+      "commands": [
+        "AreaSearch"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "r2": {
+      "action": "Moves your character forward",
+      "commands": [
+        "MoveForwardWalk"
+      ],
+      "default_key": "W",
+      "check": true
+    },
+    "options": {
+      "action": "Access the pause menu",
+      "commands": [
+        "PauseMenu"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

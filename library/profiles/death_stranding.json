@@ -1,0 +1,106 @@
+{
+  "id": "death_stranding",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-03",
+  "name": "Death Stranding",
+  "playstation_version": "PS4",
+  "exe": [
+    "NIP.Win64.Submission.DX12.Steam.MiSecure.exe",
+    "ds.ReleaseSym.exe",
+    "ds.exe",
+    "ds.rtdbg.exe"
+  ],
+  "steam_appid": "1190460",
+  "wikidata": "Q24666782",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "death",
+      "stranding"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Death_Stranding/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Death_Stranding"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "desc Jump",
+      "commands": [
+        "DescJump",
+        "Climb"
+      ],
+      "default_key": "SPACE"
+    },
+    "r3": {
+      "action": "desc Switch Camera Left",
+      "commands": [
+        "DescSwitchCameraLeft",
+        "Right"
+      ],
+      "default_key": "T"
+    },
+    "l1": {
+      "action": "desc Compass Mode",
+      "commands": [
+        "DescCompassMode"
+      ],
+      "default_key": "G"
+    },
+    "touchpad": {
+      "action": "desc Like",
+      "commands": [
+        "DescLike",
+        "CallOut"
+      ],
+      "default_key": "5"
+    },
+    "options": {
+      "action": "desc Open Cuff Links",
+      "commands": [
+        "DescOpenCuffLinks"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

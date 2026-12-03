@@ -1,0 +1,188 @@
+{
+  "id": "assassin_s_creed_brotherhood",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Assassin's Creed: Brotherhood",
+  "playstation_version": "PS3",
+  "exe": [
+    "ACBSP.exe"
+  ],
+  "steam_appid": "48190",
+  "wikidata": "Q677351",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Saved Games\\Assassin's Creed Brotherhood\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "creed",
+      "brotherhood"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller is selected as the input method in settings for full support.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Assassin's_Creed:_Brotherhood/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Assassin's_Creed:_Brotherhood"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Legs",
+      "commands": [
+        "Legs"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Armed hand",
+      "commands": [
+        "Armed hand"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "circle": {
+      "action": "Empty hand",
+      "commands": [
+        "Empty hand"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "triangle": {
+      "action": "Head",
+      "commands": [
+        "Head"
+      ],
+      "default_key": "E"
+    },
+    "r1": {
+      "action": "High profile",
+      "commands": [
+        "High profile"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Weapon wheel",
+      "commands": [
+        "Weapon wheel"
+      ],
+      "default_key": "Q"
+    },
+    "l1": {
+      "action": "Target lock",
+      "commands": [
+        "Target lock"
+      ],
+      "default_key": "F"
+    },
+    "l2": {
+      "action": "Call assassins",
+      "commands": [
+        "Call assassins"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "r3": {
+      "action": "Center camera",
+      "commands": [
+        "Center camera"
+      ],
+      "default_key": "C"
+    },
+    "l3": {
+      "action": "First-person camera",
+      "commands": [
+        "First-person camera"
+      ],
+      "default_key": "9"
+    },
+    "dpad_up": {
+      "action": "Hidden blade",
+      "commands": [
+        "Hidden blade"
+      ],
+      "default_key": "2"
+    },
+    "dpad_down": {
+      "action": "Fists",
+      "commands": [
+        "Fists"
+      ],
+      "default_key": "4"
+    },
+    "dpad_left": {
+      "action": "Medicine",
+      "commands": [
+        "Medicine"
+      ],
+      "default_key": "1"
+    },
+    "dpad_right": {
+      "action": "Medium or heavy weapon",
+      "commands": [
+        "Medium or heavy weapon"
+      ],
+      "default_key": "3"
+    },
+    "touchpad": {
+      "action": "Map",
+      "commands": [
+        "Map"
+      ],
+      "default_key": "TAB"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

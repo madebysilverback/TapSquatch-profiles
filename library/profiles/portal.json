@@ -1,0 +1,125 @@
+{
+  "id": "portal",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Portal",
+  "playstation_version": "PS3",
+  "exe": [
+    "hl2.exe"
+  ],
+  "steam_appid": "400",
+  "wikidata": "Q274897",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%STEAM%\\steamapps\\common\\Portal\\portal\\cfg\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "portal"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure [Gamepad] is enabled in Options > Keyboard/Mouse for proper controller support.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Portal/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Portal"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "l1": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "square": {
+      "action": "Use item",
+      "commands": [
+        "Use"
+      ],
+      "default_key": "E"
+    },
+    "r1": {
+      "action": "Use item",
+      "commands": [
+        "Use"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "r2": {
+      "action": "Fire blue portal",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Fire orange portal",
+      "commands": [
+        "AltFire"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "options": {
+      "action": "Main menu",
+      "commands": [
+        "escape"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Forward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Back"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Left"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Right"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

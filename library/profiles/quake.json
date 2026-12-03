@@ -1,0 +1,145 @@
+{
+  "id": "quake",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Quake",
+  "playstation_version": "PS4",
+  "exe": [
+    "Quake_x64_steam.exe",
+    "glquake.exe"
+  ],
+  "steam_appid": "2310",
+  "wikidata": "Q217423",
+  "overlay_button": "ps",
+  "config_hints": [
+    "id1\\config.cfg"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "quake"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Quake uses primitive controls by default, so you may want to configure bindings further.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Quake/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Quake"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Run",
+      "commands": [
+        "Run"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "triangle": {
+      "action": "Change Weapon",
+      "commands": [
+        "Change Weapon"
+      ],
+      "default_key": "SLASH"
+    },
+    "circle": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "LCTRL"
+    },
+    "l1": {
+      "action": "Step left",
+      "commands": [
+        "Step left"
+      ],
+      "default_key": "COMMA"
+    },
+    "r1": {
+      "action": "Step right",
+      "commands": [
+        "Step right"
+      ],
+      "default_key": "PERIOD"
+    },
+    "dpad_up": {
+      "action": "Look Up",
+      "commands": [
+        "Look Up"
+      ],
+      "default_key": "A"
+    },
+    "dpad_down": {
+      "action": "Look Down",
+      "commands": [
+        "Look Down"
+      ],
+      "default_key": "Z"
+    },
+    "dpad_left": {
+      "action": "Swim up",
+      "commands": [
+        "Swim up"
+      ],
+      "default_key": "D"
+    },
+    "dpad_right": {
+      "action": "Swim Down",
+      "commands": [
+        "Swim Down"
+      ],
+      "default_key": "C"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Forward"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Back"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Turn left"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Turn right"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

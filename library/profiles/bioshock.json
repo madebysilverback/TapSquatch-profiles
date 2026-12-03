@@ -1,0 +1,144 @@
+{
+  "id": "bioshock",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "BioShock",
+  "playstation_version": "PS3",
+  "exe": [
+    "bioshock.exe"
+  ],
+  "steam_appid": "7670",
+  "wikidata": "Q57270",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%APPDATA%\\Bioshock\\User.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "bioshock"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure full controller support is enabled in the BioShock settings menu.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/BioShock/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/BioShock"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "triangle": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "l3": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "C"
+    },
+    "r2": {
+      "action": "Fire weapon",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Fire Plasmid",
+      "commands": [
+        "AltFire"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r1": {
+      "action": "Next Weapon",
+      "commands": [
+        "NextWeapon"
+      ],
+      "default_key": "WHEEL_UP"
+    },
+    "l1": {
+      "action": "Next Plasmid",
+      "commands": [
+        "NextPlasmid"
+      ],
+      "default_key": "WHEEL_DOWN"
+    },
+    "square": {
+      "action": "Reload weapon / refill EVE",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "circle": {
+      "action": "Use first aid kit",
+      "commands": [
+        "UseFirstAid"
+      ],
+      "default_key": "F"
+    },
+    "cross": {
+      "action": "Interact",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "E"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

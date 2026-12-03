@@ -1,0 +1,145 @@
+{
+  "id": "the_elder_scrolls_iv_oblivion",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "The Elder Scrolls IV: Oblivion",
+  "playstation_version": "PS3",
+  "exe": [
+    "OblivionLauncher.exe"
+  ],
+  "steam_appid": "22330",
+  "wikidata": "Q49607",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%DOCUMENTS%\\My Games\\Oblivion\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "4",
+      "oblivion"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Native PlayStation prompts and full controller support require the GOG version or NorthernUI.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/The_Elder_Scrolls_IV:_Oblivion/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/The_Elder_Scrolls_IV:_Oblivion"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "r1": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "cross": {
+      "action": "Activate",
+      "commands": [
+        "Activate"
+      ],
+      "default_key": "E"
+    },
+    "l1": {
+      "action": "Block",
+      "commands": [
+        "Block"
+      ],
+      "default_key": "LALT"
+    },
+    "r2": {
+      "action": "Cast",
+      "commands": [
+        "Cast"
+      ],
+      "default_key": "C"
+    },
+    "square": {
+      "action": "Ready Weapon",
+      "commands": [
+        "Ready Weapon"
+      ],
+      "default_key": "F"
+    },
+    "l3": {
+      "action": "Sneak",
+      "commands": [
+        "Sneak"
+      ],
+      "default_key": "LCTRL"
+    },
+    "triangle": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "r3": {
+      "action": "Change View",
+      "commands": [
+        "Change View"
+      ],
+      "default_key": "R"
+    },
+    "circle": {
+      "action": "Journal",
+      "commands": [
+        "Journal"
+      ],
+      "default_key": "TAB"
+    },
+    "l2": {
+      "action": "Grab",
+      "commands": [
+        "Grab"
+      ],
+      "default_key": "Z"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

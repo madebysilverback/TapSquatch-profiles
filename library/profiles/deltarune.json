@@ -1,0 +1,132 @@
+{
+  "id": "deltarune",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Deltarune",
+  "playstation_version": "PS4",
+  "exe": [
+    "DELTARUNE.exe"
+  ],
+  "steam_appid": "1671210",
+  "wikidata": "Q58045522",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\DELTARUNE\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "deltarune"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure Steam Input is disabled if PlayStation prompts do not appear.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Deltarune/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Deltarune"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Interact",
+      "commands": [
+        "Interact",
+        "Confirm"
+      ],
+      "default_key": "Z"
+    },
+    "square": {
+      "action": "Run",
+      "commands": [
+        "Run",
+        "Cancel"
+      ],
+      "default_key": "X"
+    },
+    "triangle": {
+      "action": "Menu",
+      "commands": [
+        "Menu"
+      ],
+      "default_key": "C"
+    },
+    "r3": {
+      "action": "Get help",
+      "commands": [
+        "Get help"
+      ],
+      "default_key": "F1"
+    },
+    "dpad_up": {
+      "action": "Move Up",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Move Down",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Move Left",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Move Right",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "RIGHT"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "id": "battlefield_3",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Battlefield 3",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "bf3.exe"
+  ],
+  "steam_appid": "1238820",
+  "wikidata": "Q791454",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Battlefield 3\\settings\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "battlefield",
+      "3"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Battlefield 3 profile mapped from the PlayStation 3 layout.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Battlefield_3/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Battlefield_3"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Interact",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "E"
+    },
+    "square": {
+      "action": "Reload",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Change Weapons",
+      "commands": [
+        "ChangeWeapons"
+      ],
+      "default_key": "1"
+    },
+    "l1": {
+      "action": "Aim",
+      "commands": [
+        "Aim"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r1": {
+      "action": "Fire",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Grenade",
+      "commands": [
+        "Grenade"
+      ],
+      "default_key": "G"
+    },
+    "r2": {
+      "action": "Melee",
+      "commands": [
+        "Melee"
+      ],
+      "default_key": "F"
+    },
+    "l3": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r3": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "C"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

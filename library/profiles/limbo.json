@@ -1,0 +1,116 @@
+{
+  "id": "limbo",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Limbo",
+  "playstation_version": "PS3",
+  "exe": [
+    "Limbo.exe"
+  ],
+  "steam_appid": "48000",
+  "wikidata": "Q1339030",
+  "overlay_button": "ps",
+  "config_hints": [
+    "Limbo\\settings.txt"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "limbo"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Limbo reads custom key configurations directly from settings.txt.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Limbo"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "dpad_up": {
+      "action": "Up",
+      "commands": [
+        "up"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Down",
+      "commands": [
+        "down"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Left",
+      "commands": [
+        "left"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Right",
+      "commands": [
+        "right"
+      ],
+      "default_key": "RIGHT"
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Action",
+      "commands": [
+        "action"
+      ],
+      "default_key": "LCTRL",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "up"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "down"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "left"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "right"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

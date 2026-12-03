@@ -1,0 +1,137 @@
+{
+  "id": "tiger_woods_pga_tour_07",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Tiger Woods PGA Tour 07",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "twn07.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q7801504",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "tour",
+      "07"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls mapped from PlayStation 2 data for Tiger Woods PGA Tour 07.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Tiger_Woods_PGA_Tour_07/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Tiger_Woods_PGA_Tour_07"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Power Boost",
+      "commands": [
+        "Power Boost"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "square": {
+      "action": "Change Shot Type",
+      "commands": [
+        "Change Shot Type"
+      ],
+      "default_key": "S",
+      "check": true
+    },
+    "triangle": {
+      "action": "Reset Target",
+      "commands": [
+        "Reset Target"
+      ],
+      "default_key": "T",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "l1": {
+      "action": "Change View",
+      "commands": [
+        "Change View"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l2": {
+      "action": "Change View (Skill Shot)",
+      "commands": [
+        "Change View (Skill Shot)"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "r1": {
+      "action": "Shorter Club",
+      "commands": [
+        "Shorter Club"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "r2": {
+      "action": "Longer Club",
+      "commands": [
+        "Longer Club"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Swing Forward"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Swing Back"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Ball in Stance"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Ball in Stance"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

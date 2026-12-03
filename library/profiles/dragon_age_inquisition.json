@@ -1,0 +1,120 @@
+{
+  "id": "dragon_age_inquisition",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Dragon Age: Inquisition",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "DragonAgeInquisition.exe"
+  ],
+  "steam_appid": "1222690",
+  "wikidata": "Q4037583",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\BioWare\\Dragon Age Inquisition\\Save\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "age",
+      "inquisition"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller input is recognized by the game for native prompts.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Dragon_Age:_Inquisition/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Dragon_Age:_Inquisition"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump",
+        "Interact"
+      ],
+      "default_key": "SPACE"
+    },
+    "r2": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l3": {
+      "action": "Treasure Search",
+      "commands": [
+        "Search"
+      ],
+      "default_key": "V"
+    },
+    "r3": {
+      "action": "Cycle through targets in Tactical Camera",
+      "commands": [
+        "TacticalCameraCycle"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "l1": {
+      "action": "Open Radial Menu",
+      "commands": [
+        "RadialMenu"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "options": {
+      "action": "Open Hero Menu",
+      "commands": [
+        "HeroMenu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

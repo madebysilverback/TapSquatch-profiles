@@ -1,0 +1,153 @@
+{
+  "id": "terraria",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Terraria",
+  "playstation_version": "PlayStation 3/4",
+  "exe": [
+    "Terraria.exe"
+  ],
+  "steam_appid": "105600",
+  "wikidata": "Q332697",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%DOCUMENTS%\\My Games\\Terraria\\config.json",
+    "%DOCUMENTS%\\My Games\\Terraria\\input profiles.json"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "terraria"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Terraria uses an in-game cursor controlled by the right stick while standard movement is handled by the left stick.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Terraria/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Terraria"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Interact",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "square": {
+      "action": "Lock-on",
+      "commands": [
+        "Lock-on"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "triangle": {
+      "action": "Inventory",
+      "commands": [
+        "Inventory"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "l1": {
+      "action": "Grapple",
+      "commands": [
+        "Grapple"
+      ],
+      "default_key": "E"
+    },
+    "r1": {
+      "action": "Use item",
+      "commands": [
+        "Use item"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Cycle hotbar",
+      "commands": [
+        "Cycle hotbar"
+      ],
+      "default_key": "WHEEL_DOWN"
+    },
+    "r2": {
+      "action": "Cycle hotbar",
+      "commands": [
+        "Cycle hotbar"
+      ],
+      "default_key": "WHEEL_UP"
+    },
+    "l3": {
+      "action": "Auto-select",
+      "commands": [
+        "Auto-select"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r3": {
+      "action": "Smart cursor",
+      "commands": [
+        "Smart cursor"
+      ],
+      "default_key": "LCTRL"
+    },
+    "options": {
+      "action": "Toggle full map",
+      "commands": [
+        "Toggle full map"
+      ],
+      "default_key": "M"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

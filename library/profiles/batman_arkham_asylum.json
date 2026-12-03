@@ -1,0 +1,102 @@
+{
+  "id": "batman_arkham_asylum",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-03",
+  "name": "Batman: Arkham Asylum",
+  "playstation_version": "PS3",
+  "exe": [
+    "BmLauncher.exe"
+  ],
+  "steam_appid": "35140",
+  "wikidata": "Q746228",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "arkham",
+      "asylum"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Batman:_Arkham_Asylum/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Batman:_Arkham_Asylum"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "desc Run",
+      "commands": [
+        "DescRun",
+        "Climb",
+        "Glide"
+      ],
+      "default_key": "SPACE"
+    },
+    "r2": {
+      "action": "desc Crouch",
+      "commands": [
+        "DescCrouch"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r3": {
+      "action": "desc Zoom",
+      "commands": [
+        "DescZoom"
+      ],
+      "default_key": "Z"
+    },
+    "r1": {
+      "action": "desc Grapple",
+      "commands": [
+        "DescGrapple"
+      ],
+      "default_key": "F"
+    },
+    "l3": {
+      "action": "desc Centre camera",
+      "commands": [
+        "DescCentreCamera"
+      ],
+      "default_key": "N"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

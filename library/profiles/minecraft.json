@@ -1,0 +1,152 @@
+{
+  "id": "minecraft",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Minecraft",
+  "playstation_version": "PlayStation 3 / PlayStation 4",
+  "exe": [
+    "minecraft.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q49740",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%APPDATA%\\.minecraft\\options.txt"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "minecraft"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Minecraft Java Edition uses default mouse and keyboard bindings mapped to the DualSense.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Minecraft/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Minecraft:_Java_Edition"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Drop item",
+      "commands": [
+        "Drop"
+      ],
+      "default_key": "Q"
+    },
+    "square": {
+      "action": "Open crafting menu",
+      "commands": [
+        "Craft"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "triangle": {
+      "action": "Open inventory",
+      "commands": [
+        "Inventory"
+      ],
+      "default_key": "E"
+    },
+    "l1": {
+      "action": "Select hotbar item left",
+      "commands": [
+        "HotbarLeft"
+      ],
+      "default_key": "WHEEL_UP"
+    },
+    "r1": {
+      "action": "Select hotbar item right",
+      "commands": [
+        "HotbarRight"
+      ],
+      "default_key": "WHEEL_DOWN"
+    },
+    "l2": {
+      "action": "Use item; Place block",
+      "commands": [
+        "Use"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Attack with weapon; Destroy blocks",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l3": {
+      "action": "Change camera mode",
+      "commands": [
+        "TogglePerspective"
+      ],
+      "default_key": "F5"
+    },
+    "r3": {
+      "action": "Sneak",
+      "commands": [
+        "Sneak"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "touchpad": {
+      "action": "Show list of players",
+      "commands": [
+        "PlayerList"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

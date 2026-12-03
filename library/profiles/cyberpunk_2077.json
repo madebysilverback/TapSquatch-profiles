@@ -1,0 +1,140 @@
+{
+  "id": "cyberpunk_2077",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-03",
+  "name": "Cyberpunk 2077",
+  "playstation_version": "PlayStation 4",
+  "exe": [
+    "Cyberpunk2077.exe",
+    "redprelauncher.exe"
+  ],
+  "steam_appid": "1091500",
+  "wikidata": "Q3182559",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\CD Projekt Red\\Cyberpunk 2077",
+    "%USERPROFILE%\\Documents\\CD Projekt Red\\Cyberpunk 2077"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "cyberpunk",
+      "2077"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tapsquatch maps DualSense inputs based on Cyberpunk 2077 default PC key bindings.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Cyberpunk_2077/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Cyberpunk_2077"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "l1": {
+      "action": "Aim",
+      "commands": [
+        "Aim"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "l2": {
+      "action": "Use combat gadget",
+      "commands": [
+        "Use combat gadget"
+      ],
+      "default_key": "MOUSE_MIDDLE"
+    },
+    "r1": {
+      "action": "Shoot",
+      "commands": [
+        "Shoot"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "r2": {
+      "action": "Quick attack",
+      "commands": [
+        "Quick attack"
+      ],
+      "default_key": "Q"
+    },
+    "options": {
+      "action": "Open main menu",
+      "commands": [
+        "Open main menu"
+      ],
+      "default_key": "I"
+    },
+    "dpad_up": {
+      "action": "Select first weapon",
+      "commands": [
+        "Select first weapon"
+      ],
+      "default_key": "1"
+    },
+    "dpad_down": {
+      "action": "Holster/unholster weapon",
+      "commands": [
+        "Holster/unholster weapon"
+      ],
+      "default_key": "B"
+    },
+    "dpad_left": {
+      "action": "Open phone",
+      "commands": [
+        "Open phone"
+      ],
+      "default_key": "T"
+    },
+    "dpad_right": {
+      "action": "Use consumable",
+      "commands": [
+        "Use consumable"
+      ],
+      "default_key": "X"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

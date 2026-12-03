@@ -1,0 +1,101 @@
+{
+  "id": "grand_theft_auto_iv",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-03",
+  "name": "Grand Theft Auto IV",
+  "playstation_version": "PS3",
+  "exe": [
+    "PlayGTAIV.exe"
+  ],
+  "steam_appid": "12210",
+  "wikidata": "Q94797",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "4"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Grand_Theft_Auto_IV/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Grand_Theft_Auto_IV"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "r2": {
+      "action": "desc Accelerate",
+      "commands": [
+        "DescAccelerate"
+      ],
+      "default_key": "W"
+    },
+    "l2": {
+      "action": "desc Brake",
+      "commands": [
+        "DescBrake",
+        "Reverse"
+      ],
+      "default_key": "S"
+    },
+    "cross": {
+      "action": "desc Handbrake",
+      "commands": [
+        "DescHandbrake"
+      ],
+      "default_key": "SPACE"
+    },
+    "l3": {
+      "action": "desc Horn",
+      "commands": [
+        "DescHorn",
+        "EngageSlowMotionWhileInCinematicCamera"
+      ],
+      "default_key": "G"
+    },
+    "r3": {
+      "action": "desc Look behind",
+      "commands": [
+        "DescLookBehind"
+      ],
+      "default_key": "C"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
