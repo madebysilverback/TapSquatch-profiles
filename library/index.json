@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-04T02:52:57Z",
- "count": 198,
+ "updated": "2026-12-04T04:56:08Z",
+ "count": 202,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -40,6 +40,20 @@
    "steam_appid": "5370600",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "armored_core_vi_fires_of_rubicon",
+   "name": "Armored Core VI: Fires of Rubicon",
+   "file": "profiles/armored_core_vi_fires_of_rubicon.json",
+   "sha256": "0c9737b764c1fe541f6a742734793f68c67b4cebc4e3feafbfd47029c7a473f7",
+   "exe": [
+    "ACVI_FOR Digital Artbook and Soundtrack.exe",
+    "FNR_Release_Steam_d3d12.exe",
+    "start_protected_game.exe"
+   ],
+   "steam_appid": "1888160",
+   "status": "read from a public controls table",
+   "updated": "2026-12-04"
   },
   {
    "id": "arthur_and_the_invisibles",
@@ -549,6 +563,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "dc_universe_online",
+   "name": "DC Universe Online",
+   "file": "profiles/dc_universe_online.json",
+   "sha256": "62b0210809b48858b30bd7a4cb92c9b19374feaa8ec3a2a00fd384b3f762176c",
+   "exe": [
+    "LaunchPad.exe"
+   ],
+   "steam_appid": "24200",
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "de_blob_2",
@@ -1124,6 +1150,19 @@
    "steam_appid": "224920",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "lego_batman_3_beyond_gotham",
+   "name": "Lego Batman 3: Beyond Gotham",
+   "file": "profiles/lego_batman_3_beyond_gotham.json",
+   "sha256": "6ea6ae897b5fd936f89760f42a97cd17a58b608dab08aaec14caf140d03a3861",
+   "exe": [
+    "LEGOBatman3.exe",
+    "LEGOBatman3_DX11.exe"
+   ],
+   "steam_appid": "313690",
+   "status": "read from a public controls table",
+   "updated": "2026-12-04"
   },
   {
    "id": "lego_batman_the_videogame",
@@ -2065,6 +2104,18 @@
    "steam_appid": "212580",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "the_amazing_spider_man_2",
+   "name": "The Amazing Spider-Man 2",
+   "file": "profiles/the_amazing_spider_man_2.json",
+   "sha256": "29cacfafa52d6e2867523bc41d46be0275e83693ce13d90520b3ce8838f1aadb",
+   "exe": [
+    "ASM2Launcher.exe"
+   ],
+   "steam_appid": "267550",
+   "status": "read from a public controls table",
+   "updated": "2026-12-04"
   },
   {
    "id": "the_elder_scrolls_iv_oblivion",

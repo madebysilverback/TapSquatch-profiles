@@ -1,0 +1,165 @@
+{
+  "id": "dc_universe_online",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-04",
+  "name": "DC Universe Online",
+  "playstation_version": "PS3",
+  "exe": [
+    "LaunchPad.exe"
+  ],
+  "steam_appid": "24200",
+  "wikidata": "Q27107",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "universe",
+      "online"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. DC Universe Online uses standard keyboard defaults mapped to PlayStation actions.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/DC_Universe_Online/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/DC_Universe_Online"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump",
+        "Fly directly upwards"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Melee Attack",
+      "commands": [
+        "Melee Attack",
+        "Smash Held Object"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "triangle": {
+      "action": "Ranged Attack",
+      "commands": [
+        "Ranged Attack",
+        "Throw Held Object"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "circle": {
+      "action": "Interact",
+      "commands": [
+        "Interact (Person / Device)",
+        "Pick Up Object"
+      ],
+      "default_key": "E"
+    },
+    "l1": {
+      "action": "Lock Target",
+      "commands": [
+        "Lock Current Target"
+      ],
+      "default_key": "TAB"
+    },
+    "r1": {
+      "action": "Block",
+      "commands": [
+        "Block"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l3": {
+      "action": "Movement Mode",
+      "commands": [
+        "Movement Mode"
+      ],
+      "default_key": "F"
+    },
+    "dpad_up": {
+      "action": "Toggle Stance",
+      "commands": [
+        "Toggle Stance",
+        "Group Loot",
+        "Power Details"
+      ],
+      "default_key": "L"
+    },
+    "dpad_right": {
+      "action": "Push to Talk",
+      "commands": [
+        "Push to Talk"
+      ],
+      "default_key": "I",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Emote Window",
+      "commands": [
+        "Emote Window"
+      ],
+      "default_key": "J"
+    },
+    "dpad_left": {
+      "action": "Quick Chat",
+      "commands": [
+        "Quick Chat Responses"
+      ],
+      "default_key": "ENTER"
+    },
+    "options": {
+      "action": "Open Radial Menu",
+      "commands": [
+        "Open Radial Menu"
+      ],
+      "default_key": "M",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
