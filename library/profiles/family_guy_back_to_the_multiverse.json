@@ -1,0 +1,169 @@
+{
+  "id": "family_guy_back_to_the_multiverse",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-04",
+  "name": "Family Guy: Back to the Multiverse",
+  "playstation_version": "PS3",
+  "exe": [
+    "FamilyGuy.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q83524",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKCU\\Software\\Heavy Iron Studios Inc.\\Family Guy\\Settings\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "back",
+      "multiverse"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller support is enabled manually in the game settings.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Family_Guy:_Back_to_the_Multiverse/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Family_Guy:_Back_to_the_Multiverse"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "square": {
+      "action": "Reload",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Melee",
+      "commands": [
+        "Melee"
+      ],
+      "default_key": "F"
+    },
+    "triangle": {
+      "action": "Weapon wheel (hold) / Last used weapon (",
+      "commands": [
+        "Weapon wheel",
+        "Last used weapon"
+      ],
+      "default_key": "MOUSE_MIDDLE"
+    },
+    "l1": {
+      "action": "Use item/ability",
+      "commands": [
+        "Use item",
+        "Ability"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r1": {
+      "action": "Use throwable",
+      "commands": [
+        "Use throwable"
+      ],
+      "default_key": "G"
+    },
+    "l2": {
+      "action": "Aim / Detonate",
+      "commands": [
+        "Aim",
+        "Detonate"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Fire",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l3": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "dpad_up": {
+      "action": "Switch characters (single-player only)",
+      "commands": [
+        "Switch characters"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Taunt",
+      "commands": [
+        "Taunt"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Previous item",
+      "commands": [
+        "Previous item"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Next item",
+      "commands": [
+        "Next item"
+      ],
+      "default_key": "RIGHT"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

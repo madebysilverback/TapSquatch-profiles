@@ -1,0 +1,110 @@
+{
+  "id": "shantae_risky_s_revenge",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-04",
+  "name": "Shantae: Risky's Revenge",
+  "playstation_version": "PS4",
+  "exe": [
+    "RiskysRevenge.exe"
+  ],
+  "steam_appid": "277890",
+  "wikidata": "Q15710821",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%APPDATA%\\Wayforward\\riskysrevenge\\wfEngine.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "risky",
+      "revenge"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls can be mapped via the configuration file or hex editing save files.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Shantae:_Risky's_Revenge_-_Director's_Cut"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "JUMP"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Attack",
+      "commands": [
+        "ATTACK"
+      ],
+      "default_key": "X"
+    },
+    "triangle": {
+      "action": "Item",
+      "commands": [
+        "ITEM"
+      ],
+      "default_key": "C"
+    },
+    "circle": {
+      "action": "Confirm / Talk",
+      "commands": [
+        "CONFIRM / TALK"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "options": {
+      "action": "Pause / Skip",
+      "commands": [
+        "PAUSE / SKIP"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "UP"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "DOWN"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "LEFT"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "RIGHT"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

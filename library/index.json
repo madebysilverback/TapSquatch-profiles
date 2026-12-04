@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-04T13:52:50Z",
- "count": 208,
+ "updated": "2026-12-04T17:37:12Z",
+ "count": 214,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -591,6 +591,19 @@
    "updated": "2026-12-04"
   },
   {
+   "id": "de_blob",
+   "name": "De Blob",
+   "file": "profiles/de_blob.json",
+   "sha256": "c7d65274a38529c3e50b40f13ecb3310c5bee136c02a27b87403782575df170b",
+   "exe": [
+    "Launcher.exe",
+    "deBlob.exe"
+   ],
+   "steam_appid": "532320",
+   "status": "read from a public controls table",
+   "updated": "2026-12-04"
+  },
+  {
    "id": "de_blob_2",
    "name": "de Blob 2",
    "file": "profiles/de_blob_2.json",
@@ -836,6 +849,18 @@
    "steam_appid": "22380",
    "status": "read from a public controls table",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "family_guy_back_to_the_multiverse",
+   "name": "Family Guy: Back to the Multiverse",
+   "file": "profiles/family_guy_back_to_the_multiverse.json",
+   "sha256": "e847aa2973dedad083e920a80b54cd8a7d5c30082e724587eb35a1642bdf6875",
+   "exe": [
+    "FamilyGuy.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "final_fantasy_iv",
@@ -1214,6 +1239,18 @@
    "steam_appid": "21000",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "lego_dc_super_villains",
+   "name": "Lego DC Super-Villains",
+   "file": "profiles/lego_dc_super_villains.json",
+   "sha256": "e3edff039a0150ea4eef18ebb997ab94bb6dbbe1064e53fe1334063df632df81",
+   "exe": [
+    "LEGO DC Super-villains_DX11.exe"
+   ],
+   "steam_appid": "829110",
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "lego_indiana_jones_2_the_adventure_continues",
@@ -1851,6 +1888,18 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "robocop_rogue_city",
+   "name": "RoboCop: Rogue City",
+   "file": "profiles/robocop_rogue_city.json",
+   "sha256": "422581eed8a3cda5d96468688042b83415d9bd79707ab2ce3523ae6d33b681c3",
+   "exe": [
+    "RoboCop.exe"
+   ],
+   "steam_appid": "1681430",
+   "status": "made with AI",
+   "updated": "2026-12-04"
+  },
+  {
    "id": "samurai_warriors_2",
    "name": "Samurai Warriors 2",
    "file": "profiles/samurai_warriors_2.json",
@@ -1873,6 +1922,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "shantae_risky_s_revenge",
+   "name": "Shantae: Risky's Revenge",
+   "file": "profiles/shantae_risky_s_revenge.json",
+   "sha256": "61539f6e164fe4f3af2ff39b7bef0467f2ba3d1a36c69c4640022f23f9a8373c",
+   "exe": [
+    "RiskysRevenge.exe"
+   ],
+   "steam_appid": "277890",
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "shrek_superslam",
@@ -2436,6 +2497,19 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "viking_battle_for_asgard",
+   "name": "Viking: Battle for Asgard",
+   "file": "profiles/viking_battle_for_asgard.json",
+   "sha256": "3d2f82ec4c6560fda4fb2b6d7dcfb7048d67d1f3180ded232efc046178b3f7e4",
+   "exe": [
+    "ConfigTool.exe",
+    "viking.exe"
+   ],
+   "steam_appid": "211160",
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "wall_e",
