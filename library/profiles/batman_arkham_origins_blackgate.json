@@ -1,0 +1,120 @@
+{
+  "id": "batman_arkham_origins_blackgate",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-04",
+  "name": "Batman: Arkham Origins Blackgate",
+  "playstation_version": "PS3",
+  "exe": [
+    "Game.exe"
+  ],
+  "steam_appid": "267490",
+  "wikidata": "Q10856847",
+  "overlay_button": "ps",
+  "config_hints": [
+    "Batman Arkham Origins Blackgate\\VideoSettings.txt"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "origins",
+      "blackgate"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tapsquatch maps your DualSense buttons to the game's default PC keyboard configuration.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Batman:_Arkham_Origins_Blackgate/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Batman:_Arkham_Origins_Blackgate_Deluxe_Edition"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Sprint / Traverse / Glide / Interact",
+      "commands": [
+        "Sprint",
+        "Traverse",
+        "Glide",
+        "Interact"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Strike",
+      "commands": [
+        "Strike"
+      ],
+      "default_key": "J"
+    },
+    "triangle": {
+      "action": "Counter",
+      "commands": [
+        "Counter"
+      ],
+      "default_key": "K"
+    },
+    "circle": {
+      "action": "Cape Stun",
+      "commands": [
+        "Cape Stun"
+      ],
+      "default_key": "L"
+    },
+    "l1": {
+      "action": "Gadget quickfire",
+      "commands": [
+        "Gadget quickfire"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Grapple",
+      "commands": [
+        "Grapple"
+      ],
+      "default_key": "F"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

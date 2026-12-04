@@ -1,0 +1,150 @@
+{
+  "id": "x_blades",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-04",
+  "name": "X-Blades",
+  "playstation_version": "PS3",
+  "exe": [
+    "launcher.exe"
+  ],
+  "steam_appid": "7510",
+  "wikidata": "Q2303122",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%APPDATA%\\XBlades\\",
+    "%LOCALAPPDATA%\\XBlades\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "10",
+      "blades"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Some actions are labeled as Action 1 through Action 6 in the remapping settings.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/X-Blades/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/X-Blades"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "square": {
+      "action": "Close combat/Blades",
+      "commands": [
+        "Close combat/Blades",
+        "Action 1"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "cross": {
+      "action": "Leap",
+      "commands": [
+        "Leap",
+        "Select"
+      ],
+      "default_key": "H"
+    },
+    "triangle": {
+      "action": "Action 3",
+      "commands": [
+        "Action 3"
+      ],
+      "default_key": "Q"
+    },
+    "circle": {
+      "action": "Action 4",
+      "commands": [
+        "Action 4",
+        "Skill 1"
+      ],
+      "default_key": "E"
+    },
+    "l1": {
+      "action": "Lock target",
+      "commands": [
+        "Lock target"
+      ],
+      "default_key": "MOUSE_MIDDLE"
+    },
+    "l2": {
+      "action": "Action 5",
+      "commands": [
+        "Action 5"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "r1": {
+      "action": "Long range combat/Pistols",
+      "commands": [
+        "Long range combat/Pistols"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Action 6",
+      "commands": [
+        "Action 6"
+      ],
+      "default_key": "C"
+    },
+    "l3": {
+      "action": "Trance",
+      "commands": [
+        "Trance"
+      ],
+      "default_key": "F"
+    },
+    "options": {
+      "action": "Pause/Main menu",
+      "commands": [
+        "Pause/Main menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Movement"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Movement"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Movement"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Movement"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

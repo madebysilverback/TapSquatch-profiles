@@ -1,0 +1,142 @@
+{
+  "id": "shantae_half_genie_hero",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-04",
+  "name": "Shantae: Half-Genie Hero",
+  "playstation_version": "PS4",
+  "exe": [
+    "ShantaeHero.exe",
+    "ShantaeHero64.exe"
+  ],
+  "steam_appid": "253840",
+  "wikidata": "Q15712424",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%APPDATA%\\Wayforward\\ShantaeHero\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "genie",
+      "hero"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tapsquatch maps your DualSense to the game's default keyboard bindings.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Shantae:_Half-Genie_Hero/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Shantae:_Half-Genie_Hero"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "X"
+    },
+    "square": {
+      "action": "Hair Whip",
+      "commands": [
+        "Hair Whip"
+      ],
+      "default_key": "Z"
+    },
+    "triangle": {
+      "action": "Transform",
+      "commands": [
+        "Transform",
+        "Cancel transformation"
+      ],
+      "default_key": "D"
+    },
+    "circle": {
+      "action": "Talk to people",
+      "commands": [
+        "Talk to people",
+        "Use spell"
+      ],
+      "default_key": "ENTER"
+    },
+    "l1": {
+      "action": "Backdash",
+      "commands": [
+        "Backdash"
+      ],
+      "default_key": "R"
+    },
+    "r1": {
+      "action": "Use spell",
+      "commands": [
+        "Use spell"
+      ],
+      "default_key": "C"
+    },
+    "l2": {
+      "action": "Switch spells left",
+      "commands": [
+        "Switch spells"
+      ],
+      "default_key": "1"
+    },
+    "r2": {
+      "action": "Switch spells right",
+      "commands": [
+        "Switch spells"
+      ],
+      "default_key": "2"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause",
+        "open subscreen"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

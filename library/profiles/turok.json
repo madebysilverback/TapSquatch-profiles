@@ -1,0 +1,200 @@
+{
+  "id": "turok",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-04",
+  "name": "Turok",
+  "playstation_version": "PS3 (2008)",
+  "exe": [
+    "Turok.exe",
+    "TurokGame.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q349433",
+  "overlay_button": "ps",
+  "config_hints": [
+    "<path-to-game>\\TurokGame\\Config\\TurokInput.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "turok"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls map the 2008 Turok reboot layout for PS3 to PC input bindings.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Turok/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Turok_(2008)"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Action",
+      "commands": [
+        "Use",
+        "Interact",
+        "Action"
+      ],
+      "default_key": "E"
+    },
+    "square": {
+      "action": "Reload",
+      "commands": [
+        "ReloadWeapon",
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Crouch / Stand",
+      "commands": [
+        "Duck",
+        "Crouch",
+        "ToggleCrouch"
+      ],
+      "default_key": "C"
+    },
+    "l1": {
+      "action": "Throw Grenade",
+      "commands": [
+        "ThrowGrenade",
+        "Grenade"
+      ],
+      "default_key": "G",
+      "check": true
+    },
+    "r1": {
+      "action": "Alt. Fire",
+      "commands": [
+        "AltFire",
+        "SecondaryFire"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "l2": {
+      "action": "Zoom",
+      "commands": [
+        "Zoom",
+        "IronSights",
+        "Targeting"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Primary Fire",
+      "commands": [
+        "Fire",
+        "PrimaryFire"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "r3": {
+      "action": "Objectives",
+      "commands": [
+        "Objectives",
+        "ShowObjectives"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "options": {
+      "action": "Pause Menu",
+      "commands": [
+        "Pause",
+        "ShowMenu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "dpad_up": {
+      "action": "Bow",
+      "commands": [
+        "SelectBow",
+        "EquipBow",
+        "Slot4"
+      ],
+      "default_key": "4",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Knife",
+      "commands": [
+        "SelectKnife",
+        "EquipKnife",
+        "Slot3"
+      ],
+      "default_key": "3",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Weapon 1",
+      "commands": [
+        "SelectWeapon1",
+        "Weapon1",
+        "Slot1"
+      ],
+      "default_key": "1",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Weapon 2",
+      "commands": [
+        "SelectWeapon2",
+        "Weapon2",
+        "Slot2"
+      ],
+      "default_key": "2",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

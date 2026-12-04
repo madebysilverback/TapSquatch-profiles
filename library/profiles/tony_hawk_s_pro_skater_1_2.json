@@ -1,0 +1,123 @@
+{
+  "id": "tony_hawk_s_pro_skater_1_2",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-04",
+  "name": "Tony Hawk's Pro Skater 1 + 2",
+  "playstation_version": "PS1",
+  "exe": [
+    "THPS12.exe"
+  ],
+  "steam_appid": "2395210",
+  "wikidata": "Q94587084",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "1",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Tony_Hawk's_Pro_Skater_1_+_2/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Tony_Hawk's_Pro_Skater_1_+_2"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "descJump",
+      "commands": [
+        "Descjump",
+        "Ollie"
+      ],
+      "default_key": "SPACE"
+    },
+    "r2": {
+      "action": "descSwitch Position",
+      "commands": [
+        "DescswitchPosition",
+        "Revert"
+      ],
+      "default_key": "RCTRL"
+    },
+    "l2": {
+      "action": "descNollie",
+      "commands": [
+        "Descnollie"
+      ],
+      "default_key": "DOWN"
+    },
+    "l1": {
+      "action": "descFast Spin Left",
+      "commands": [
+        "DescfastSpinLeft"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "descFast Spin Right",
+      "commands": [
+        "DescfastSpinRight"
+      ],
+      "default_key": "E"
+    },
+    "r3": {
+      "action": "descSkip Track",
+      "commands": [
+        "DescskipTrack"
+      ],
+      "default_key": "RSHIFT"
+    },
+    "touchpad": {
+      "action": "descSocial Menu",
+      "commands": [
+        "DescsocialMenu"
+      ],
+      "default_key": "TAB"
+    },
+    "options": {
+      "action": "descPause",
+      "commands": [
+        "Descpause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

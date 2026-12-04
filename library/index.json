@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-04T19:44:03Z",
- "count": 214,
+ "updated": "2026-12-04T22:53:09Z",
+ "count": 220,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -213,6 +213,18 @@
    "steam_appid": "209000",
    "status": "read from a public controls table",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "batman_arkham_origins_blackgate",
+   "name": "Batman: Arkham Origins Blackgate",
+   "file": "profiles/batman_arkham_origins_blackgate.json",
+   "sha256": "56df3c84f6af3f4d60f8b30be82654c952d53f52f7c7a2a6f99942d452f87885",
+   "exe": [
+    "Game.exe"
+   ],
+   "steam_appid": "267490",
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "battlefield_3",
@@ -1924,6 +1936,19 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "shantae_half_genie_hero",
+   "name": "Shantae: Half-Genie Hero",
+   "file": "profiles/shantae_half_genie_hero.json",
+   "sha256": "402f12eec585621b4e61d516696596e6ca2c242a35c9b308f36e046856c6087c",
+   "exe": [
+    "ShantaeHero.exe",
+    "ShantaeHero64.exe"
+   ],
+   "steam_appid": "253840",
+   "status": "made with AI",
+   "updated": "2026-12-04"
+  },
+  {
    "id": "shantae_risky_s_revenge",
    "name": "Shantae: Risky's Revenge",
    "file": "profiles/shantae_risky_s_revenge.json",
@@ -2303,6 +2328,18 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "tokyo_xanadu",
+   "name": "Tokyo Xanadu",
+   "file": "profiles/tokyo_xanadu.json",
+   "sha256": "ba2dc50fdfbb756ea888e19ed3fb4b0fe89f12a8df10d33b4a20f3290aaf8783",
+   "exe": [
+    "TokyoXanadu.exe"
+   ],
+   "steam_appid": "587260",
+   "status": "read from a public controls table",
+   "updated": "2026-12-04"
+  },
+  {
    "id": "tom_clancy_s_ghost_recon_future_soldier",
    "name": "Tom Clancy's Ghost Recon: Future Soldier",
    "file": "profiles/tom_clancy_s_ghost_recon_future_soldier.json",
@@ -2365,6 +2402,18 @@
    "updated": "2026-11-25"
   },
   {
+   "id": "tony_hawk_s_pro_skater_1_2",
+   "name": "Tony Hawk's Pro Skater 1 + 2",
+   "file": "profiles/tony_hawk_s_pro_skater_1_2.json",
+   "sha256": "56ded73f9bb31ad30c0cc54c914eebfd66d30797400139008f29be0f4503969d",
+   "exe": [
+    "THPS12.exe"
+   ],
+   "steam_appid": "2395210",
+   "status": "read from a public controls table",
+   "updated": "2026-12-04"
+  },
+  {
    "id": "tony_hawk_s_pro_skater_2",
    "name": "Tony Hawk's Pro Skater 2",
    "file": "profiles/tony_hawk_s_pro_skater_2.json",
@@ -2411,6 +2460,19 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "turok",
+   "name": "Turok",
+   "file": "profiles/turok.json",
+   "sha256": "59c6471dbb27c9e7608e629720631df729770bc440e6055cfa49e10b6e39a41f",
+   "exe": [
+    "Turok.exe",
+    "TurokGame.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "ty_the_tasmanian_tiger",
@@ -2571,6 +2633,18 @@
    "steam_appid": "201810",
    "status": "made with AI",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "x_blades",
+   "name": "X-Blades",
+   "file": "profiles/x_blades.json",
+   "sha256": "a7a5b0b72e8e62665c1ce68488ad3fe0db00828c4d650bf2664f6f8eea535558",
+   "exe": [
+    "launcher.exe"
+   ],
+   "steam_appid": "7510",
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "x_men_legends_ii_rise_of_apocalypse",
