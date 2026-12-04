@@ -1,0 +1,174 @@
+{
+  "id": "dynasty_warriors_8",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-04",
+  "name": "Dynasty Warriors 8",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "Config.exe",
+    "Launch.exe"
+  ],
+  "steam_appid": "278080",
+  "wikidata": "Q5319170",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\KoeiTecmo\\Dynasty Warriors 8\\inputmap*.dat"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "warriors",
+      "8"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure keyboard bindings match the default layout in Documents if using automatic detection.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Dynasty_Warriors_8/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Dynasty_Warriors_8:_Empires"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "D"
+    },
+    "circle": {
+      "action": "Musou attack",
+      "commands": [
+        "Musou attack"
+      ],
+      "default_key": "G"
+    },
+    "square": {
+      "action": "Normal attack",
+      "commands": [
+        "Normal attack"
+      ],
+      "default_key": "F"
+    },
+    "triangle": {
+      "action": "Strong attack",
+      "commands": [
+        "Strong attack"
+      ],
+      "default_key": "V"
+    },
+    "l1": {
+      "action": "Strafe / Guard",
+      "commands": [
+        "Strafe / Guard"
+      ],
+      "default_key": "S"
+    },
+    "r1": {
+      "action": "Switch weapon",
+      "commands": [
+        "Switch weapon"
+      ],
+      "default_key": "R"
+    },
+    "l2": {
+      "action": "Call horse",
+      "commands": [
+        "Call horse"
+      ],
+      "default_key": "Z"
+    },
+    "r2": {
+      "action": "Toggle map",
+      "commands": [
+        "Toggle map"
+      ],
+      "default_key": "Q"
+    },
+    "r3": {
+      "action": "Rage",
+      "commands": [
+        "Rage"
+      ],
+      "default_key": "T"
+    },
+    "options": {
+      "action": "Display info screen",
+      "commands": [
+        "Display info screen"
+      ],
+      "default_key": "C"
+    },
+    "dpad_up": {
+      "action": "Command bodyguard 3",
+      "commands": [
+        "Command bodyguard 3"
+      ],
+      "default_key": "2"
+    },
+    "dpad_down": {
+      "action": "Command bodyguard 4",
+      "commands": [
+        "Command bodyguard 4"
+      ],
+      "default_key": "4"
+    },
+    "dpad_left": {
+      "action": "Command bodyguard 1",
+      "commands": [
+        "Command bodyguard 1"
+      ],
+      "default_key": "1"
+    },
+    "dpad_right": {
+      "action": "Command bodyguard 2",
+      "commands": [
+        "Command bodyguard 2"
+      ],
+      "default_key": "3"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move/swim"
+    ],
+    "up_default": "O",
+    "down_commands": [
+      "Move/swim"
+    ],
+    "down_default": "L",
+    "left_commands": [
+      "Move/swim"
+    ],
+    "left_default": "K",
+    "right_commands": [
+      "Move/swim"
+    ],
+    "right_default": "SEMICOLON"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

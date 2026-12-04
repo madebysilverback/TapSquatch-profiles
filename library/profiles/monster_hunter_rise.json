@@ -1,0 +1,190 @@
+{
+  "id": "monster_hunter_rise",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-04",
+  "name": "Monster Hunter Rise",
+  "playstation_version": "PS4",
+  "exe": [
+    "MonsterHunterRise.exe"
+  ],
+  "steam_appid": "1446780",
+  "wikidata": "Q99441852",
+  "overlay_button": "ps",
+  "config_hints": [
+    "MonsterHunterRise\\config.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "hunter",
+      "rise"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller icon type is set to PlayStation prompts in the game settings.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Monster_Hunter_Rise/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Monster_Hunter_Rise"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Confirm / Crouch / Dodge / Jump",
+      "commands": [
+        "Confirm",
+        "Crouch",
+        "Dodge",
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Cancel / Gather / Carve / Use Endemic Li",
+      "commands": [
+        "Cancel",
+        "Gather",
+        "Carve",
+        "UseEndemicLife"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "square": {
+      "action": "Use item / Sheathe weapon",
+      "commands": [
+        "UseItem",
+        "SheatheWeapon"
+      ],
+      "default_key": "E"
+    },
+    "triangle": {
+      "action": "Ready weapon",
+      "commands": [
+        "ReadyWeapon"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l1": {
+      "action": "Reset camera / Radial menu / Wirebug",
+      "commands": [
+        "ResetCamera",
+        "ShowCustomRadialMenu"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "r1": {
+      "action": "Dash",
+      "commands": [
+        "Dash"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l2": {
+      "action": "Wirebug",
+      "commands": [
+        "Wirebug"
+      ],
+      "default_key": "MOUSE_MIDDLE"
+    },
+    "r2": {
+      "action": "Weapon action",
+      "commands": [
+        "WeaponAction"
+      ],
+      "default_key": "4"
+    },
+    "r3": {
+      "action": "Target",
+      "commands": [
+        "Target"
+      ],
+      "default_key": "Q"
+    },
+    "options": {
+      "action": "Open start menu",
+      "commands": [
+        "OpenStartMenu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "touchpad": {
+      "action": "Open chat menu / Open detailed map",
+      "commands": [
+        "OpenChatMenu",
+        "OpenDetailedMap"
+      ],
+      "default_key": "TAB"
+    },
+    "dpad_left": {
+      "action": "Action bar: Scroll left",
+      "commands": [
+        "ActionBarScrollLeft"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Action bar: Scroll right",
+      "commands": [
+        "ActionBarScrollRight"
+      ],
+      "default_key": "RIGHT"
+    },
+    "dpad_up": {
+      "action": "Action bar: Select previous action",
+      "commands": [
+        "ActionBarSelectUp"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Action bar: Select next action",
+      "commands": [
+        "ActionBarSelectDown"
+      ],
+      "default_key": "DOWN"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "PlayerMovementUp"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "PlayerMovementDown"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "PlayerMovementLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "PlayerMovementRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

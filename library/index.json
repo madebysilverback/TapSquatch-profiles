@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-04T08:01:42Z",
- "count": 202,
+ "updated": "2026-12-04T11:42:49Z",
+ "count": 208,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -40,6 +40,20 @@
    "steam_appid": "5370600",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "aliens_vs_predator",
+   "name": "Aliens vs. Predator",
+   "file": "profiles/aliens_vs_predator.json",
+   "sha256": "8f7c8897a114aa228d41f62d5a206796f34b151a74007dfee9018722a24db023",
+   "exe": [
+    "AvP.exe",
+    "AvP_DX11.exe",
+    "AvP_Launcher.exe"
+   ],
+   "steam_appid": "10680",
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "armored_core_vi_fires_of_rubicon",
@@ -751,6 +765,19 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "dynasty_warriors_8",
+   "name": "Dynasty Warriors 8",
+   "file": "profiles/dynasty_warriors_8.json",
+   "sha256": "1b104bbbdba375965bddce70beac895321ed80f62d6efdd3452479cfd6009334",
+   "exe": [
+    "Config.exe",
+    "Launch.exe"
+   ],
+   "steam_appid": "278080",
+   "status": "made with AI",
+   "updated": "2026-12-04"
+  },
+  {
    "id": "earthworm_jim_2",
    "name": "Earthworm Jim 2",
    "file": "profiles/earthworm_jim_2.json",
@@ -833,6 +860,18 @@
    "steam_appid": "39140",
    "status": "read from a public controls table",
    "updated": "2026-11-25"
+  },
+  {
+   "id": "final_fantasy_vii_rebirth",
+   "name": "Final Fantasy VII Rebirth",
+   "file": "profiles/final_fantasy_vii_rebirth.json",
+   "sha256": "3f019eef6be9d186a106029d1948cfbeabfeb5349b28ed2ed64af378bd86ecbe",
+   "exe": [
+    "ff7rebirth.exe"
+   ],
+   "steam_appid": "2909400",
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "final_fantasy_xiii",
@@ -1177,6 +1216,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "lego_indiana_jones_2_the_adventure_continues",
+   "name": "Lego Indiana Jones 2: The Adventure Continues",
+   "file": "profiles/lego_indiana_jones_2_the_adventure_continues.json",
+   "sha256": "50389b1ab88a5acbc845a6c0db14df011061db03d37699699ea608979b829630",
+   "exe": [
+    "LEGOIndy2.exe"
+   ],
+   "steam_appid": "32450",
+   "status": "made with AI",
+   "updated": "2026-12-04"
+  },
+  {
    "id": "lego_indiana_jones_the_original_adventures",
    "name": "Lego Indiana Jones: The Original Adventures",
    "file": "profiles/lego_indiana_jones_the_original_adventures.json",
@@ -1493,6 +1544,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "monster_hunter_rise",
+   "name": "Monster Hunter Rise",
+   "file": "profiles/monster_hunter_rise.json",
+   "sha256": "a2f43d14c752a56183ca0df49f9c0a6aedd4c4fedcd62ecc2c3519cd70f07969",
+   "exe": [
+    "MonsterHunterRise.exe"
+   ],
+   "steam_appid": "1446780",
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "mr_driller",
@@ -1908,6 +1971,19 @@
    "steam_appid": "34190",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "sonic_superstars",
+   "name": "Sonic Superstars",
+   "file": "profiles/sonic_superstars.json",
+   "sha256": "1d87b5162a87b873ac20b70c64e956bfec56fc41e29d2a6a94d060a710bf44c0",
+   "exe": [
+    "SonicSuperstarsArtAndMusic.exe",
+    "SonicSuperstars_boot.exe"
+   ],
+   "steam_appid": "2022670",
+   "status": "made with AI",
+   "updated": "2026-12-04"
   },
   {
    "id": "sonic_the_hedgehog_4_episode_i",

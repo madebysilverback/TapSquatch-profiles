@@ -1,0 +1,165 @@
+{
+  "id": "aliens_vs_predator",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-04",
+  "name": "Aliens vs. Predator",
+  "playstation_version": "PS3",
+  "exe": [
+    "AvP.exe",
+    "AvP_DX11.exe",
+    "AvP_Launcher.exe"
+  ],
+  "steam_appid": "10680",
+  "wikidata": "Q1340662",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\AliensVsPredator\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "aliens",
+      "predator"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Enable controller support in the in-game control settings menu before playing.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Aliens_vs._Predator/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Aliens_vs._Predator_(2010)"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Cycle Predator Vision / Flashlight",
+      "commands": [
+        "Cycle Predator Vision",
+        "Flashlight"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "triangle": {
+      "action": "Cloak / Heal / Hissing",
+      "commands": [
+        "Turn on or off Cloak",
+        "Heal self",
+        "Hissing"
+      ],
+      "default_key": "H",
+      "check": true
+    },
+    "square": {
+      "action": "Interact / Reload",
+      "commands": [
+        "Interact with objects",
+        "Reload",
+        "Sneak Kill"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "l1": {
+      "action": "Strong Melee / Throw Flare",
+      "commands": [
+        "Strong Melee attack",
+        "Throw Flare"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Light / Melee Attack",
+      "commands": [
+        "Light Melee attack",
+        "Melee attack"
+      ],
+      "default_key": "V",
+      "check": true
+    },
+    "l2": {
+      "action": "Focus / Secondary Attack",
+      "commands": [
+        "Focus",
+        "Use gun's secondary attack"
+      ],
+      "default_key": "MOUSE_RIGHT",
+      "check": true
+    },
+    "r2": {
+      "action": "Fire Weapon / Primary Attack",
+      "commands": [
+        "Fire Weapon",
+        "Use gun's primary attack"
+      ],
+      "default_key": "MOUSE_LEFT",
+      "check": true
+    },
+    "l3": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "options": {
+      "action": "Pause Menu",
+      "commands": [
+        "Pause Menu"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
