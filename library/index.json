@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-05T02:04:40Z",
- "count": 220,
+ "updated": "2026-12-05T04:39:06Z",
+ "count": 221,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -1934,6 +1934,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "shadow_warrior_2",
+   "name": "Shadow Warrior 2",
+   "file": "profiles/shadow_warrior_2.json",
+   "sha256": "166d7f87f89990f824168b5f737371b8375b7edfa863184df026bbab3c757a04",
+   "exe": [
+    "ShadowWarrior2.exe"
+   ],
+   "steam_appid": "324800",
+   "status": "made with AI",
+   "updated": "2026-12-05"
   },
   {
    "id": "shantae_half_genie_hero",

@@ -1,0 +1,180 @@
+{
+  "id": "shadow_warrior_2",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-05",
+  "name": "Shadow Warrior 2",
+  "playstation_version": "PS4",
+  "exe": [
+    "ShadowWarrior2.exe"
+  ],
+  "steam_appid": "324800",
+  "wikidata": "Q20366055",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Saved Games\\Flying Wild Hog\\Shadow Warrior 2\\profiles\\*\\config.cfg"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "warrior",
+      "2"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure your controller is plugged in and active before launching the game.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Shadow_Warrior_2/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Shadow_Warrior_2"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Reload, parry with melee weapon",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Select last ranged weapon",
+      "commands": [
+        "SelectLastRangedWeapon"
+      ],
+      "default_key": "LALT"
+    },
+    "circle": {
+      "action": "Select last melee weapon",
+      "commands": [
+        "SelectLastMeleeWeapon"
+      ],
+      "default_key": "G"
+    },
+    "l1": {
+      "action": "Chi-Blast",
+      "commands": [
+        "ChiBlast"
+      ],
+      "default_key": "C"
+    },
+    "r1": {
+      "action": "Dash",
+      "commands": [
+        "Dash"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l2": {
+      "action": "Secondary attack",
+      "commands": [
+        "SecondaryAttack"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Primary attack",
+      "commands": [
+        "PrimaryAttack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l3": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "W"
+    },
+    "r3": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "LCTRL"
+    },
+    "options": {
+      "action": "Inventory",
+      "commands": [
+        "Inventory"
+      ],
+      "default_key": "I"
+    },
+    "dpad_up": {
+      "action": "Grip of Darkness",
+      "commands": [
+        "GripOfDarkness"
+      ],
+      "default_key": "X"
+    },
+    "dpad_down": {
+      "action": "Shadow Fury",
+      "commands": [
+        "ShadowFury"
+      ],
+      "default_key": "Z"
+    },
+    "dpad_left": {
+      "action": "Healing Flame",
+      "commands": [
+        "HealingFlame"
+      ],
+      "default_key": "Q"
+    },
+    "dpad_right": {
+      "action": "Vanish",
+      "commands": [
+        "Vanish"
+      ],
+      "default_key": "V"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
