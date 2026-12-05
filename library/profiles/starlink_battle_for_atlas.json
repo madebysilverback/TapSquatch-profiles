@@ -1,0 +1,186 @@
+{
+  "id": "starlink_battle_for_atlas",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-05",
+  "name": "Starlink: Battle for Atlas",
+  "playstation_version": "PS4",
+  "exe": [
+    "Starlink.exe"
+  ],
+  "steam_appid": "950050",
+  "wikidata": "Q39058311",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\My Games\\Starlink - Battle For Atlas\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "battle",
+      "atlas"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure your in-game key bindings match the default PC settings for accurate mapping.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Starlink:_Battle_for_Atlas/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Starlink:_Battle_for_Atlas"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Boost",
+      "commands": [
+        "Boost"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "square": {
+      "action": "Interact",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "E"
+    },
+    "triangle": {
+      "action": "Active Shield",
+      "commands": [
+        "Active Shield"
+      ],
+      "default_key": "Q"
+    },
+    "l1": {
+      "action": "Pilot ability",
+      "commands": [
+        "Pilot ability"
+      ],
+      "default_key": "R"
+    },
+    "r1": {
+      "action": "Flight mode",
+      "commands": [
+        "Flight mode"
+      ],
+      "default_key": "F"
+    },
+    "l2": {
+      "action": "Fire left weapon",
+      "commands": [
+        "Fire left weapon"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "r2": {
+      "action": "Fire right weapon",
+      "commands": [
+        "Fire right weapon"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "l3": {
+      "action": "Rear View",
+      "commands": [
+        "Rear View"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "r3": {
+      "action": "Zoom",
+      "commands": [
+        "Zoom"
+      ],
+      "default_key": "Z",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Request / Accept Mission",
+      "commands": [
+        "Request / Accept Mission"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Drop item",
+      "commands": [
+        "Drop item"
+      ],
+      "default_key": "DOWN",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Select Mission",
+      "commands": [
+        "Select Mission"
+      ],
+      "default_key": "LEFT",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Select Mission",
+      "commands": [
+        "Select Mission"
+      ],
+      "default_key": "RIGHT",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

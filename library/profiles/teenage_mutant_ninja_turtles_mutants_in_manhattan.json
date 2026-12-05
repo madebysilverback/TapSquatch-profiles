@@ -1,0 +1,188 @@
+{
+  "id": "teenage_mutant_ninja_turtles_mutants_in_manhattan",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-05",
+  "name": "Teenage Mutant Ninja Turtles: Mutants in Manhattan",
+  "playstation_version": "PS3",
+  "exe": [
+    "TMNT_MiM.exe"
+  ],
+  "steam_appid": "338400",
+  "wikidata": "Q23647156",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\TMNT_MiM\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "mutants",
+      "manhattan"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. PC key remap is not supported in game, presets only.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Teenage_Mutant_Ninja_Turtles:_Mutants_in_Manhattan/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Teenage_Mutant_Ninja_Turtles:_Mutants_in_Manhattan"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "l1": {
+      "action": "Aiming mode",
+      "commands": [
+        "Aiming mode"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r1": {
+      "action": "Throw shuriken/objects",
+      "commands": [
+        "Throw shuriken/objects"
+      ],
+      "default_key": "MOUSE_RIGHT",
+      "check": true
+    },
+    "r2": {
+      "action": "Dodge/Defend",
+      "commands": [
+        "Dodge/Defend"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l3": {
+      "action": "Lock-on",
+      "commands": [
+        "Lock-on"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "r3": {
+      "action": "Use T-Glass",
+      "commands": [
+        "Use T-Glass"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Use items",
+      "commands": [
+        "Use items"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Use items",
+      "commands": [
+        "Use items"
+      ],
+      "default_key": "DOWN",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Use items",
+      "commands": [
+        "Use items"
+      ],
+      "default_key": "LEFT",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Use items",
+      "commands": [
+        "Use items"
+      ],
+      "default_key": "RIGHT",
+      "check": true
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "square": {
+      "action": "Light Attack",
+      "commands": [
+        "Light Attack"
+      ],
+      "default_key": "MOUSE_LEFT",
+      "check": true
+    },
+    "triangle": {
+      "action": "Heavy Attack",
+      "commands": [
+        "Heavy Attack"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "circle": {
+      "action": "Interact/Lift objects",
+      "commands": [
+        "Interact",
+        "Lift objects"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause menu"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

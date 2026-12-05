@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-05T07:51:15Z",
- "count": 221,
+ "updated": "2026-12-05T10:55:46Z",
+ "count": 227,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -815,6 +815,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "el_shaddai_ascension_of_the_metatron",
+   "name": "El Shaddai: Ascension of the Metatron",
+   "file": "profiles/el_shaddai_ascension_of_the_metatron.json",
+   "sha256": "8f8a09560654ddf044629bf0b369c93752d7108b120e24d5b1fb85c55087412d",
+   "exe": [
+    "RunElshadai.exe"
+   ],
+   "steam_appid": "1581040",
+   "status": "made with AI",
+   "updated": "2026-12-05"
+  },
+  {
    "id": "enslaved_odyssey_to_the_west",
    "name": "Enslaved: Odyssey to the West",
    "file": "profiles/enslaved_odyssey_to_the_west.json",
@@ -873,6 +885,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-04"
+  },
+  {
+   "id": "fate_samurai_remnant",
+   "name": "Fate/Samurai Remnant",
+   "file": "profiles/fate_samurai_remnant.json",
+   "sha256": "a1b86579cdb475b4423172cf9cebeb2c60cb79052044a89f2092c6ae27306848",
+   "exe": [
+    "FateSamuraiRemnant.exe"
+   ],
+   "steam_appid": "1902690",
+   "status": "made with AI",
+   "updated": "2026-12-05"
   },
   {
    "id": "final_fantasy_iv",
@@ -2195,6 +2219,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "starlink_battle_for_atlas",
+   "name": "Starlink: Battle for Atlas",
+   "file": "profiles/starlink_battle_for_atlas.json",
+   "sha256": "6ac76493fa559826e65b5d3733ca2c36687765d8ea6d5416ab0f63aa490c583b",
+   "exe": [
+    "Starlink.exe"
+   ],
+   "steam_appid": "950050",
+   "status": "made with AI",
+   "updated": "2026-12-05"
+  },
+  {
    "id": "suikoden",
    "name": "Suikoden",
    "file": "profiles/suikoden.json",
@@ -2242,6 +2278,18 @@
    "steam_appid": "440",
    "status": "made with AI",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "teenage_mutant_ninja_turtles_mutants_in_manhattan",
+   "name": "Teenage Mutant Ninja Turtles: Mutants in Manhattan",
+   "file": "profiles/teenage_mutant_ninja_turtles_mutants_in_manhattan.json",
+   "sha256": "ef166b001e31f5f2707fd720e9b857623fd8e326f3aa4eee51a7ec78f7e13f63",
+   "exe": [
+    "TMNT_MiM.exe"
+   ],
+   "steam_appid": "338400",
+   "status": "made with AI",
+   "updated": "2026-12-05"
   },
   {
    "id": "tempest_2000",
@@ -2462,6 +2510,18 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "transformers_devastation",
+   "name": "Transformers: Devastation",
+   "file": "profiles/transformers_devastation.json",
+   "sha256": "97ce7f895cd5d936cb0660978d9b762cd1c692969d2b66cfc11dffdd331d01bf",
+   "exe": [
+    "TransformersDevastation.exe"
+   ],
+   "steam_appid": "338930",
+   "status": "made with AI",
+   "updated": "2026-12-05"
+  },
+  {
    "id": "transformers_revenge_of_the_fallen",
    "name": "Transformers: Revenge of the Fallen",
    "file": "profiles/transformers_revenge_of_the_fallen.json",
@@ -2472,6 +2532,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "trials_of_mana",
+   "name": "Trials of Mana",
+   "file": "profiles/trials_of_mana.json",
+   "sha256": "5eca29d448cb8e9c4ef853d527599eac21ef7e99ecbf3be6f0413c484c49adb8",
+   "exe": [
+    "Trials of Mana-Win64-Shipping.exe"
+   ],
+   "steam_appid": "924980",
+   "status": "made with AI",
+   "updated": "2026-12-05"
   },
   {
    "id": "turok",

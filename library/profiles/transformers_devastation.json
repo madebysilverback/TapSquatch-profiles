@@ -1,0 +1,153 @@
+{
+  "id": "transformers_devastation",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-05",
+  "name": "Transformers: Devastation",
+  "playstation_version": "PlayStation 3",
+  "exe": [
+    "TransformersDevastation.exe"
+  ],
+  "steam_appid": "338930",
+  "wikidata": "Q20189603",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%DOCUMENTS%\\TRANSFORMERS_Devastation\\SystemData.dat"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "transformers",
+      "devastation"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Key bindings read dynamically from game config; ensure button remap settings match defaults.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Transformers:_Devastation/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Transformers:_Devastation"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Light Attack",
+      "commands": [
+        "LightAttack"
+      ],
+      "default_key": "MOUSE_LEFT",
+      "check": true
+    },
+    "triangle": {
+      "action": "Heavy Attack",
+      "commands": [
+        "HeavyAttack"
+      ],
+      "default_key": "MOUSE_RIGHT",
+      "check": true
+    },
+    "circle": {
+      "action": "Interact / Lift objects",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l1": {
+      "action": "Unique ability",
+      "commands": [
+        "UniqueAbility"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l2": {
+      "action": "Aiming mode",
+      "commands": [
+        "AimingMode"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r1": {
+      "action": "Dodge / Transform / Ground smash / Vehic",
+      "commands": [
+        "DodgeTransform"
+      ],
+      "default_key": "LCTRL",
+      "check": true
+    },
+    "r2": {
+      "action": "Fire ranged weapons",
+      "commands": [
+        "Fire"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "r3": {
+      "action": "Reset camera",
+      "commands": [
+        "ResetCamera"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

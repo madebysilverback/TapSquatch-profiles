@@ -1,0 +1,162 @@
+{
+  "id": "trials_of_mana",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-05",
+  "name": "Trials of Mana",
+  "playstation_version": "PlayStation 4",
+  "exe": [
+    "Trials of Mana-Win64-Shipping.exe"
+  ],
+  "steam_appid": "924980",
+  "wikidata": "Q67481914",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\Trials of Mana\\Saved\\Config\\WindowsNoEditor"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "trials",
+      "mana"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Trials of Mana limits controller remapping so certain actions are restricted to specific buttons.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Trials_of_Mana/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Trials_of_Mana"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Evade",
+      "commands": [
+        "Evade"
+      ],
+      "default_key": "V",
+      "check": true
+    },
+    "triangle": {
+      "action": "Melee Attack (Power)",
+      "commands": [
+        "Melee Attack (Power)"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "circle": {
+      "action": "Melee Attack (Weak)",
+      "commands": [
+        "Melee Attack (Weak)"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l3": {
+      "action": "Dash",
+      "commands": [
+        "Dash"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r3": {
+      "action": "Target Lock On/Off",
+      "commands": [
+        "Target Lock On/Off"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "l1": {
+      "action": "Action Shortcuts",
+      "commands": [
+        "Action Shortcuts"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "r1": {
+      "action": "Item Shortcuts",
+      "commands": [
+        "Item Shortcuts"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "options": {
+      "action": "Open Menu",
+      "commands": [
+        "Open Menu"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Item Ring Menu",
+      "commands": [
+        "Item Ring Menu"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Move Ring Menu",
+      "commands": [
+        "Move Ring Menu"
+      ],
+      "default_key": "DOWN",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move character up"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move character down"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move character left"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move character right"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
