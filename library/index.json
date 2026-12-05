@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-05T13:44:53Z",
- "count": 227,
+ "updated": "2026-12-05T16:49:02Z",
+ "count": 228,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -2374,6 +2374,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "them_s_fightin_herds",
+   "name": "Them's Fightin' Herds",
+   "file": "profiles/them_s_fightin_herds.json",
+   "sha256": "08258016238c59dd1dcaa089bdba1c4e63e8efe7975b78ff7c0671182cc68e48",
+   "exe": [
+    "Them's Fightin' Herds.exe"
+   ],
+   "steam_appid": "574980",
+   "status": "read from a public controls table",
+   "updated": "2026-12-05"
   },
   {
    "id": "tiger_woods_pga_tour_07",

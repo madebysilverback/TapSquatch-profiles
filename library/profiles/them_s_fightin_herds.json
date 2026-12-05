@@ -1,0 +1,109 @@
+{
+  "id": "them_s_fightin_herds",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-05",
+  "name": "Them's Fightin' Herds",
+  "playstation_version": "PS4",
+  "exe": [
+    "Them's Fightin' Herds.exe"
+  ],
+  "steam_appid": "574980",
+  "wikidata": "Q6945900",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "fightin",
+      "herds"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Them's_Fightin'_Herds/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Them's_Fightin'_Herds"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "desc Magic (",
+      "commands": [
+        "DescMagic",
+        "InFights"
+      ],
+      "default_key": "Z"
+    },
+    "options": {
+      "action": "desc Pause Game (\"Start\")",
+      "commands": [
+        "DescPauseGameStart"
+      ],
+      "default_key": "ENTER"
+    },
+    "create": {
+      "action": "desc Select",
+      "commands": [
+        "DescSelect",
+        "PlayerList"
+      ],
+      "default_key": "F"
+    },
+    "l1": {
+      "action": "desc Page left (menus)",
+      "commands": [
+        "DescPageLeftMenus"
+      ],
+      "default_key": "X"
+    },
+    "r1": {
+      "action": "desc Page right (menus)",
+      "commands": [
+        "DescPageRightMenus"
+      ],
+      "default_key": "C"
+    },
+    "r2": {
+      "action": "desc Push to talk",
+      "commands": [
+        "DescPushToTalk"
+      ],
+      "default_key": "V"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
