@@ -1,0 +1,209 @@
+{
+  "id": "ys_x_nordics",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-05",
+  "name": "Ys X: Nordics",
+  "playstation_version": "PS4",
+  "exe": [
+    "ysx.exe",
+    "ysx_dev.exe",
+    "ysx_dev_debug.exe"
+  ],
+  "steam_appid": "2731870",
+  "wikidata": "Q115705827",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\Falcom\\YsX"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "10",
+      "nordics"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ys X: Nordics controller profile mapped to default PC layout.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Ys_X:_Nordics/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Ys_X:_Nordics"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Attack, hold for Mana Burst",
+      "commands": [
+        "Attack",
+        "Mana Burst"
+      ],
+      "default_key": "J",
+      "check": true
+    },
+    "circle": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "K",
+      "check": true
+    },
+    "triangle": {
+      "action": "Mana Ride",
+      "commands": [
+        "Mana Ride"
+      ],
+      "default_key": "L",
+      "check": true
+    },
+    "square": {
+      "action": "Switch Character, hold to Rescue",
+      "commands": [
+        "Switch Character",
+        "Rescue"
+      ],
+      "default_key": "I",
+      "check": true
+    },
+    "l1": {
+      "action": "Dodge/Dash",
+      "commands": [
+        "Dodge",
+        "Dash"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Skill Trigger",
+      "commands": [
+        "Skill Trigger"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l2": {
+      "action": "Mana String",
+      "commands": [
+        "Mana String"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "r2": {
+      "action": "Guard",
+      "commands": [
+        "Guard"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "l3": {
+      "action": "Change steering style",
+      "commands": [
+        "Change steering style"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "r3": {
+      "action": "Target, Reset Camera",
+      "commands": [
+        "Target",
+        "Reset Camera"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "options": {
+      "action": "Main Menu",
+      "commands": [
+        "Main Menu"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "touchpad": {
+      "action": "Action Menu",
+      "commands": [
+        "Action Menu"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Log",
+      "commands": [
+        "Log"
+      ],
+      "default_key": "UP",
+      "check": true
+    },
+    "dpad_down": {
+      "action": "Journal",
+      "commands": [
+        "Journal"
+      ],
+      "default_key": "DOWN",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Map",
+      "commands": [
+        "Map"
+      ],
+      "default_key": "LEFT",
+      "check": true
+    },
+    "dpad_right": {
+      "action": "Equipment",
+      "commands": [
+        "Equipment"
+      ],
+      "default_key": "RIGHT",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

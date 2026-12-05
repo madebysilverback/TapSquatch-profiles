@@ -1,0 +1,121 @@
+{
+  "id": "sega_bass_fishing",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-05",
+  "name": "Sega Bass Fishing",
+  "playstation_version": "PS3",
+  "exe": [
+    "AppLauncher.exe"
+  ],
+  "steam_appid": "71240",
+  "wikidata": "Q2388752",
+  "overlay_button": "ps",
+  "config_hints": [
+    "BassFishing.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "bass",
+      "fishing"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Mapped controls for Sega Bass Fishing based on the Windows re-release and PS3 layout.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Sega_Bass_Fishing/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Sega_Bass_Fishing"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Enter a Mode, Area/Casting",
+      "commands": [
+        "Enter a Mode, Area/Casting"
+      ],
+      "default_key": "S"
+    },
+    "circle": {
+      "action": "Cancel",
+      "commands": [
+        "Cancel"
+      ],
+      "default_key": "D"
+    },
+    "square": {
+      "action": "Area Selection (Original Mode)",
+      "commands": [
+        "Area Selection (Original Mode)"
+      ],
+      "default_key": "A"
+    },
+    "triangle": {
+      "action": "Lure Selection",
+      "commands": [
+        "Lure Selection"
+      ],
+      "default_key": "W"
+    },
+    "l1": {
+      "action": "Reeling (Normal)",
+      "commands": [
+        "Reeling (Normal)"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Reeling (Slow)",
+      "commands": [
+        "Reeling (Slow)"
+      ],
+      "default_key": "E"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Rod Control Up",
+      "Move Cast Indicator Up"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Rod Control Down",
+      "Move Cast Indicator Down"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Rod Control Left",
+      "Move Cast Indicator Left"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Rod Control Right",
+      "Move Cast Indicator Right"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "section_8",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-05",
+  "name": "Section 8",
+  "playstation_version": "PS3",
+  "exe": [
+    "S8.exe"
+  ],
+  "steam_appid": "38220",
+  "wikidata": "Q4049247",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "section",
+      "8"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Section_8/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Section_8"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "l2": {
+      "action": "jump",
+      "commands": [
+        "Jump",
+        "Jetpack",
+        "LungeInHeavyArmor"
+      ],
+      "default_key": "SPACE"
+    },
+    "cross": {
+      "action": "Use",
+      "commands": [
+        "Use",
+        "Enter",
+        "ExitVehicle"
+      ],
+      "default_key": "E"
+    },
+    "r2": {
+      "action": "Use equipment (outside vehicle)",
+      "commands": [
+        "UseEquipmentOutsideVehicle",
+        "MeleeInHeavyArmor"
+      ],
+      "default_key": "F"
+    },
+    "l3": {
+      "action": "Change zoom magnification",
+      "commands": [
+        "ChangeZoomMagnification"
+      ],
+      "default_key": "Z"
+    },
+    "options": {
+      "action": "Menu",
+      "commands": [
+        "Menu",
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "create": {
+      "action": "Scoreboard (hold to view)",
+      "commands": [
+        "ScoreboardHoldToView"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

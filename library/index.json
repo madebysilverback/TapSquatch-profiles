@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-05T19:33:04Z",
- "count": 228,
+ "updated": "2026-12-05T22:37:15Z",
+ "count": 231,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -1960,6 +1960,30 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "section_8",
+   "name": "Section 8",
+   "file": "profiles/section_8.json",
+   "sha256": "713d4caa8a14e7f960327a0f8d4d4843b93130d85f2fc22c5a317e06d182d810",
+   "exe": [
+    "S8.exe"
+   ],
+   "steam_appid": "38220",
+   "status": "read from a public controls table",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "sega_bass_fishing",
+   "name": "Sega Bass Fishing",
+   "file": "profiles/sega_bass_fishing.json",
+   "sha256": "9ea5fdf1168e7f841d0120df5200066fa15b839a1f192fabe3fc5c6f1c825102",
+   "exe": [
+    "AppLauncher.exe"
+   ],
+   "steam_appid": "71240",
+   "status": "made with AI",
+   "updated": "2026-12-05"
+  },
+  {
    "id": "shadow_warrior_2",
    "name": "Shadow Warrior 2",
    "file": "profiles/shadow_warrior_2.json",
@@ -2777,6 +2801,20 @@
    "steam_appid": "360830",
    "status": "read from a public controls table",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "ys_x_nordics",
+   "name": "Ys X: Nordics",
+   "file": "profiles/ys_x_nordics.json",
+   "sha256": "91f9d64ca1ea3e98c823418cfe67fb154ef4ae9f81304ad2c9b4495a174d0429",
+   "exe": [
+    "ysx.exe",
+    "ysx_dev.exe",
+    "ysx_dev_debug.exe"
+   ],
+   "steam_appid": "2731870",
+   "status": "made with AI",
+   "updated": "2026-12-05"
   },
   {
    "id": "zapper_one_wicked_cricket",
