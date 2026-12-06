@@ -1,0 +1,122 @@
+{
+  "id": "onechanbara_z2_chaos",
+  "format": 2,
+  "status": "read from a public controls table",
+  "updated": "2026-12-06",
+  "name": "Onechanbara Z2: Chaos",
+  "playstation_version": "PS4",
+  "exe": [
+    "OnechanbaraZ2.exe"
+  ],
+  "steam_appid": "446390",
+  "wikidata": "Q20874452",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "onechanbara",
+      "chaos"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Onechanbara_Z2:_Chaos/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Onechanbara_Z2:_Chaos"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "desc Jump",
+      "commands": [
+        "DescJump"
+      ],
+      "default_key": "K"
+    },
+    "l1": {
+      "action": "desc Refresh Weapon",
+      "commands": [
+        "DescRefreshWeapon"
+      ],
+      "default_key": "Q"
+    },
+    "l2": {
+      "action": "desc Weapon Change",
+      "commands": [
+        "DescWeaponChange"
+      ],
+      "default_key": "Z"
+    },
+    "l3": {
+      "action": "desc Lock-On Target Change",
+      "commands": [
+        "DescLockonTargetChange"
+      ],
+      "default_key": "2"
+    },
+    "r1": {
+      "action": "desc Lock-On",
+      "commands": [
+        "DescLockon"
+      ],
+      "default_key": "R"
+    },
+    "r2": {
+      "action": "desc Evade",
+      "commands": [
+        "DescEvade",
+        "DashHold"
+      ],
+      "default_key": "V"
+    },
+    "r3": {
+      "action": "desc Camera Reset",
+      "commands": [
+        "DescCameraReset"
+      ],
+      "default_key": "X"
+    },
+    "options": {
+      "action": "desc Pause",
+      "commands": [
+        "DescPause"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

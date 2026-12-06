@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-06T19:31:56Z",
- "count": 243,
+ "updated": "2026-12-06T22:41:50Z",
+ "count": 244,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -1801,6 +1801,18 @@
    "steam_appid": "15700",
    "status": "read from a public controls table",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "onechanbara_z2_chaos",
+   "name": "Onechanbara Z2: Chaos",
+   "file": "profiles/onechanbara_z2_chaos.json",
+   "sha256": "8f09b1aaf953f1c3c637db6480b7f292ea057ad7237042f6352ab9c57053008e",
+   "exe": [
+    "OnechanbaraZ2.exe"
+   ],
+   "steam_appid": "446390",
+   "status": "read from a public controls table",
+   "updated": "2026-12-06"
   },
   {
    "id": "oni",
