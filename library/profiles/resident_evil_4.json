@@ -1,0 +1,126 @@
+{
+  "id": "resident_evil_4",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-06",
+  "name": "Resident Evil 4",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "bio4.exe"
+  ],
+  "steam_appid": "254700",
+  "wikidata": "Q275950",
+  "overlay_button": "ps",
+  "config_hints": [
+    "bio4/SetupTool.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "evil",
+      "4"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tapsquatch reads key configurations from the Resident Evil 4 setup tool.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Resident_Evil_4/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Resident_Evil_4"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Confirm / Action",
+      "commands": [
+        "Confirm",
+        "Action"
+      ],
+      "default_key": "ENTER"
+    },
+    "circle": {
+      "action": "Return / Cancel / Run",
+      "commands": [
+        "Return",
+        "Run"
+      ],
+      "default_key": "RCTRL"
+    },
+    "square": {
+      "action": "Reload",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Map",
+      "commands": [
+        "Map"
+      ],
+      "default_key": "M"
+    },
+    "l1": {
+      "action": "Ready knife",
+      "commands": [
+        "ReadyKnife"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r1": {
+      "action": "Ready weapon",
+      "commands": [
+        "ReadyWeapon"
+      ],
+      "default_key": "RSHIFT"
+    },
+    "r2": {
+      "action": "Command Ashley",
+      "commands": [
+        "CommandAshley"
+      ],
+      "default_key": "F"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

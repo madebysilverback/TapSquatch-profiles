@@ -1,0 +1,159 @@
+{
+  "id": "metal_gear_solid_3_snake_eater",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-06",
+  "name": "Metal Gear Solid 3: Snake Eater",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "launcher.exe"
+  ],
+  "steam_appid": "2131650",
+  "wikidata": "Q247935",
+  "overlay_button": "ps",
+  "config_hints": [
+    "mgs3_savedata_win"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "snake",
+      "eater"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure button prompts are manually configured in the launcher if DualSense icons do not appear automatically.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Metal_Gear_Solid_3:_Snake_Eater/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_3:_Snake_Eater_-_Master_Collection_Version"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Switch between standing, crouching and c",
+      "commands": [
+        "Crouch",
+        "Select"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Punch, use CQC, knock on walls",
+      "commands": [
+        "Punch",
+        "CQC"
+      ],
+      "default_key": "H"
+    },
+    "square": {
+      "action": "Use currently equipped weapon",
+      "commands": [
+        "UseWeapon",
+        "Attack"
+      ],
+      "default_key": "U"
+    },
+    "triangle": {
+      "action": "Climb trees, open lockers, go up/down la",
+      "commands": [
+        "Action",
+        "Interact"
+      ],
+      "default_key": "E"
+    },
+    "l1": {
+      "action": "Lock weapon direction / Reset camera / S",
+      "commands": [
+        "LockWeapon",
+        "ShoulderAim"
+      ],
+      "default_key": "N"
+    },
+    "r1": {
+      "action": "Change Snake's View",
+      "commands": [
+        "ChangeView"
+      ],
+      "default_key": "F"
+    },
+    "l2": {
+      "action": "Select, equip and unequip items",
+      "commands": [
+        "EquipItem"
+      ],
+      "default_key": "1"
+    },
+    "r2": {
+      "action": "Select, equip and unequip weapons",
+      "commands": [
+        "EquipWeapon"
+      ],
+      "default_key": "2"
+    },
+    "l3": {
+      "action": "Interrogate enemy",
+      "commands": [
+        "Interrogate"
+      ],
+      "default_key": "9",
+      "check": true
+    },
+    "r3": {
+      "action": "Switch between Third Person and Normal V",
+      "commands": [
+        "SwitchCameraMode"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "options": {
+      "action": "Enter the Survival Viewer",
+      "commands": [
+        "SurvivalViewer"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

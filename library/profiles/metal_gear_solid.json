@@ -1,0 +1,145 @@
+{
+  "id": "metal_gear_solid",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-06",
+  "name": "Metal Gear Solid",
+  "playstation_version": "PS1",
+  "exe": [
+    "mgs.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q6582527",
+  "overlay_button": "ps",
+  "config_hints": [
+    "dxcfg.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "gear",
+      "solid"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller settings match the original PS1 layout configuration.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Metal_Gear_Solid/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid:_Integral"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "l2": {
+      "action": "Equip item",
+      "commands": [
+        "Equip item"
+      ],
+      "default_key": "A"
+    },
+    "l1": {
+      "action": "Item quickchange",
+      "commands": [
+        "Item quickchange"
+      ],
+      "default_key": "Q"
+    },
+    "r2": {
+      "action": "Equip weapon",
+      "commands": [
+        "Equip weapon"
+      ],
+      "default_key": "S"
+    },
+    "r1": {
+      "action": "Weapon quickchange",
+      "commands": [
+        "Weapon quickchange"
+      ],
+      "default_key": "W"
+    },
+    "touchpad": {
+      "action": "Activate Codec",
+      "commands": [
+        "Activate Codec"
+      ],
+      "default_key": "TAB"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "triangle": {
+      "action": "First Person Button: Enters First Person",
+      "commands": [
+        "First Person Button"
+      ],
+      "default_key": "X"
+    },
+    "square": {
+      "action": "Weapon Button: Use weapon / Throw or cho",
+      "commands": [
+        "Weapon Button"
+      ],
+      "default_key": "LCTRL"
+    },
+    "circle": {
+      "action": "Punch & Kick or Action",
+      "commands": [
+        "Punch & Kick or Action"
+      ],
+      "default_key": "SPACE"
+    },
+    "cross": {
+      "action": "Crawl Button",
+      "commands": [
+        "Crawl Button"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Run"
+    ],
+    "up_default": "8",
+    "down_commands": [
+      "Run"
+    ],
+    "down_default": "2",
+    "left_commands": [
+      "Run"
+    ],
+    "left_default": "4",
+    "right_commands": [
+      "Run"
+    ],
+    "right_default": "6"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

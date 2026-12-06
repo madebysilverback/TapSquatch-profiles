@@ -1,0 +1,140 @@
+{
+  "id": "command_conquer_red_alert",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-06",
+  "name": "Command & Conquer: Red Alert",
+  "playstation_version": "PS1",
+  "exe": [
+    "EDWIN.EXE",
+    "RA95.EXE",
+    "RASETUP.EXE"
+  ],
+  "steam_appid": "2229840",
+  "wikidata": "Q388225",
+  "overlay_button": "ps",
+  "config_hints": [
+    "redalert.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "red",
+      "alert"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls mapped based on Red Alert Remastered default PC hotkeys.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Command_&_Conquer:_Red_Alert/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Command_&_Conquer:_Red_Alert"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "triangle": {
+      "action": "Structures Tab",
+      "commands": [
+        "Structures Tab"
+      ],
+      "default_key": "W"
+    },
+    "square": {
+      "action": "Infantry Tab",
+      "commands": [
+        "Infantry Tab"
+      ],
+      "default_key": "E"
+    },
+    "circle": {
+      "action": "Vehicles Tab",
+      "commands": [
+        "Vehicles Tab"
+      ],
+      "default_key": "R"
+    },
+    "cross": {
+      "action": "Superweapons Tab",
+      "commands": [
+        "Superweapons Tab"
+      ],
+      "default_key": "T"
+    },
+    "l1": {
+      "action": "Scatter Units",
+      "commands": [
+        "Scatter Units"
+      ],
+      "default_key": "X"
+    },
+    "r1": {
+      "action": "Camera to Construction Yard",
+      "commands": [
+        "Camera to Construction Yard"
+      ],
+      "default_key": "H"
+    },
+    "l2": {
+      "action": "Selected Units Stop Moving",
+      "commands": [
+        "Selected Units Stop Moving"
+      ],
+      "default_key": "S"
+    },
+    "r2": {
+      "action": "Selected Units Guard Mode",
+      "commands": [
+        "Selected Units Guard Mode"
+      ],
+      "default_key": "G"
+    },
+    "options": {
+      "action": "Toggle Classic Graphics",
+      "commands": [
+        "Toggle Classic Graphics"
+      ],
+      "default_key": "SPACE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Scroll Camera Up"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Scroll Camera Down"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Scroll Camera Left"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Scroll Camera Right"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

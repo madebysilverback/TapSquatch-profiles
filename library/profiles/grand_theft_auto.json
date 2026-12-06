@@ -1,0 +1,137 @@
+{
+  "id": "grand_theft_auto",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-06",
+  "name": "Grand Theft Auto",
+  "playstation_version": "PS1",
+  "exe": [
+    "gta.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q94501",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKEY_LOCAL_MACHINE\\Software\\DMA Design\\Grand Theft Auto\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "auto"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Key bindings can be configured in the external options screen located in the installation folder.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Grand_Theft_Auto/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Grand_Theft_Auto"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Forward",
+      "commands": [
+        "Forward"
+      ],
+      "default_key": "UP"
+    },
+    "triangle": {
+      "action": "Backward",
+      "commands": [
+        "Backward"
+      ],
+      "default_key": "DOWN"
+    },
+    "square": {
+      "action": "Enter/Exit vehicle",
+      "commands": [
+        "Enter/Exit vehicle"
+      ],
+      "default_key": "ENTER"
+    },
+    "circle": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "LCTRL"
+    },
+    "l1": {
+      "action": "Next weapon",
+      "commands": [
+        "Next weapon"
+      ],
+      "default_key": "X"
+    },
+    "l2": {
+      "action": "Previous weapon",
+      "commands": [
+        "Previous weapon"
+      ],
+      "default_key": "Z"
+    },
+    "r1": {
+      "action": "Jump / Brake",
+      "commands": [
+        "Jump / Brake"
+      ],
+      "default_key": "SPACE"
+    },
+    "r2": {
+      "action": "Special",
+      "commands": [
+        "Special"
+      ],
+      "default_key": "TAB"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause menu"
+      ],
+      "default_key": "F6"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Forward"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Backward"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Turn"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Turn"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

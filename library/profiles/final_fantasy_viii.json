@@ -1,0 +1,123 @@
+{
+  "id": "final_fantasy_viii",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-06",
+  "name": "Final Fantasy VIII",
+  "playstation_version": "PS1",
+  "exe": [
+    "FF8.exe"
+  ],
+  "steam_appid": "39150",
+  "wikidata": "Q245006",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "8"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Configure the controls in FF8Config.exe according to the DirectInput settings.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Final_Fantasy_VIII"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Select",
+      "commands": [
+        "Select"
+      ],
+      "default_key": "A"
+    },
+    "circle": {
+      "action": "Menu",
+      "commands": [
+        "Menu"
+      ],
+      "default_key": "B"
+    },
+    "square": {
+      "action": "Play Card Game/GF Boost",
+      "commands": [
+        "Play Card Game/GF Boost"
+      ],
+      "default_key": "X"
+    },
+    "triangle": {
+      "action": "Cancel",
+      "commands": [
+        "Cancel"
+      ],
+      "default_key": "Y"
+    },
+    "l1": {
+      "action": "Misc",
+      "commands": [
+        "Misc"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "r1": {
+      "action": "Trigger",
+      "commands": [
+        "Trigger"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "l2": {
+      "action": "Rotate Left",
+      "commands": [
+        "Rotate Left"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "r2": {
+      "action": "Rotate Right",
+      "commands": [
+        "Rotate Right"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

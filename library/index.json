@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-06T01:52:56Z",
- "count": 231,
+ "updated": "2026-12-06T04:36:26Z",
+ "count": 243,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -506,6 +506,20 @@
    "updated": "2026-11-26"
   },
   {
+   "id": "command_conquer_red_alert",
+   "name": "Command & Conquer: Red Alert",
+   "file": "profiles/command_conquer_red_alert.json",
+   "sha256": "27f52898fa35eed2e359666ce78f4b77d64cb9b475864f715a9246e1284b1ef8",
+   "exe": [
+    "EDWIN.EXE",
+    "RA95.EXE",
+    "RASETUP.EXE"
+   ],
+   "steam_appid": "2229840",
+   "status": "made with AI",
+   "updated": "2026-12-06"
+  },
+  {
    "id": "croc_2",
    "name": "Croc 2",
    "file": "profiles/croc_2.json",
@@ -678,6 +692,18 @@
    "steam_appid": "1671210",
    "status": "made with AI",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "deus_ex",
+   "name": "Deus Ex",
+   "file": "profiles/deus_ex.json",
+   "sha256": "31f76a3165c51880aac061427beaa5492481576c70138886745d625e3fdd1bde",
+   "exe": [
+    "DeusEx.exe"
+   ],
+   "steam_appid": "6910",
+   "status": "made with AI",
+   "updated": "2026-12-06"
   },
   {
    "id": "deus_ex_human_revolution",
@@ -911,6 +937,19 @@
    "updated": "2026-11-26"
   },
   {
+   "id": "final_fantasy_vi",
+   "name": "Final Fantasy VI",
+   "file": "profiles/final_fantasy_vi.json",
+   "sha256": "6b941ee3b49f850a96d9af158cfa2f38e7c90373e70a2518ae1ec963f70fad41",
+   "exe": [
+    "FF6.exe",
+    "FF6_Launcher.exe"
+   ],
+   "steam_appid": "382900",
+   "status": "made with AI",
+   "updated": "2026-12-06"
+  },
+  {
    "id": "final_fantasy_vii",
    "name": "Final Fantasy VII",
    "file": "profiles/final_fantasy_vii.json",
@@ -933,6 +972,18 @@
    "steam_appid": "2909400",
    "status": "made with AI",
    "updated": "2026-12-04"
+  },
+  {
+   "id": "final_fantasy_viii",
+   "name": "Final Fantasy VIII",
+   "file": "profiles/final_fantasy_viii.json",
+   "sha256": "e7a3b296a233d599da5d2dd61b322d2ad4b5ce04d9c3e3cba9e85487a49091d7",
+   "exe": [
+    "FF8.exe"
+   ],
+   "steam_appid": "39150",
+   "status": "made with AI",
+   "updated": "2026-12-06"
   },
   {
    "id": "final_fantasy_xiii",
@@ -1007,6 +1058,18 @@
    "steam_appid": "9870",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "grand_theft_auto",
+   "name": "Grand Theft Auto",
+   "file": "profiles/grand_theft_auto.json",
+   "sha256": "f01b67abc11ad532babd920f7aa24bf5997591ccdb9771903b6f5be995a9c0a1",
+   "exe": [
+    "gta.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-06"
   },
   {
    "id": "grand_theft_auto_2",
@@ -1104,6 +1167,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "half_life",
+   "name": "Half-Life",
+   "file": "profiles/half_life.json",
+   "sha256": "e4eba0f1d5a868dcaf18b37540ed8fb62df83f0c1d50762425c0c2e866dd2101",
+   "exe": [
+    "hl.exe"
+   ],
+   "steam_appid": "70",
+   "status": "made with AI",
+   "updated": "2026-12-06"
   },
   {
    "id": "half_life_2",
@@ -1559,6 +1634,30 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "metal_gear_solid",
+   "name": "Metal Gear Solid",
+   "file": "profiles/metal_gear_solid.json",
+   "sha256": "2843c48ecb35cffc34973d8e00f32fae973778e391a128d5bb8e47e9db472bd2",
+   "exe": [
+    "mgs.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "metal_gear_solid_3_snake_eater",
+   "name": "Metal Gear Solid 3: Snake Eater",
+   "file": "profiles/metal_gear_solid_3_snake_eater.json",
+   "sha256": "46cf3c2aeeb3fa5e019dff514d3725c75fb92d80d327e4e85f76d621538d0512",
+   "exe": [
+    "launcher.exe"
+   ],
+   "steam_appid": "2131650",
+   "status": "made with AI",
+   "updated": "2026-12-06"
+  },
+  {
    "id": "metal_gear_solid_v_the_phantom_pain",
    "name": "Metal Gear Solid V: The Phantom Pain",
    "file": "profiles/metal_gear_solid_v_the_phantom_pain.json",
@@ -1641,6 +1740,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-02"
+  },
+  {
+   "id": "need_for_speed_carbon",
+   "name": "Need for Speed: Carbon",
+   "file": "profiles/need_for_speed_carbon.json",
+   "sha256": "5951b6b7b26069ff15684d571764eac63bfc2835fe997f69a60dd9f5734a63c6",
+   "exe": [
+    "Carbon.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-06"
   },
   {
    "id": "need_for_speed_hot_pursuit",
@@ -1887,6 +1998,32 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "resident_evil",
+   "name": "Resident Evil",
+   "file": "profiles/resident_evil.json",
+   "sha256": "43cc20e918082aed0ddceeb8d9b61459df4e0c32f6954ae700eac68b9ec66fa7",
+   "exe": [
+    "4249100_Launcher.exe"
+   ],
+   "steam_appid": "4249100",
+   "status": "made with AI",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "resident_evil_2",
+   "name": "Resident Evil 2",
+   "file": "profiles/resident_evil_2.json",
+   "sha256": "02142ee9ac768beddc8b35ef88b3d7ebb183e02938c036253e27216ef69eed0d",
+   "exe": [
+    "4249110_Launcher.exe",
+    "ClaireU.exe",
+    "LeonU.exe"
+   ],
+   "steam_appid": "4249110",
+   "status": "made with AI",
+   "updated": "2026-12-06"
+  },
+  {
    "id": "resident_evil_3_nemesis",
    "name": "Resident Evil 3: Nemesis",
    "file": "profiles/resident_evil_3_nemesis.json",
@@ -1898,6 +2035,18 @@
    "steam_appid": "4249120",
    "status": "made with AI",
    "updated": "2026-11-26"
+  },
+  {
+   "id": "resident_evil_4",
+   "name": "Resident Evil 4",
+   "file": "profiles/resident_evil_4.json",
+   "sha256": "3c9a333817adb6db47481e9321b8f1e8076e0ac77d2f33ead546f9b042dbbdfa",
+   "exe": [
+    "bio4.exe"
+   ],
+   "steam_appid": "254700",
+   "status": "made with AI",
+   "updated": "2026-12-06"
   },
   {
    "id": "resident_evil_revelations",

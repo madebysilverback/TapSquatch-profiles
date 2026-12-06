@@ -1,0 +1,160 @@
+{
+  "id": "deus_ex",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-06",
+  "name": "Deus Ex",
+  "playstation_version": "PS2",
+  "exe": [
+    "DeusEx.exe"
+  ],
+  "steam_appid": "6910",
+  "wikidata": "Q644793",
+  "overlay_button": "ps",
+  "config_hints": [
+    "DeusEx\\System\\User.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "deus"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Enable joystick support via the in-game console command 'preferences' under Display.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Deus_Ex/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Deus_Ex"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Use object in world",
+      "commands": [
+        "UseObjectInWorld"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "circle": {
+      "action": "Exit/return to previous screen",
+      "commands": [
+        "Escape"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "triangle": {
+      "action": "Open Inventory screen",
+      "commands": [
+        "OpenInventory"
+      ],
+      "default_key": "F1"
+    },
+    "l1": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "r1": {
+      "action": "Use object in hand",
+      "commands": [
+        "Fire",
+        "Use"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Lean left",
+      "commands": [
+        "LeanLeft"
+      ],
+      "default_key": "Q"
+    },
+    "r2": {
+      "action": "Toggle scope",
+      "commands": [
+        "ToggleScope"
+      ],
+      "default_key": "LBRACKET"
+    },
+    "l3": {
+      "action": "Crouch",
+      "commands": [
+        "Duck"
+      ],
+      "default_key": "X"
+    },
+    "r3": {
+      "action": "Reload weapon",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "SEMICOLON"
+    },
+    "options": {
+      "action": "Pause game",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "dpad_left": {
+      "action": "Drop/throw item",
+      "commands": [
+        "DropItem"
+      ],
+      "default_key": "TAB"
+    },
+    "dpad_right": {
+      "action": "Put item away",
+      "commands": [
+        "PutAway"
+      ],
+      "default_key": "BACKSPACE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

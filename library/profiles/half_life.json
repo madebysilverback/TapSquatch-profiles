@@ -1,0 +1,165 @@
+{
+  "id": "half_life",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-06",
+  "name": "Half-Life",
+  "playstation_version": "PS2 (2001)",
+  "exe": [
+    "hl.exe"
+  ],
+  "steam_appid": "70",
+  "wikidata": "Q279744",
+  "overlay_button": "ps",
+  "config_hints": [
+    "<path-to-game>\\valve\\config.cfg"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "half",
+      "life"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Circle was lock-on targeting on PS2, which is not present in the PC release.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Half-Life/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Half-Life"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Use items",
+      "commands": [
+        "+use",
+        "use"
+      ],
+      "default_key": "E"
+    },
+    "square": {
+      "action": "Reload weapon",
+      "commands": [
+        "+reload",
+        "reload"
+      ],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Flashlight",
+      "commands": [
+        "impulse 100",
+        "+flashlight"
+      ],
+      "default_key": "F"
+    },
+    "l1": {
+      "action": "Jump",
+      "commands": [
+        "+jump",
+        "jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "r1": {
+      "action": "Primary attack",
+      "commands": [
+        "+attack",
+        "attack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l2": {
+      "action": "Duck",
+      "commands": [
+        "+duck",
+        "duck"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r2": {
+      "action": "Secondary attack",
+      "commands": [
+        "+attack2",
+        "attack2"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "l3": {
+      "action": "Center view",
+      "commands": [
+        "centerview",
+        "+centerview"
+      ],
+      "default_key": "END"
+    },
+    "dpad_up": {
+      "action": "Previous weapon",
+      "commands": [
+        "invprev"
+      ],
+      "default_key": "LBRACKET"
+    },
+    "dpad_down": {
+      "action": "Next weapon",
+      "commands": [
+        "invnext"
+      ],
+      "default_key": "RBRACKET"
+    },
+    "options": {
+      "action": "Main menu",
+      "commands": [
+        "cancelselect",
+        "escape"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "+forward",
+      "forward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "+back",
+      "back"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "+moveleft",
+      "moveleft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "+moveright",
+      "moveright"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
