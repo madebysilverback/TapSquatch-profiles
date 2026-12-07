@@ -1,0 +1,144 @@
+{
+  "id": "phantom_breaker_battle_grounds",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-07",
+  "name": "Phantom Breaker: Battle Grounds",
+  "playstation_version": "PS4",
+  "exe": [
+    "pbbg_win32.exe"
+  ],
+  "steam_appid": "329490",
+  "wikidata": "Q18880898",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Saved Games\\Phantom Breaker\\Config\\keyboard.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "battle",
+      "grounds"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Keybindings can be customized by editing keyboard.ini in the game's configuration folder.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Phantom_Breaker:_Battle_Grounds"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "square": {
+      "action": "Light Attack",
+      "commands": [
+        "Light Attack"
+      ],
+      "default_key": "G"
+    },
+    "cross": {
+      "action": "Medium Attack",
+      "commands": [
+        "Medium Attack"
+      ],
+      "default_key": "H"
+    },
+    "circle": {
+      "action": "Heavy Attack",
+      "commands": [
+        "Heavy Attack"
+      ],
+      "default_key": "J"
+    },
+    "triangle": {
+      "action": "Special Attack",
+      "commands": [
+        "Special Attack"
+      ],
+      "default_key": "B"
+    },
+    "l1": {
+      "action": "Plane Movement",
+      "commands": [
+        "Plane Movement"
+      ],
+      "default_key": "Y"
+    },
+    "r1": {
+      "action": "Outrage Attack",
+      "commands": [
+        "Outrage Attack"
+      ],
+      "default_key": "U"
+    },
+    "l2": {
+      "action": "Phantom Break",
+      "commands": [
+        "Phantom Break"
+      ],
+      "default_key": "T"
+    },
+    "r2": {
+      "action": "Overdrive",
+      "commands": [
+        "Overdrive"
+      ],
+      "default_key": "I"
+    },
+    "options": {
+      "action": "Start",
+      "commands": [
+        "Start"
+      ],
+      "default_key": "1"
+    },
+    "create": {
+      "action": "Back",
+      "commands": [
+        "Back"
+      ],
+      "default_key": "2"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Up"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Down"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Left"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Right"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

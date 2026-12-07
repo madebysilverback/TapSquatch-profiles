@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-07T20:03:44Z",
- "count": 234,
+ "updated": "2026-12-07T22:55:57Z",
+ "count": 236,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -388,6 +388,19 @@
    "status": "made with AI",
    "ps": "PS3",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "bug_fables_the_everlasting_sapling",
+   "name": "Bug Fables: The Everlasting Sapling",
+   "file": "profiles/bug_fables_the_everlasting_sapling.json",
+   "sha256": "aab3f9090aebc445d44ff94a8f29d48d4c1aabcd734de5b5da71fda47db9cdd2",
+   "exe": [
+    "Bug Fables.exe"
+   ],
+   "steam_appid": "1082710",
+   "status": "made with AI",
+   "ps": "PS4",
+   "updated": "2026-12-07"
   },
   {
    "id": "bully",
@@ -1934,6 +1947,19 @@
    "status": "made with AI",
    "ps": "PS2",
    "updated": "2026-12-02"
+  },
+  {
+   "id": "phantom_breaker_battle_grounds",
+   "name": "Phantom Breaker: Battle Grounds",
+   "file": "profiles/phantom_breaker_battle_grounds.json",
+   "sha256": "2ff6d4a47f085da3a8e9823efd95208ae774da56c6f2ceb74dbbd7db05e31fc4",
+   "exe": [
+    "pbbg_win32.exe"
+   ],
+   "steam_appid": "329490",
+   "status": "made with AI",
+   "ps": "PS4",
+   "updated": "2026-12-07"
   },
   {
    "id": "portal",
