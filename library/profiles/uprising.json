@@ -1,0 +1,143 @@
+{
+  "id": "uprising",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-07",
+  "name": "Uprising",
+  "playstation_version": "PS1",
+  "exe": [
+    "uprising.exe"
+  ],
+  "steam_appid": "465360",
+  "wikidata": "Q50376275",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "uprising"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Maps the PlayStation controls to Uprising's default PC layout.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Kid_Icarus:_Uprising/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Uprising:_Join_or_Die"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "A"
+    },
+    "triangle": {
+      "action": "First-Person View",
+      "commands": [
+        "FirstPerson"
+      ],
+      "default_key": "X"
+    },
+    "circle": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "B"
+    },
+    "l1": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "L"
+    },
+    "r1": {
+      "action": "Quick Turn Camera",
+      "commands": [
+        "QuickTurn"
+      ],
+      "default_key": "R"
+    },
+    "dpad_up": {
+      "action": "Attack / Use Power",
+      "commands": [
+        "Attack",
+        "UsePower"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Use Power",
+      "commands": [
+        "UsePower"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Cycle Powers",
+      "commands": [
+        "CyclePowersLeft"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Cycle Powers",
+      "commands": [
+        "CyclePowersRight"
+      ],
+      "default_key": "RIGHT"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

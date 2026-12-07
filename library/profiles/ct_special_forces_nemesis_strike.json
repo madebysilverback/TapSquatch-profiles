@@ -1,0 +1,173 @@
+{
+  "id": "ct_special_forces_nemesis_strike",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-07",
+  "name": "CT Special Forces: Nemesis Strike",
+  "playstation_version": "PS2",
+  "exe": [
+    "CT Special Forces.exe"
+  ],
+  "steam_appid": "283410",
+  "wikidata": "Q2932065",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKEY_LOCAL_MACHINE\\Software\\Asobo Studio\\CTSF"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "nemesis",
+      "strike"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Bind controls to the Secondary section in the game launcher to allow simultaneous keyboard and controller use.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/CT_Special_Forces:_Fire_for_Effect"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "triangle": {
+      "action": "Roll / Zoom",
+      "commands": [
+        "Roll / Zoom - in First Person Perspectiv"
+      ],
+      "default_key": "Y"
+    },
+    "circle": {
+      "action": "Reload Weapon 1",
+      "commands": [
+        "Reload Weapon 1"
+      ],
+      "default_key": "B"
+    },
+    "cross": {
+      "action": "Use / Zoom +",
+      "commands": [
+        "Use / Zoom + in First Person Perspective"
+      ],
+      "default_key": "A"
+    },
+    "square": {
+      "action": "Optical Camouflage",
+      "commands": [
+        "Optical Camouflage"
+      ],
+      "default_key": "X"
+    },
+    "l1": {
+      "action": "Fire Weapon 1 / Crouch",
+      "commands": [
+        "Fire Weapon 1",
+        "Crouch / Take cover / Accelerate in free"
+      ],
+      "default_key": "LALT"
+    },
+    "r2": {
+      "action": "Fire Weapon 2",
+      "commands": [
+        "Fire Weapon 2"
+      ],
+      "default_key": "RALT"
+    },
+    "l2": {
+      "action": "Looping",
+      "commands": [
+        "Looping in free fall"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "dpad_up": {
+      "action": "Previous Weapon 1",
+      "commands": [
+        "Select Previous Weapon 1"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Next Weapon 1",
+      "commands": [
+        "Select Next Weapon 1"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_right": {
+      "action": "Previous Weapon 2",
+      "commands": [
+        "Select Previous Weapon 2"
+      ],
+      "default_key": "RIGHT"
+    },
+    "dpad_left": {
+      "action": "Next Weapon 2",
+      "commands": [
+        "Select Next Weapon 2"
+      ],
+      "default_key": "LEFT"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ENTER"
+    },
+    "r3": {
+      "action": "First Person Perspective",
+      "commands": [
+        "First Person Perspective"
+      ],
+      "default_key": "RCTRL"
+    },
+    "l3": {
+      "action": "Turn around",
+      "commands": [
+        "Turn around"
+      ],
+      "default_key": "LCTRL"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move Forward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move Backward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move Left"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move Right"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

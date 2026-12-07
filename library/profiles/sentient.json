@@ -1,0 +1,165 @@
+{
+  "id": "sentient",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-07",
+  "name": "Sentient",
+  "playstation_version": "PS1",
+  "exe": [
+    "sentient.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q3478656",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "sentient"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Config 1 layout selected as the default mapping profile.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Sentient/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Sentient"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "dpad_up": {
+      "action": "Forward",
+      "commands": [
+        "Forward"
+      ],
+      "default_key": "W"
+    },
+    "dpad_down": {
+      "action": "Backward",
+      "commands": [
+        "Backward"
+      ],
+      "default_key": "S"
+    },
+    "dpad_left": {
+      "action": "Turn Left",
+      "commands": [
+        "TurnLeft"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Turn Right",
+      "commands": [
+        "TurnRight"
+      ],
+      "default_key": "RIGHT"
+    },
+    "cross": {
+      "action": "OK",
+      "commands": [
+        "OK",
+        "Talk",
+        "Access Screen"
+      ],
+      "default_key": "ENTER"
+    },
+    "circle": {
+      "action": "Cursor",
+      "commands": [
+        "Cursor"
+      ],
+      "default_key": "C"
+    },
+    "square": {
+      "action": "Cancel",
+      "commands": [
+        "Cancel"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "triangle": {
+      "action": "Inventory",
+      "commands": [
+        "Inventory"
+      ],
+      "default_key": "I"
+    },
+    "l1": {
+      "action": "Smile",
+      "commands": [
+        "Smile"
+      ],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Shift",
+      "commands": [
+        "Shift"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l2": {
+      "action": "Frown",
+      "commands": [
+        "Frown"
+      ],
+      "default_key": "E"
+    },
+    "r2": {
+      "action": "Open Door",
+      "commands": [
+        "OpenDoor"
+      ],
+      "default_key": "SPACE"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "P"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Forward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Backward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "TurnLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "TurnRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

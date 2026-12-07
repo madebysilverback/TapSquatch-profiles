@@ -1,0 +1,144 @@
+{
+  "id": "bratz",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-07",
+  "name": "Bratz",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "Bratz.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q4958188",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "bratz"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Key mappings for Bratz are inferred as PC configuration data is unavailable.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Bratz:_Forever_Diamondz/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Bratz"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Accept / snap photos",
+      "commands": [
+        "Accept"
+      ],
+      "default_key": "ENTER",
+      "check": true
+    },
+    "square": {
+      "action": "Zoom in / Accelerate",
+      "commands": [
+        "Accelerate"
+      ],
+      "default_key": "W",
+      "check": true
+    },
+    "circle": {
+      "action": "Use phone camera / brake",
+      "commands": [
+        "Brake"
+      ],
+      "default_key": "S",
+      "check": true
+    },
+    "triangle": {
+      "action": "Cancel / Open cell phone",
+      "commands": [
+        "Cancel"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "l1": {
+      "action": "Makes your pet sit",
+      "commands": [
+        "PetSit"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "l2": {
+      "action": "Skips current song",
+      "commands": [
+        "SkipSong"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "r1": {
+      "action": "Put on / take off in-line skates",
+      "commands": [
+        "Skates"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "r2": {
+      "action": "Resets camera",
+      "commands": [
+        "ResetCamera"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "options": {
+      "action": "Pauses game",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "BACKSPACE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "final_fantasy_iii",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-07",
+  "name": "Final Fantasy III",
+  "playstation_version": "PSP",
+  "exe": [
+    "FF3_Launcher.exe"
+  ],
+  "steam_appid": "239120",
+  "wikidata": "Q11331875",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\FF3_Win32\\FF3.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "3"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Key bindings and controller support can be configured in the FF3_Launcher.exe.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Final_Fantasy_III/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Final_Fantasy_III_(3D_Remake)"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "dpad_up": {
+      "action": "Move character / Move cursor",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Move character / Move cursor",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Move character / Move cursor",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Move character / Move cursor",
+      "commands": [
+        "Move"
+      ],
+      "default_key": "RIGHT"
+    },
+    "cross": {
+      "action": "Talk / Examine / Confirm / Enter-exit ve",
+      "commands": [
+        "Confirm"
+      ],
+      "default_key": "ENTER"
+    },
+    "circle": {
+      "action": "Run / Cancel selection",
+      "commands": [
+        "Cancel"
+      ],
+      "default_key": "X"
+    },
+    "triangle": {
+      "action": "Opens the Main menu",
+      "commands": [
+        "Menu"
+      ],
+      "default_key": "C"
+    },
+    "square": {
+      "action": "Display the map",
+      "commands": [
+        "Map"
+      ],
+      "default_key": "V"
+    },
+    "l1": {
+      "action": "Switch character / Change characters in ",
+      "commands": [
+        "L1"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Switch character / Change characters in ",
+      "commands": [
+        "R1"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l2": {
+      "action": "Toggle multi-targeting (Enemy side)",
+      "commands": [
+        "L2"
+      ],
+      "default_key": "Z",
+      "check": true
+    },
+    "r2": {
+      "action": "Toggle mini-map / Toggle multi-targeting",
+      "commands": [
+        "R2"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

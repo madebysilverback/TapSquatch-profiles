@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-07T01:57:22Z",
- "count": 244,
+ "updated": "2026-12-07T04:58:18Z",
+ "count": 249,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -361,6 +361,18 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "bratz",
+   "name": "Bratz",
+   "file": "profiles/bratz.json",
+   "sha256": "eecba310876e97880509c324011df66f920ed346efbbced353b131d3e7a81eaf",
+   "exe": [
+    "Bratz.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-07"
+  },
+  {
    "id": "brave",
    "name": "Brave",
    "file": "profiles/brave.json",
@@ -542,6 +554,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "ct_special_forces_nemesis_strike",
+   "name": "CT Special Forces: Nemesis Strike",
+   "file": "profiles/ct_special_forces_nemesis_strike.json",
+   "sha256": "7e8422da371a44adbc5b91768550d4f4460691d4bb188ef629823ad47662d1d3",
+   "exe": [
+    "CT Special Forces.exe"
+   ],
+   "steam_appid": "283410",
+   "status": "made with AI",
+   "updated": "2026-12-07"
   },
   {
    "id": "cyberpunk_2077",
@@ -923,6 +947,18 @@
    "steam_appid": "1902690",
    "status": "made with AI",
    "updated": "2026-12-05"
+  },
+  {
+   "id": "final_fantasy_iii",
+   "name": "Final Fantasy III",
+   "file": "profiles/final_fantasy_iii.json",
+   "sha256": "d53fa75cc63bf3a6e0011dee70cca4d0ab55aebe90102a844b2db8f5e3388e57",
+   "exe": [
+    "FF3_Launcher.exe"
+   ],
+   "steam_appid": "239120",
+   "status": "made with AI",
+   "updated": "2026-12-07"
   },
   {
    "id": "final_fantasy_iv",
@@ -2145,6 +2181,18 @@
    "updated": "2026-12-05"
   },
   {
+   "id": "sentient",
+   "name": "Sentient",
+   "file": "profiles/sentient.json",
+   "sha256": "42a67ed5b9fe55d16e8bb29b139a5263841b5c0014e0ba48a91ce42194ea6709",
+   "exe": [
+    "sentient.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-07"
+  },
+  {
    "id": "shadow_warrior_2",
    "name": "Shadow Warrior 2",
    "file": "profiles/shadow_warrior_2.json",
@@ -2840,6 +2888,18 @@
    "steam_appid": null,
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "uprising",
+   "name": "Uprising",
+   "file": "profiles/uprising.json",
+   "sha256": "dc6e42194f349103a182086a4b7716d32aa2b97fd689187331ee0a877bf58f62",
+   "exe": [
+    "uprising.exe"
+   ],
+   "steam_appid": "465360",
+   "status": "made with AI",
+   "updated": "2026-12-07"
   },
   {
    "id": "viking_battle_for_asgard",
