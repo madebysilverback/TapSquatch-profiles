@@ -13,7 +13,7 @@ import os
 import re
 import subprocess
 
-from common import get
+from common import get, same_game
 
 SW_API = "https://strategywiki.org/w/api.php"
 PCGW_API = "https://www.pcgamingwiki.com/w/api.php"
@@ -51,7 +51,7 @@ def strategywiki_controls(name):
     """(page url, controls text) or (None, None)."""
     titles = []
     for t in _search(SW_API, name):
-        if "/" not in t:
+        if "/" not in t and same_game(t, name):   # only pages about THIS game
             titles.append(t)
     for base in titles[:3] or [name]:
         title, wt = _wikitext(SW_API, f"{base}/Controls")
@@ -70,8 +70,10 @@ def pcgamingwiki(name, pcgw_id=None):
     """(page url, PC details text, native controller support guess) or (None, None, None)."""
     title, wt = _wikitext(PCGW_API, pcgw_id or name)
     if not wt:
-        for t in _search(PCGW_API, name)[:1]:
-            title, wt = _wikitext(PCGW_API, t)
+        for t in _search(PCGW_API, name)[:3]:
+            if same_game(t, name):                 # only a page about THIS game
+                title, wt = _wikitext(PCGW_API, t)
+                break
     if not wt:
         return None, None, None
     parts = []

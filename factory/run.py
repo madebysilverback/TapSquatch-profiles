@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build  # noqa: E402
 import sources  # noqa: E402
 import tables  # noqa: E402
-from common import ROOT, load_state, rebuild_index, save_state, slug, validate, write_profile  # noqa: E402
+from common import ROOT, load_state, norm_name, rebuild_index, save_state, slug, validate, write_profile  # noqa: E402
 
 
 def collect(game, exes_by_app):
@@ -62,11 +62,24 @@ def main():
         candidates = json.load(f)
     state = load_state()
     have = {fn[:-5] for fn in os.listdir(os.path.join(ROOT, "library", "profiles")) if fn.endswith(".json")}
+    have_names, have_steam = set(), set()
+    for fn in os.listdir(os.path.join(ROOT, "library", "profiles")):
+        if fn.endswith(".json"):
+            with open(os.path.join(ROOT, "library", "profiles", fn), encoding="utf-8") as f:
+                p = json.load(f)
+            have_names.add(norm_name(p.get("name")))
+            if p.get("steam_appid"):
+                have_steam.add(str(p["steam_appid"]))
     todo = []
     for g in candidates:
         gid = slug(g["name"])
         if gid in have or gid in state["done"]:
             continue
+        if norm_name(g["name"]) in have_names or (g.get("steam_appid") and str(g["steam_appid"]) in have_steam):
+            continue                           # already in the library under another name
+        have_names.add(norm_name(g["name"]))   # and don't make the same game twice in one run
+        if g.get("steam_appid"):
+            have_steam.add(str(g["steam_appid"]))
         if gid in state["skipped"] and not args.retry_skipped:
             continue
         todo.append(g)
