@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-07T17:11:00Z",
- "count": 250,
+ "updated": "2026-12-07T19:27:32Z",
+ "count": 234,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -14,6 +14,7 @@
    ],
    "steam_appid": "253230",
    "status": "read from a public controls table",
+   "ps": "PS4",
    "updated": "2026-12-03"
   },
   {
@@ -26,6 +27,7 @@
    ],
    "steam_appid": "502500",
    "status": "read from a public controls table",
+   "ps": "PS4",
    "updated": "2026-12-03"
   },
   {
@@ -39,6 +41,7 @@
    ],
    "steam_appid": "5370600",
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -53,6 +56,7 @@
    ],
    "steam_appid": "10680",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-04"
   },
   {
@@ -67,6 +71,7 @@
    ],
    "steam_appid": "1888160",
    "status": "read from a public controls table",
+   "ps": "PS1",
    "updated": "2026-12-04"
   },
   {
@@ -79,6 +84,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-02"
   },
   {
@@ -91,6 +97,7 @@
    ],
    "steam_appid": "15100",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -103,6 +110,7 @@
    ],
    "steam_appid": "48190",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -115,6 +123,7 @@
    ],
    "steam_appid": "33230",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -127,6 +136,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -139,6 +149,7 @@
    ],
    "steam_appid": "1695830",
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -151,6 +162,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-02"
   },
   {
@@ -163,6 +175,7 @@
    ],
    "steam_appid": "107100",
    "status": "read from a public controls table",
+   "ps": "PS1",
    "updated": "2026-12-03"
   },
   {
@@ -175,6 +188,7 @@
    ],
    "steam_appid": "35140",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -187,6 +201,7 @@
    ],
    "steam_appid": "200260",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -199,6 +214,7 @@
    ],
    "steam_appid": "208650",
    "status": "read from a public controls table",
+   "ps": "PS4",
    "updated": "2026-12-03"
   },
   {
@@ -212,6 +228,7 @@
    ],
    "steam_appid": "209000",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -224,6 +241,7 @@
    ],
    "steam_appid": "267490",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-04"
   },
   {
@@ -236,6 +254,7 @@
    ],
    "steam_appid": "1238820",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -248,6 +267,7 @@
    ],
    "steam_appid": "460790",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -261,6 +281,7 @@
    ],
    "steam_appid": "15130",
    "status": "read from a public controls table",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -273,6 +294,7 @@
    ],
    "steam_appid": "7670",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -285,6 +307,7 @@
    ],
    "steam_appid": "8850",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -298,6 +321,7 @@
    ],
    "steam_appid": "8870",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -310,18 +334,7 @@
    ],
    "steam_appid": "340990",
    "status": "made with AI",
-   "updated": "2026-12-02"
-  },
-  {
-   "id": "bomberman_world",
-   "name": "Bomberman World",
-   "file": "profiles/bomberman_world.json",
-   "sha256": "f961548e10b97c0467f411ae0b0abafa3a9be6ff6c9dcc6bd2f0dc9abdc9f58c",
-   "exe": [
-    "BombermanWorld.exe"
-   ],
-   "steam_appid": null,
-   "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-02"
   },
   {
@@ -334,6 +347,7 @@
    ],
    "steam_appid": "8980",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -346,6 +360,7 @@
    ],
    "steam_appid": "49520",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -358,31 +373,8 @@
    ],
    "steam_appid": "261640",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "bratz",
-   "name": "Bratz",
-   "file": "profiles/bratz.json",
-   "sha256": "eecba310876e97880509c324011df66f920ed346efbbced353b131d3e7a81eaf",
-   "exe": [
-    "Bratz.exe"
-   ],
-   "steam_appid": null,
-   "status": "made with AI",
-   "updated": "2026-12-07"
-  },
-  {
-   "id": "brave",
-   "name": "Brave",
-   "file": "profiles/brave.json",
-   "sha256": "bc8de893577a730c8b14024921a23b783f3bf1a1a483dd7218b8e1dfef09053a",
-   "exe": [
-    "Brave.exe"
-   ],
-   "steam_appid": "301830",
-   "status": "made with AI",
-   "updated": "2026-12-02"
   },
   {
    "id": "brothers_in_arms_hell_s_highway",
@@ -394,6 +386,7 @@
    ],
    "steam_appid": "15390",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -406,6 +399,7 @@
    ],
    "steam_appid": "12200",
    "status": "read from a public controls table",
+   "ps": "PS2",
    "updated": "2026-11-25"
   },
   {
@@ -418,6 +412,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -430,6 +425,7 @@
    ],
    "steam_appid": "209650",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -442,6 +438,7 @@
    ],
    "steam_appid": "202970",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -454,6 +451,7 @@
    ],
    "steam_appid": "10180",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -467,6 +465,7 @@
    ],
    "steam_appid": "10090",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -479,6 +478,7 @@
    ],
    "steam_appid": "331160",
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -491,19 +491,8 @@
    ],
    "steam_appid": "204360",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "catwoman",
-   "name": "Catwoman",
-   "file": "profiles/catwoman.json",
-   "sha256": "f57c9fe764f7f10b8de17b7aed9cc61fd7d4865e1cd15199ec634b3f6b7ec103",
-   "exe": [
-    "Catwoman.exe"
-   ],
-   "steam_appid": null,
-   "status": "made with AI",
-   "updated": "2026-12-01"
   },
   {
    "id": "chrono_trigger",
@@ -515,6 +504,7 @@
    ],
    "steam_appid": "613830",
    "status": "made with AI",
+   "ps": "PS1 (1999)",
    "updated": "2026-11-26"
   },
   {
@@ -529,6 +519,7 @@
    ],
    "steam_appid": "2229840",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-06"
   },
   {
@@ -541,6 +532,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -553,6 +545,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -565,6 +558,7 @@
    ],
    "steam_appid": "283410",
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-07"
   },
   {
@@ -578,6 +572,7 @@
    ],
    "steam_appid": "1091500",
    "status": "made with AI",
+   "ps": "PlayStation 4",
    "updated": "2026-12-03"
   },
   {
@@ -590,6 +585,7 @@
    ],
    "steam_appid": "236430",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -602,6 +598,7 @@
    ],
    "steam_appid": "374320",
    "status": "read from a public controls table",
+   "ps": "PS4",
    "updated": "2026-12-03"
   },
   {
@@ -614,6 +611,7 @@
    ],
    "steam_appid": "50650",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -626,6 +624,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -638,6 +637,7 @@
    ],
    "steam_appid": "24200",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-04"
   },
   {
@@ -651,6 +651,7 @@
    ],
    "steam_appid": "532320",
    "status": "read from a public controls table",
+   "ps": "PS4",
    "updated": "2026-12-04"
   },
   {
@@ -664,6 +665,7 @@
    ],
    "steam_appid": "563190",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-02"
   },
   {
@@ -676,6 +678,7 @@
    ],
    "steam_appid": "45740",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -688,6 +691,7 @@
    ],
    "steam_appid": "1693980",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -703,6 +707,7 @@
    ],
    "steam_appid": "1190460",
    "status": "read from a public controls table",
+   "ps": "PS4",
    "updated": "2026-12-03"
   },
   {
@@ -715,6 +720,7 @@
    ],
    "steam_appid": "1671210",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-03"
   },
   {
@@ -727,6 +733,7 @@
    ],
    "steam_appid": "6910",
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-06"
   },
   {
@@ -739,6 +746,7 @@
    ],
    "steam_appid": "28050",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -752,6 +760,7 @@
    ],
    "steam_appid": "45700",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -764,19 +773,8 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
-  },
-  {
-   "id": "disney_infinity",
-   "name": "Disney Infinity",
-   "file": "profiles/disney_infinity.json",
-   "sha256": "6ebef945c4d3171abe61db9fb92d4c4fe9acf8331373c4a35e92c1e782a30851",
-   "exe": [
-    "DisneyInfinity1.exe"
-   ],
-   "steam_appid": "541640",
-   "status": "made with AI",
-   "updated": "2026-12-03"
   },
   {
    "id": "doom_3",
@@ -788,6 +786,7 @@
    ],
    "steam_appid": "9050",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -800,6 +799,7 @@
    ],
    "steam_appid": "1222690",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -813,6 +813,7 @@
    ],
    "steam_appid": "225140",
    "status": "made with AI",
+   "ps": "PS1 (1997)",
    "updated": "2026-11-27"
   },
   {
@@ -825,6 +826,7 @@
    ],
    "steam_appid": "57900",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -837,6 +839,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -850,6 +853,7 @@
    ],
    "steam_appid": "278080",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-04"
   },
   {
@@ -862,6 +866,7 @@
    ],
    "steam_appid": "38490",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -874,6 +879,7 @@
    ],
    "steam_appid": "1581040",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-05"
   },
   {
@@ -886,6 +892,7 @@
    ],
    "steam_appid": "245280",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -898,6 +905,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -910,6 +918,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-02"
   },
   {
@@ -922,6 +931,7 @@
    ],
    "steam_appid": "22380",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -934,19 +944,8 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-04"
-  },
-  {
-   "id": "fate_samurai_remnant",
-   "name": "Fate/Samurai Remnant",
-   "file": "profiles/fate_samurai_remnant.json",
-   "sha256": "a1b86579cdb475b4423172cf9cebeb2c60cb79052044a89f2092c6ae27306848",
-   "exe": [
-    "FateSamuraiRemnant.exe"
-   ],
-   "steam_appid": "1902690",
-   "status": "made with AI",
-   "updated": "2026-12-05"
   },
   {
    "id": "final_fantasy_iii",
@@ -958,6 +957,7 @@
    ],
    "steam_appid": "239120",
    "status": "made with AI",
+   "ps": "PSP",
    "updated": "2026-12-07"
   },
   {
@@ -970,6 +970,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1 (1997)",
    "updated": "2026-11-26"
   },
   {
@@ -983,6 +984,7 @@
    ],
    "steam_appid": "382900",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-06"
   },
   {
@@ -995,6 +997,7 @@
    ],
    "steam_appid": "39140",
    "status": "read from a public controls table",
+   "ps": "PS1",
    "updated": "2026-11-25"
   },
   {
@@ -1007,6 +1010,7 @@
    ],
    "steam_appid": "2909400",
    "status": "made with AI",
+   "ps": "PS5",
    "updated": "2026-12-04"
   },
   {
@@ -1019,6 +1023,7 @@
    ],
    "steam_appid": "39150",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-06"
   },
   {
@@ -1032,6 +1037,7 @@
    ],
    "steam_appid": "292120",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1045,6 +1051,7 @@
    ],
    "steam_appid": "3843530",
    "status": "read from a public controls table",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -1057,6 +1064,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1069,6 +1077,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1081,6 +1090,7 @@
    ],
    "steam_appid": "589880",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1093,6 +1103,7 @@
    ],
    "steam_appid": "9870",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-01"
   },
   {
@@ -1105,6 +1116,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-06"
   },
   {
@@ -1117,6 +1129,7 @@
    ],
    "steam_appid": "12180",
    "status": "read from a public controls table",
+   "ps": "PS1",
    "updated": "2026-11-30"
   },
   {
@@ -1129,6 +1142,7 @@
    ],
    "steam_appid": "12100",
    "status": "read from a public controls table",
+   "ps": "PS2",
    "updated": "2026-11-24"
   },
   {
@@ -1141,6 +1155,7 @@
    ],
    "steam_appid": "12210",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1153,6 +1168,7 @@
    ],
    "steam_appid": "12120",
    "status": "read from a public controls table",
+   "ps": "PS2",
    "updated": "2026-11-24"
   },
   {
@@ -1166,6 +1182,7 @@
    ],
    "steam_appid": "271590",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1178,6 +1195,7 @@
    ],
    "steam_appid": "12110",
    "status": "read from a public controls table",
+   "ps": "PS2",
    "updated": "2026-11-24"
   },
   {
@@ -1190,6 +1208,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -1202,6 +1221,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2 / PlayStation 3",
    "updated": "2026-12-01"
   },
   {
@@ -1214,6 +1234,7 @@
    ],
    "steam_appid": "70",
    "status": "made with AI",
+   "ps": "PS2 (2001)",
    "updated": "2026-12-06"
   },
   {
@@ -1226,6 +1247,7 @@
    ],
    "steam_appid": "220",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1238,6 +1260,7 @@
    ],
    "steam_appid": "960910",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1251,6 +1274,7 @@
    ],
    "steam_appid": "6860",
    "status": "read from a public controls table",
+   "ps": "PS2",
    "updated": "2026-11-27"
   },
   {
@@ -1263,6 +1287,7 @@
    ],
    "steam_appid": "389900",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1275,6 +1300,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-02"
   },
   {
@@ -1287,6 +1313,7 @@
    ],
    "steam_appid": "2677660",
    "status": "made with AI",
+   "ps": "PS5",
    "updated": "2026-12-03"
   },
   {
@@ -1299,6 +1326,7 @@
    ],
    "steam_appid": "627270",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-03"
   },
   {
@@ -1312,6 +1340,7 @@
    ],
    "steam_appid": "242700",
    "status": "read from a public controls table",
+   "ps": "PS1",
    "updated": "2026-12-03"
   },
   {
@@ -1324,6 +1353,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-02"
   },
   {
@@ -1336,6 +1366,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -1348,6 +1379,7 @@
    ],
    "steam_appid": "8190",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1360,6 +1392,7 @@
    ],
    "steam_appid": "224920",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1373,6 +1406,7 @@
    ],
    "steam_appid": "313690",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-04"
   },
   {
@@ -1385,6 +1419,7 @@
    ],
    "steam_appid": "21000",
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -1397,6 +1432,7 @@
    ],
    "steam_appid": "829110",
    "status": "made with AI",
+   "ps": "PlayStation 4",
    "updated": "2026-12-04"
   },
   {
@@ -1409,6 +1445,7 @@
    ],
    "steam_appid": "32450",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-04"
   },
   {
@@ -1421,6 +1458,7 @@
    ],
    "steam_appid": "32330",
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -1433,6 +1471,7 @@
    ],
    "steam_appid": "249130",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-01"
   },
   {
@@ -1445,6 +1484,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1457,20 +1497,8 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
-  },
-  {
-   "id": "like_life",
-   "name": "Like Life",
-   "file": "profiles/like_life.json",
-   "sha256": "fcbb692acf4635a91f4c39ad4e7a5daf6ed4ddcae3cd8d4c1c1d5c56f163090d",
-   "exe": [
-    "Half-Life.exe",
-    "hl.exe"
-   ],
-   "steam_appid": null,
-   "status": "made with AI",
-   "updated": "2026-12-03"
   },
   {
    "id": "limbo",
@@ -1482,19 +1510,8 @@
    ],
    "steam_appid": "48000",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "madagascar",
-   "name": "Madagascar",
-   "file": "profiles/madagascar.json",
-   "sha256": "90c1a2318896ccf844d3a5aa2fa6bc786af4f485c8cf6e0a424adcd5e95f87ef",
-   "exe": [
-    "Madagascar.exe"
-   ],
-   "steam_appid": null,
-   "status": "made with AI",
-   "updated": "2026-12-01"
   },
   {
    "id": "madagascar_escape_2_africa",
@@ -1506,6 +1523,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -1518,6 +1536,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-02"
   },
   {
@@ -1535,6 +1554,7 @@
    ],
    "steam_appid": "1030840",
    "status": "made with AI",
+   "ps": "PlayStation 4",
    "updated": "2026-12-03"
   },
   {
@@ -1547,6 +1567,7 @@
    ],
    "steam_appid": "50130",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1559,6 +1580,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-02"
   },
   {
@@ -1571,6 +1593,7 @@
    ],
    "steam_appid": "433300",
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -1583,18 +1606,7 @@
    ],
    "steam_appid": "1238020",
    "status": "read from a public controls table",
-   "updated": "2026-12-03"
-  },
-  {
-   "id": "medal_of_honor",
-   "name": "Medal of Honor",
-   "file": "profiles/medal_of_honor.json",
-   "sha256": "b97952fef73b7523982d045a71488c6f808eec08fa01fd140d9c16436c14c8c0",
-   "exe": [
-    "moh.exe"
-   ],
-   "steam_appid": "47790",
-   "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1607,6 +1619,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1619,6 +1632,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1631,6 +1645,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1643,6 +1658,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1655,6 +1671,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -1667,6 +1684,7 @@
    ],
    "steam_appid": "235460",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1679,6 +1697,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-06"
   },
   {
@@ -1691,6 +1710,7 @@
    ],
    "steam_appid": "2131650",
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-06"
   },
   {
@@ -1703,6 +1723,7 @@
    ],
    "steam_appid": "287700",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1715,6 +1736,7 @@
    ],
    "steam_appid": "250180",
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -1727,6 +1749,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -1739,6 +1762,7 @@
    ],
    "steam_appid": "312610",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-02"
   },
   {
@@ -1751,6 +1775,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 3 / PlayStation 4",
    "updated": "2026-12-03"
   },
   {
@@ -1763,6 +1788,7 @@
    ],
    "steam_appid": "1446780",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-04"
   },
   {
@@ -1775,6 +1801,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-02"
   },
   {
@@ -1787,6 +1814,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2 / PlayStation 3",
    "updated": "2026-12-06"
   },
   {
@@ -1799,6 +1827,7 @@
    ],
    "steam_appid": "47870",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1811,6 +1840,7 @@
    ],
    "steam_appid": "219950",
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -1824,6 +1854,7 @@
    ],
    "steam_appid": "1420290",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1836,6 +1867,7 @@
    ],
    "steam_appid": "15700",
    "status": "read from a public controls table",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1848,6 +1880,7 @@
    ],
    "steam_appid": "446390",
    "status": "read from a public controls table",
+   "ps": "PS4",
    "updated": "2026-12-06"
   },
   {
@@ -1860,6 +1893,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -1872,20 +1906,8 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-02"
-  },
-  {
-   "id": "overlord",
-   "name": "Overlord",
-   "file": "profiles/overlord.json",
-   "sha256": "e5d45ed352d52dd634aa86c0985b410433ba7200360c9300015d5d9b0944a673",
-   "exe": [
-    "Config.exe",
-    "Overlord.exe"
-   ],
-   "steam_appid": "11450",
-   "status": "made with AI",
-   "updated": "2026-12-03"
   },
   {
    "id": "pandemonium",
@@ -1897,6 +1919,7 @@
    ],
    "steam_appid": "243020",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -1909,6 +1932,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-02"
   },
   {
@@ -1921,6 +1945,7 @@
    ],
    "steam_appid": "400",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1933,6 +1958,7 @@
    ],
    "steam_appid": "1260020",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-02"
   },
   {
@@ -1945,6 +1971,7 @@
    ],
    "steam_appid": "33320",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1957,6 +1984,7 @@
    ],
    "steam_appid": "13530",
    "status": "read from a public controls table",
+   "ps": "PS2",
    "updated": "2026-11-27"
   },
   {
@@ -1970,6 +1998,7 @@
    ],
    "steam_appid": "13500",
    "status": "made with AI",
+   "ps": "PS2 (2004)",
    "updated": "2026-11-27"
   },
   {
@@ -1982,6 +2011,7 @@
    ],
    "steam_appid": "10150",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -1995,6 +2025,7 @@
    ],
    "steam_appid": "2310",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-03"
   },
   {
@@ -2007,6 +2038,7 @@
    ],
    "steam_appid": "7620",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -2019,6 +2051,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-07"
   },
   {
@@ -2031,6 +2064,7 @@
    ],
    "steam_appid": "242550",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -2043,6 +2077,7 @@
    ],
    "steam_appid": "207490",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -2055,6 +2090,7 @@
    ],
    "steam_appid": "2668510",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -2067,6 +2103,7 @@
    ],
    "steam_appid": "4249100",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-06"
   },
   {
@@ -2081,6 +2118,7 @@
    ],
    "steam_appid": "4249110",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-06"
   },
   {
@@ -2094,6 +2132,7 @@
    ],
    "steam_appid": "4249120",
    "status": "made with AI",
+   "ps": "PS1 (1999)",
    "updated": "2026-11-26"
   },
   {
@@ -2106,6 +2145,7 @@
    ],
    "steam_appid": "254700",
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-06"
   },
   {
@@ -2118,18 +2158,7 @@
    ],
    "steam_appid": "222480",
    "status": "made with AI",
-   "updated": "2026-12-03"
-  },
-  {
-   "id": "resident_evil_zero",
-   "name": "Resident Evil Zero",
-   "file": "profiles/resident_evil_zero.json",
-   "sha256": "2a615c88c581c4fdf7a22b6106260490ee019ae9a855bcb3ff926c6cf76afa45",
-   "exe": [
-    "re0hd.exe"
-   ],
-   "steam_appid": "339340",
-   "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -2142,6 +2171,7 @@
    ],
    "steam_appid": "1681430",
    "status": "made with AI",
+   "ps": "PS5",
    "updated": "2026-12-04"
   },
   {
@@ -2154,6 +2184,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -2166,6 +2197,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -2178,6 +2210,7 @@
    ],
    "steam_appid": "38220",
    "status": "read from a public controls table",
+   "ps": "PS3",
    "updated": "2026-12-05"
   },
   {
@@ -2190,6 +2223,7 @@
    ],
    "steam_appid": "71240",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-05"
   },
   {
@@ -2202,6 +2236,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-07"
   },
   {
@@ -2214,6 +2249,7 @@
    ],
    "steam_appid": "324800",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-05"
   },
   {
@@ -2227,6 +2263,7 @@
    ],
    "steam_appid": "253840",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-04"
   },
   {
@@ -2239,6 +2276,7 @@
    ],
    "steam_appid": "277890",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-04"
   },
   {
@@ -2251,6 +2289,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -2263,6 +2302,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-11-28"
   },
   {
@@ -2275,18 +2315,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
-   "updated": "2026-12-02"
-  },
-  {
-   "id": "soccer_mania",
-   "name": "Soccer Mania",
-   "file": "profiles/soccer_mania.json",
-   "sha256": "3549e8b32de8640b55dff5bcf885dac9a12aab140157d669948aafd863ab8a9c",
-   "exe": [
-    "Soccer Mania.exe"
-   ],
-   "steam_appid": null,
-   "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-02"
   },
   {
@@ -2300,6 +2329,7 @@
    ],
    "steam_appid": "1237320",
    "status": "made with AI",
+   "ps": "PlayStation 4",
    "updated": "2026-12-03"
   },
   {
@@ -2312,6 +2342,7 @@
    ],
    "steam_appid": "71340",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -2324,6 +2355,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -2337,6 +2369,7 @@
    ],
    "steam_appid": "34190",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-01"
   },
   {
@@ -2350,6 +2383,7 @@
    ],
    "steam_appid": "2022670",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-04"
   },
   {
@@ -2362,6 +2396,7 @@
    ],
    "steam_appid": "202530",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -2374,6 +2409,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -2386,6 +2422,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -2401,6 +2438,7 @@
    ],
    "steam_appid": "1817190",
    "status": "made with AI",
+   "ps": "PlayStation 4/5",
    "updated": "2026-12-03"
   },
   {
@@ -2413,6 +2451,7 @@
    ],
    "steam_appid": "231990",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-01"
   },
   {
@@ -2425,6 +2464,7 @@
    ],
    "steam_appid": "3929740",
    "status": "checked against the game's files",
+   "ps": "PS2 (2004)",
    "updated": "2026-11-24"
   },
   {
@@ -2437,6 +2477,7 @@
    ],
    "steam_appid": "32400",
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -2449,6 +2490,7 @@
    ],
    "steam_appid": "6000",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-03"
   },
   {
@@ -2461,6 +2503,7 @@
    ],
    "steam_appid": "32350",
    "status": "read from a public controls table",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -2473,6 +2516,7 @@
    ],
    "steam_appid": "950050",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-05"
   },
   {
@@ -2485,6 +2529,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation",
    "updated": "2026-12-01"
   },
   {
@@ -2497,6 +2542,7 @@
    ],
    "steam_appid": "740130",
    "status": "read from a public controls table",
+   "ps": "PS1",
    "updated": "2026-12-03"
   },
   {
@@ -2509,6 +2555,7 @@
    ],
    "steam_appid": "372360",
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -2522,6 +2569,7 @@
    ],
    "steam_appid": "440",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -2534,6 +2582,7 @@
    ],
    "steam_appid": "338400",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-05"
   },
   {
@@ -2546,6 +2595,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -2558,6 +2608,7 @@
    ],
    "steam_appid": "105600",
    "status": "made with AI",
+   "ps": "PlayStation 3/4",
    "updated": "2026-12-03"
   },
   {
@@ -2570,19 +2621,8 @@
    ],
    "steam_appid": "212580",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-01"
-  },
-  {
-   "id": "the_amazing_spider_man_2",
-   "name": "The Amazing Spider-Man 2",
-   "file": "profiles/the_amazing_spider_man_2.json",
-   "sha256": "29cacfafa52d6e2867523bc41d46be0275e83693ce13d90520b3ce8838f1aadb",
-   "exe": [
-    "ASM2Launcher.exe"
-   ],
-   "steam_appid": "267550",
-   "status": "read from a public controls table",
-   "updated": "2026-12-04"
   },
   {
    "id": "the_elder_scrolls_iv_oblivion",
@@ -2594,6 +2634,7 @@
    ],
    "steam_appid": "22330",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -2606,6 +2647,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -2618,6 +2660,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -2630,6 +2673,7 @@
    ],
    "steam_appid": "574980",
    "status": "read from a public controls table",
+   "ps": "PS4",
    "updated": "2026-12-05"
   },
   {
@@ -2642,6 +2686,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-03"
   },
   {
@@ -2654,6 +2699,7 @@
    ],
    "steam_appid": "587260",
    "status": "read from a public controls table",
+   "ps": "PS4",
    "updated": "2026-12-04"
   },
   {
@@ -2666,6 +2712,7 @@
    ],
    "steam_appid": "212630",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-01"
   },
   {
@@ -2678,6 +2725,7 @@
    ],
    "steam_appid": "13540",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -2690,19 +2738,8 @@
    ],
    "steam_appid": "15120",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "tom_clancy_s_splinter_cell_pandora_tomorrow",
-   "name": "Tom Clancy's Splinter Cell: Pandora Tomorrow",
-   "file": "profiles/tom_clancy_s_splinter_cell_pandora_tomorrow.json",
-   "sha256": "35f38b5f485f7642e38f091bb4003c761b5c6d4fdd14663066fc32003e532021",
-   "exe": [
-    "SplinterCell2.exe"
-   ],
-   "steam_appid": null,
-   "status": "made with AI",
-   "updated": "2026-12-01"
   },
   {
    "id": "tomb_raider",
@@ -2716,6 +2753,7 @@
    ],
    "steam_appid": "224960",
    "status": "read from a public controls table",
+   "ps": "PS1",
    "updated": "2026-11-25"
   },
   {
@@ -2728,6 +2766,7 @@
    ],
    "steam_appid": "2395210",
    "status": "read from a public controls table",
+   "ps": "PS1",
    "updated": "2026-12-04"
   },
   {
@@ -2740,6 +2779,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -2752,6 +2792,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -2764,6 +2805,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -2776,6 +2818,7 @@
    ],
    "steam_appid": "338930",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-05"
   },
   {
@@ -2788,6 +2831,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-01"
   },
   {
@@ -2800,6 +2844,7 @@
    ],
    "steam_appid": "924980",
    "status": "made with AI",
+   "ps": "PlayStation 4",
    "updated": "2026-12-05"
   },
   {
@@ -2813,6 +2858,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS3 (2008)",
    "updated": "2026-12-04"
   },
   {
@@ -2825,6 +2871,7 @@
    ],
    "steam_appid": "411960",
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -2837,6 +2884,7 @@
    ],
    "steam_appid": "411970",
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-02"
   },
   {
@@ -2849,6 +2897,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -2861,6 +2910,7 @@
    ],
    "steam_appid": "391540",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-03"
   },
   {
@@ -2873,6 +2923,7 @@
    ],
    "steam_appid": "13240",
    "status": "read from a public controls table",
+   "ps": "PS2",
    "updated": "2026-11-27"
   },
   {
@@ -2887,6 +2938,7 @@
    ],
    "steam_appid": "13210",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-03"
   },
   {
@@ -2899,19 +2951,8 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-01"
-  },
-  {
-   "id": "uprising",
-   "name": "Uprising",
-   "file": "profiles/uprising.json",
-   "sha256": "dc6e42194f349103a182086a4b7716d32aa2b97fd689187331ee0a877bf58f62",
-   "exe": [
-    "uprising.exe"
-   ],
-   "steam_appid": "465360",
-   "status": "made with AI",
-   "updated": "2026-12-07"
   },
   {
    "id": "viking_battle_for_asgard",
@@ -2924,6 +2965,7 @@
    ],
    "steam_appid": "211160",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-04"
   },
   {
@@ -2936,6 +2978,7 @@
    ],
    "steam_appid": "331750",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-01"
   },
   {
@@ -2948,6 +2991,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-02"
   },
   {
@@ -2961,6 +3005,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS1",
    "updated": "2026-12-01"
   },
   {
@@ -2973,6 +3018,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-01"
   },
   {
@@ -2985,6 +3031,7 @@
    ],
    "steam_appid": "201810",
    "status": "made with AI",
+   "ps": "PlayStation 3",
    "updated": "2026-12-03"
   },
   {
@@ -2997,6 +3044,7 @@
    ],
    "steam_appid": "7510",
    "status": "made with AI",
+   "ps": "PS3",
    "updated": "2026-12-04"
   },
   {
@@ -3009,18 +3057,7 @@
    ],
    "steam_appid": null,
    "status": "made with AI",
-   "updated": "2026-12-01"
-  },
-  {
-   "id": "x_men_origins_wolverine",
-   "name": "X-Men Origins: Wolverine",
-   "file": "profiles/x_men_origins_wolverine.json",
-   "sha256": "78c917163774e06144a1d9d9b6b6e0b6657b5ce73d87a18345f7078cc4f52015",
-   "exe": [
-    "Wolverine.exe"
-   ],
-   "steam_appid": null,
-   "status": "made with AI",
+   "ps": "PlayStation 2",
    "updated": "2026-12-01"
   },
   {
@@ -3033,6 +3070,7 @@
    ],
    "steam_appid": "360830",
    "status": "read from a public controls table",
+   "ps": "PS4",
    "updated": "2026-12-03"
   },
   {
@@ -3047,6 +3085,7 @@
    ],
    "steam_appid": "2731870",
    "status": "made with AI",
+   "ps": "PS4",
    "updated": "2026-12-05"
   },
   {
@@ -3059,6 +3098,7 @@
    ],
    "steam_appid": "2766060",
    "status": "made with AI",
+   "ps": "PS2",
    "updated": "2026-12-02"
   }
  ]
