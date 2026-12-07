@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-07T13:57:30Z",
- "count": 249,
+ "updated": "2026-12-07T17:11:00Z",
+ "count": 250,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -2008,6 +2008,18 @@
    "steam_appid": "7620",
    "status": "made with AI",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "ratatouille",
+   "name": "Ratatouille",
+   "file": "profiles/ratatouille.json",
+   "sha256": "bf3dbd2b5b058121ae57963cccbd286c7bf08480322ef7eb76a40b646a274d4a",
+   "exe": [
+    "Ratatouille.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "updated": "2026-12-07"
   },
   {
    "id": "rayman_legends",

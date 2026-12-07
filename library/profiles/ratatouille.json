@@ -1,0 +1,128 @@
+{
+  "id": "ratatouille",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-07",
+  "name": "Ratatouille",
+  "playstation_version": "PS2",
+  "exe": [
+    "Ratatouille.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q137917087",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Asobo Studio\\Ratatouille"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "ratatouille"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Use the launcher or overlay_win2k.exe for custom controls.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Ratatouille/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Ratatouille"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Action",
+      "commands": [
+        "Action"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "square": {
+      "action": "Tail swipe",
+      "commands": [
+        "TailSwipe"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "triangle": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
+      ],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "l1": {
+      "action": "Scent Vision",
+      "commands": [
+        "ScentVision"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Call Gusteau for help",
+      "commands": [
+        "CallGusteau"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
