@@ -42,6 +42,9 @@ jobs:
             python factory/candidates.py
           fi
 
+      - name: Tidy the library (wrong games, duplicates)
+        run: python factory/cleanup.py
+
       - name: Make profiles
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -59,3 +62,4 @@ jobs:
           git diff --cached --quiet || git commit -m "Library: new game profiles $(date -u +%F)"
           git pull --rebase
           git push
+
