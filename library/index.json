@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-08T19:40:46Z",
- "count": 236,
+ "updated": "2026-12-08T22:51:03Z",
+ "count": 238,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -1936,6 +1936,19 @@
    "updated": "2026-12-01"
   },
   {
+   "id": "persona_4_golden",
+   "name": "Persona 4: Golden",
+   "file": "profiles/persona_4_golden.json",
+   "sha256": "e466cacece1998ab86b9357775585732637e6610167b5a67030f8154ebb9e099",
+   "exe": [
+    "P4G.exe"
+   ],
+   "steam_appid": "1113000",
+   "status": "read from a public controls table",
+   "ps": "PS4",
+   "updated": "2026-12-08"
+  },
+  {
    "id": "phantom_brave",
    "name": "Phantom Brave",
    "file": "profiles/phantom_brave.json",
@@ -2872,6 +2885,19 @@
    "status": "made with AI",
    "ps": "PlayStation 4",
    "updated": "2026-12-05"
+  },
+  {
+   "id": "trinity_trigger",
+   "name": "Trinity Trigger",
+   "file": "profiles/trinity_trigger.json",
+   "sha256": "ac57bb05efdfe0a5ccfe61d0960b61a495726a8fa8f96ffe5a3c06831a3d2c76",
+   "exe": [
+    "TRINITY TRIGGER.exe"
+   ],
+   "steam_appid": "2176930",
+   "status": "read from a public controls table",
+   "ps": "PS1",
+   "updated": "2026-12-08"
   },
   {
    "id": "turok",
