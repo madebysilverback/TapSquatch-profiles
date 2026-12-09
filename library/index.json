@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-09T08:40:01Z",
- "count": 238,
+ "updated": "2026-12-09T11:54:12Z",
+ "count": 240,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -560,6 +560,19 @@
    "status": "made with AI",
    "ps": "PS1",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "crow_country",
+   "name": "Crow Country",
+   "file": "profiles/crow_country.json",
+   "sha256": "38abe8bf7171b7f984a919efadae9f16887e9491b26290f799894dde95d3e153",
+   "exe": [
+    "Crow Country.exe"
+   ],
+   "steam_appid": "1996010",
+   "status": "made with AI",
+   "ps": "PS4",
+   "updated": "2026-12-09"
   },
   {
    "id": "ct_special_forces_nemesis_strike",
@@ -1973,6 +1986,19 @@
    "status": "made with AI",
    "ps": "PS4",
    "updated": "2026-12-07"
+  },
+  {
+   "id": "pocket_bravery",
+   "name": "Pocket Bravery",
+   "file": "profiles/pocket_bravery.json",
+   "sha256": "727d80e806350cda58f509352666ce334c7b8304249a60173fd351dbb7e6e581",
+   "exe": [
+    "Bravery.exe"
+   ],
+   "steam_appid": "1555150",
+   "status": "made with AI",
+   "ps": "PS4",
+   "updated": "2026-12-09"
   },
   {
    "id": "portal",
