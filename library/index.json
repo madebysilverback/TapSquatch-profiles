@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T14:26:00Z",
+ "updated": "2026-12-09T16:37:41Z",
  "count": 240,
  "profiles": [
   {
@@ -2523,14 +2523,14 @@
    "id": "splinter_cell_pandora_tomorrow",
    "name": "Splinter Cell: Pandora Tomorrow",
    "file": "profiles/splinter_cell_pandora_tomorrow.json",
-   "sha256": "73f4e29c03ad3806c0d0f778aad7bb8e26d80c2c8302de8014fa38d7d489fac0",
+   "sha256": "2aeffbe90b0bad0e3c50cb698511a29f385d724f0d0268dfb92bb25dc8d366bd",
    "exe": [
     "SplinterCell2.exe"
    ],
    "steam_appid": "3929740",
    "status": "checked against the game's files",
    "ps": "PS2 (2004)",
-   "updated": "2026-11-24"
+   "updated": "2026-12-09"
   },
   {
    "id": "star_wars_dark_forces",
