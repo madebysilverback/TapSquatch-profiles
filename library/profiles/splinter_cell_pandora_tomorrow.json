@@ -2,7 +2,7 @@
   "id": "splinter_cell_pandora_tomorrow",
   "format": 2,
   "status": "checked against the game's files",
-  "updated": "2026-11-24",
+  "updated": "2026-12-09",
   "name": "Splinter Cell: Pandora Tomorrow",
   "playstation_version": "PS2 (2004)",
   "exe": [
@@ -20,8 +20,47 @@
       "system"
     ]
   },
-  "_note": "Library profile, checked against the PC version's key settings. Keys are read from your own game files when the game starts. R2 reloads: the PC version has no draw-weapon key. The game builds its on-screen hints in code, so hold PS for the PlayStation button list.",
+  "_note": "Library profile, checked against the PC version's key settings and manual. Keys are read from your own game files when the game starts. Laid out like the console versions: Square draws or holsters your weapon, D-pad Up opens the quick inventory. Menus and the OPSAT use a mouse pointer, so Tapsquatch switches to menu controls there (both sticks and the D-pad move the pointer, Cross selects). PS + Options switches by hand if it ever gets out of step. The PC version has no vibration, so for locks hold L2 and point the left stick: watch and listen for the pin to move, then keep pointing that way.",
   "buttons": {
+    "cross": {
+      "action": "Interact (hold: choose with D-pad)",
+      "commands": [
+        "Interaction"
+      ],
+      "default_key": "ENTER",
+      "layer": {
+        "mode": "hold",
+        "buttons": {
+          "dpad_up": {
+            "action": "Previous choice",
+            "default_key": "WHEEL_UP"
+          },
+          "dpad_down": {
+            "action": "Next choice",
+            "default_key": "WHEEL_DOWN"
+          }
+        }
+      }
+    },
+    "circle": {
+      "action": "Crouch / roll",
+      "commands": [
+        "Duck"
+      ],
+      "default_key": "NUMPAD0"
+    },
+    "square": {
+      "action": "Draw / holster weapon",
+      "commands": [
+        "DrawWeapon",
+        "UseEquip",
+        "Equip",
+        "Use",
+        "Holster",
+        "DrawGun"
+      ],
+      "default_key": "NUMPAD1"
+    },
     "triangle": {
       "action": "Jump",
       "commands": [
@@ -29,36 +68,15 @@
       ],
       "default_key": "LSHIFT"
     },
-    "circle": {
-      "action": "Crouch / roll",
-      "commands": [
-        "Duck"
-      ],
-      "default_key": "C"
-    },
-    "cross": {
-      "action": "Interact",
-      "commands": [
-        "Interaction"
-      ],
-      "default_key": "SPACE"
-    },
-    "square": {
-      "action": "Quick inventory",
-      "commands": [
-        "QuickInventory"
-      ],
-      "default_key": "LCTRL"
-    },
     "r1": {
-      "action": "Fire",
+      "action": "Fire / use item",
       "commands": [
         "Fire"
       ],
       "default_key": "MOUSE_LEFT"
     },
     "l1": {
-      "action": "Secondary fire",
+      "action": "Alt fire / throw distance",
       "commands": [
         "AltFire"
       ],
@@ -67,31 +85,80 @@
     "r2": {
       "action": "Reload",
       "commands": [
-        "ReloadGun"
+        "ReloadGun",
+        "Reload"
       ],
-      "default_key": "R"
+      "default_key": "NUMPAD_PERIOD"
     },
     "l2": {
       "action": "Whistle",
       "commands": [
         "Whistle"
       ],
-      "default_key": "V"
+      "default_key": "V",
+      "layer": {
+        "mode": "tap",
+        "left_stick": "pulse",
+        "left_stick_action": "Pick a lock (taps the key)",
+        "pulse_ms": 120,
+        "buttons": {
+          "dpad_up": {
+            "action": "Zoom in",
+            "commands": [
+              "ZoomIn"
+            ],
+            "default_key": "PAGEUP"
+          },
+          "dpad_down": {
+            "action": "Zoom out",
+            "commands": [
+              "ZoomOut"
+            ],
+            "default_key": "PAGEDOWN"
+          },
+          "touchpad": {
+            "action": "Quickload",
+            "commands": [
+              "Loadgame"
+            ],
+            "default_key": "F8"
+          }
+        }
+      }
     },
     "l3": {
       "action": "Back to wall",
       "commands": [
+        "BackToWall",
         "WorldInteract"
       ],
-      "default_key": "Q"
+      "default_key": "NUMPAD4"
     },
     "r3": {
       "action": "Sniper mode",
       "commands": [
         "BlackSnipe",
-        "Scope"
+        "Scope",
+        "Snipe"
       ],
       "default_key": "MOUSE_MIDDLE"
+    },
+    "dpad_up": {
+      "action": "Quick inventory (point with right stick, R1 picks)",
+      "commands": [
+        "QuickInventory"
+      ],
+      "default_key": "LCTRL"
+    },
+    "dpad_down": {
+      "action": "Change fire rate",
+      "commands": [
+        "SwitchROF",
+        "FireRate",
+        "RateOfFire",
+        "ROF"
+      ],
+      "default_key": "F"
     },
     "dpad_left": {
       "action": "Night vision",
@@ -107,36 +174,21 @@
       ],
       "default_key": "END"
     },
-    "dpad_up": {
-      "action": "Zoom in",
-      "commands": [
-        "ZoomIn"
-      ],
-      "default_key": "PAGEUP"
-    },
-    "dpad_down": {
-      "action": "Zoom out",
-      "commands": [
-        "ZoomOut"
-      ],
-      "default_key": "PAGEDOWN"
-    },
     "options": {
-      "action": "Menu",
-      "commands": [
-        "FullInventory"
-      ],
-      "default_key": "ESCAPE"
+      "action": "Pause menu",
+      "default_key": "ESCAPE",
+      "menu": "toggle"
     },
     "create": {
-      "action": "OPSAT objectives",
+      "action": "OPSAT",
       "commands": [
         "OPSAT"
       ],
-      "default_key": "F1"
+      "default_key": "F1",
+      "menu": "toggle"
     },
     "touchpad": {
-      "action": "Quicksave (PC extra)",
+      "action": "Quicksave",
       "commands": [
         "Savegame"
       ],
@@ -182,5 +234,22 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
+  },
+  "menu_mode": {
+    "start_in_menu": true,
+    "cursor_speed": 16,
+    "dpad_speed": 6,
+    "buttons": {
+      "options": {
+        "action": "Close menu",
+        "key": "ESCAPE",
+        "leave": true
+      },
+      "create": {
+        "action": "Close OPSAT",
+        "key": "F1",
+        "leave": true
+      }
+    }
   }
 }
