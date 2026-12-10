@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T08:50:00Z",
- "count": 240,
+ "updated": "2026-12-10T11:47:32Z",
+ "count": 241,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -534,6 +534,19 @@
    "status": "made with AI",
    "ps": "PS1",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "construction_simulator",
+   "name": "Construction Simulator",
+   "file": "profiles/construction_simulator.json",
+   "sha256": "d43e0bdbe4a7b2061905001e8e72089ff121b862f8dd03b742c29b80200e3a54",
+   "exe": [
+    "ConSim.exe"
+   ],
+   "steam_appid": "1273400",
+   "status": "made with AI",
+   "ps": "PS5",
+   "updated": "2026-12-10"
   },
   {
    "id": "croc_2",
