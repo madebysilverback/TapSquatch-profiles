@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-12T19:53:30Z",
- "count": 242,
+ "updated": "2026-12-12T22:55:03Z",
+ "count": 243,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -2570,6 +2570,19 @@
    "status": "made with AI",
    "ps": "PS1",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "star_wars_episode_i_jedi_power_battles",
+   "name": "Star Wars Episode I: Jedi Power Battles",
+   "file": "profiles/star_wars_episode_i_jedi_power_battles.json",
+   "sha256": "29b1b783400abe4b4746a347f354790b8915ea7ffa718eac08d79280a6df3da0",
+   "exe": [
+    "game.exe"
+   ],
+   "steam_appid": "2443630",
+   "status": "made with AI",
+   "ps": "PS4",
+   "updated": "2026-12-12"
   },
   {
    "id": "star_wars_republic_commando",
