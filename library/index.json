@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-12T08:22:01Z",
- "count": 241,
+ "updated": "2026-12-12T11:15:57Z",
+ "count": 242,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -269,6 +269,19 @@
    "status": "made with AI",
    "ps": "PS3",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "beyond_galaxyland",
+   "name": "Beyond Galaxyland",
+   "file": "profiles/beyond_galaxyland.json",
+   "sha256": "6e983c675f367cfb9fadc4e3e6fd94fce55d25b4a6476ff3a55e011c8e17106c",
+   "exe": [
+    "Beyond Galaxyland.exe"
+   ],
+   "steam_appid": "1543710",
+   "status": "made with AI",
+   "ps": "PS4",
+   "updated": "2026-12-12"
   },
   {
    "id": "beyond_good_evil",

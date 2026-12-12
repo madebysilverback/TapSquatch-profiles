@@ -1,0 +1,151 @@
+{
+  "id": "beyond_galaxyland",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-12",
+  "name": "Beyond Galaxyland",
+  "playstation_version": "PS4",
+  "exe": [
+    "Beyond Galaxyland.exe"
+  ],
+  "steam_appid": "1543710",
+  "wikidata": "Q125706541",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKCU\\Software\\Sam Enright\\Beyond Galaxyland"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "beyond",
+      "galaxyland"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. The game does not support in-game key remapping; bindings are based on default PC keyboard controls.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Beyond_Galaxyland"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "circle": {
+      "action": "Back",
+      "commands": [
+        "Back",
+        "Cancel"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "square": {
+      "action": "Attack / Take Photo",
+      "commands": [
+        "Attack",
+        "TakePhoto"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "triangle": {
+      "action": "Menu",
+      "commands": [
+        "Menu"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "l1": {
+      "action": "Previous Character",
+      "commands": [
+        "PreviousCharacter",
+        "SwitchCharacterPrev"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Next Character",
+      "commands": [
+        "NextCharacter",
+        "SwitchCharacterNext"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l2": {
+      "action": "Prepare Camera",
+      "commands": [
+        "PrepareCamera"
+      ],
+      "default_key": "C",
+      "check": true
+    },
+    "l3": {
+      "action": "Spawn Characters Closer",
+      "commands": [
+        "SpawnCharactersCloser"
+      ],
+      "default_key": "LCTRL",
+      "check": true
+    },
+    "touchpad": {
+      "action": "Show Current Mission",
+      "commands": [
+        "ShowMission",
+        "CurrentMission"
+      ],
+      "default_key": "R",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
