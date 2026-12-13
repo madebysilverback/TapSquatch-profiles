@@ -1,0 +1,165 @@
+{
+  "id": "psychonauts",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Psychonauts",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "Psychonauts.exe"
+  ],
+  "steam_appid": "3830",
+  "wikidata": "Q1277009",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%GAME_DIR%\\Profiles"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "psychonauts"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tapsquatch maps your DualSense buttons to Psychonauts based on the game's PlayStation control layout.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Psychonauts/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Psychonauts"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "PSI Punch",
+      "commands": [
+        "PSI Punch"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "triangle": {
+      "action": "Interact",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "F"
+    },
+    "circle": {
+      "action": "Return item to backpack / Cancel / Exit",
+      "commands": [
+        "Cancel"
+      ],
+      "default_key": "X"
+    },
+    "l1": {
+      "action": "Target lock / Camera adjust / PSI Float",
+      "commands": [
+        "Target lock"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r1": {
+      "action": "Primary PSI power",
+      "commands": [
+        "Primary PSI power"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "l2": {
+      "action": "Player-assigned PSI power",
+      "commands": [
+        "Player PSI power left"
+      ],
+      "default_key": "Q"
+    },
+    "r2": {
+      "action": "Player-assigned PSI power",
+      "commands": [
+        "Player PSI power right"
+      ],
+      "default_key": "E"
+    },
+    "l3": {
+      "action": "Stats",
+      "commands": [
+        "Stats"
+      ],
+      "default_key": "TAB"
+    },
+    "r3": {
+      "action": "First-person view",
+      "commands": [
+        "First-person view"
+      ],
+      "default_key": "Z"
+    },
+    "dpad_left": {
+      "action": "PSI power menu",
+      "commands": [
+        "PSI power menu"
+      ],
+      "default_key": "1"
+    },
+    "dpad_right": {
+      "action": "Inventory menu",
+      "commands": [
+        "Inventory menu"
+      ],
+      "default_key": "2"
+    },
+    "options": {
+      "action": "Open journal",
+      "commands": [
+        "Open journal"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move Raz Forward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move Raz Backward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move Raz Left"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move Raz Right"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

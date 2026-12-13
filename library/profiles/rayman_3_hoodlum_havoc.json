@@ -1,0 +1,131 @@
+{
+  "id": "rayman_3_hoodlum_havoc",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Rayman 3: Hoodlum Havoc",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "Rayman3.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q1416931",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%WINDIR%\\UbiSoft\\ubi.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "hoodlum",
+      "havoc"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Rayman 3 uses DirectInput and requires Better Rayman 3 (Xidi) for modern controllers.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Rayman_3:_Hoodlum_Havoc/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Rayman_3:_Hoodlum_Havoc"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump / Activate the HELICOPTER",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "C"
+    },
+    "square": {
+      "action": "Shoot / Load your fist",
+      "commands": [
+        "Shoot"
+      ],
+      "default_key": "SPACE"
+    },
+    "triangle": {
+      "action": "Look mode",
+      "commands": [
+        "Look Mode"
+      ],
+      "default_key": "X"
+    },
+    "circle": {
+      "action": "Display the life bar / Pull a grimace",
+      "commands": [
+        "Display Life Bar"
+      ],
+      "default_key": "V"
+    },
+    "l1": {
+      "action": "Roll",
+      "commands": [
+        "Roll"
+      ],
+      "default_key": "Z"
+    },
+    "r1": {
+      "action": "Lock onto a target",
+      "commands": [
+        "Lock Target"
+      ],
+      "default_key": "RCTRL"
+    },
+    "r3": {
+      "action": "Take a photo",
+      "commands": [
+        "Take Photo"
+      ],
+      "default_key": "ENTER"
+    },
+    "options": {
+      "action": "Access the pause menu during the game",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

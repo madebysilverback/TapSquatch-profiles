@@ -1,0 +1,152 @@
+{
+  "id": "harry_potter_and_the_prisoner_of_azkaban",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Harry Potter and the Prisoner of Azkaban",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "hppoa.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q749023",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Harry Potter™ and the Prisoner of Azkaban\\hppoa.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "prisoner",
+      "azkaban"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Uses PlayStation button layout via the community controller patch.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Select highlighted option/Complete actio",
+      "commands": [
+        "Action",
+        "Select"
+      ],
+      "default_key": "ENTER",
+      "check": true
+    },
+    "circle": {
+      "action": "Character swap / Flap wings",
+      "commands": [
+        "CharacterSwap",
+        "FlapWings"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "square": {
+      "action": "Cast spells / Assign spell",
+      "commands": [
+        "CastSpell1"
+      ],
+      "default_key": "MOUSE_LEFT",
+      "check": true
+    },
+    "triangle": {
+      "action": "Cast spells / Assign spell / Go back",
+      "commands": [
+        "CastSpell2",
+        "GoBack"
+      ],
+      "default_key": "ESCAPE",
+      "check": true
+    },
+    "l1": {
+      "action": "Call companion",
+      "commands": [
+        "CallCompanion"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Center view behind character / Target",
+      "commands": [
+        "CenterView",
+        "Target"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l2": {
+      "action": "Character's view / Inventory section lef",
+      "commands": [
+        "CharactersView",
+        "InventoryLeft"
+      ],
+      "default_key": "Z",
+      "check": true
+    },
+    "r2": {
+      "action": "Inventory section right",
+      "commands": [
+        "InventoryRight"
+      ],
+      "default_key": "X",
+      "check": true
+    },
+    "options": {
+      "action": "Pause game/In-game options",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "TAB",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "StrafeLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "StrafeRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

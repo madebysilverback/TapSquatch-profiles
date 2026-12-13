@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-13T02:20:38Z",
- "count": 243,
+ "updated": "2026-12-13T05:59:38Z",
+ "count": 260,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -521,6 +521,19 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "chrono_cross",
+   "name": "Chrono Cross",
+   "file": "profiles/chrono_cross.json",
+   "sha256": "9fbf711d4e35766b3d418a2817371c22204fe68c3a3c526fadddd8110f064e98",
+   "exe": [
+    "ChronoCross.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PS1",
+   "updated": "2026-12-13"
+  },
+  {
    "id": "chrono_trigger",
    "name": "Chrono Trigger",
    "file": "profiles/chrono_trigger.json",
@@ -532,6 +545,20 @@
    "status": "made with AI",
    "ps": "PS1 (1999)",
    "updated": "2026-11-26"
+  },
+  {
+   "id": "command_conquer",
+   "name": "Command & Conquer",
+   "file": "profiles/command_conquer.json",
+   "sha256": "67714612f1fea872e4bd50de1fa6534d994510d8dbd02fde33813e5d1387e085",
+   "exe": [
+    "C&C95.EXE",
+    "CCSETUP.EXE"
+   ],
+   "steam_appid": "2229830",
+   "status": "made with AI",
+   "ps": "PS1",
+   "updated": "2026-12-13"
   },
   {
    "id": "command_conquer_red_alert",
@@ -560,6 +587,19 @@
    "status": "made with AI",
    "ps": "PS5",
    "updated": "2026-12-10"
+  },
+  {
+   "id": "crash_bandicoot",
+   "name": "Crash Bandicoot",
+   "file": "profiles/crash_bandicoot.json",
+   "sha256": "adcf2c0ec82cbdab4ea80ab5b193cca26aaf5c2ee7188f384e584714f436e8d8",
+   "exe": [
+    "CrashBandicoot.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PS1",
+   "updated": "2026-12-13"
   },
   {
    "id": "croc_2",
@@ -802,6 +842,20 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "devil_may_cry_3_dante_s_awakening",
+   "name": "Devil May Cry 3: Dante's Awakening",
+   "file": "profiles/devil_may_cry_3_dante_s_awakening.json",
+   "sha256": "142cc88e355d3729715975567ab61ad78df2134e83bc31cdcaf100af746f184a",
+   "exe": [
+    "GPadCfg.exe",
+    "dmc3se.exe"
+   ],
+   "steam_appid": "6550",
+   "status": "made with AI",
+   "ps": "PS2",
+   "updated": "2026-12-13"
+  },
+  {
    "id": "devil_may_cry_4",
    "name": "Devil May Cry 4",
    "file": "profiles/devil_may_cry_4.json",
@@ -1024,6 +1078,19 @@
    "status": "made with AI",
    "ps": "PS1 (1997)",
    "updated": "2026-11-26"
+  },
+  {
+   "id": "final_fantasy_v",
+   "name": "Final Fantasy V",
+   "file": "profiles/final_fantasy_v.json",
+   "sha256": "83dd1537c23e8f72912a9272eab4ee38e2929614f23c2d2ba5637402e46fb2dc",
+   "exe": [
+    "FFV_Launcher.exe"
+   ],
+   "steam_appid": "382890",
+   "status": "made with AI",
+   "ps": "PlayStation 1",
+   "updated": "2026-12-13"
   },
   {
    "id": "final_fantasy_vi",
@@ -1301,6 +1368,19 @@
    "status": "made with AI",
    "ps": "PS3",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "harry_potter_and_the_prisoner_of_azkaban",
+   "name": "Harry Potter and the Prisoner of Azkaban",
+   "file": "profiles/harry_potter_and_the_prisoner_of_azkaban.json",
+   "sha256": "c2f92ab83c452154e87d18853a0771f28feea57f0b32a8c3abd3167f32606a99",
+   "exe": [
+    "hppoa.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PlayStation 2",
+   "updated": "2026-12-13"
   },
   {
    "id": "heavy_rain",
@@ -1753,6 +1833,19 @@
    "updated": "2026-12-06"
   },
   {
+   "id": "metal_gear_solid_2_sons_of_liberty",
+   "name": "Metal Gear Solid 2: Sons of Liberty",
+   "file": "profiles/metal_gear_solid_2_sons_of_liberty.json",
+   "sha256": "6e625f658740d25c1af1f7055ac4dffa2840ba92330196f1a975306e7a48cf24",
+   "exe": [
+    "mgs2.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PlayStation 2",
+   "updated": "2026-12-13"
+  },
+  {
    "id": "metal_gear_solid_3_snake_eater",
    "name": "Metal Gear Solid 3: Snake Eater",
    "file": "profiles/metal_gear_solid_3_snake_eater.json",
@@ -2093,6 +2186,19 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "pro_evolution_soccer_6",
+   "name": "Pro Evolution Soccer 6",
+   "file": "profiles/pro_evolution_soccer_6.json",
+   "sha256": "a8f9eaed971b5c4dd4207dc2c4056ea11c02ff9f0ab8607d12d71fce843ca92f",
+   "exe": [
+    "pes6.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PS2",
+   "updated": "2026-12-13"
+  },
+  {
    "id": "prototype",
    "name": "Prototype",
    "file": "profiles/prototype.json",
@@ -2104,6 +2210,19 @@
    "status": "made with AI",
    "ps": "PS3",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "psychonauts",
+   "name": "Psychonauts",
+   "file": "profiles/psychonauts.json",
+   "sha256": "326936a07d3bd84f22a4994d85756e0f6d4f7b335fee1fb773d40f263c84a380",
+   "exe": [
+    "Psychonauts.exe"
+   ],
+   "steam_appid": "3830",
+   "status": "made with AI",
+   "ps": "PlayStation 2",
+   "updated": "2026-12-13"
   },
   {
    "id": "quake",
@@ -2118,6 +2237,19 @@
    "status": "made with AI",
    "ps": "PS4",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "quake_iii_arena",
+   "name": "Quake III Arena",
+   "file": "profiles/quake_iii_arena.json",
+   "sha256": "4c25da3d85d3a66f77739b8aedbaa85c2453b8d89b50b3151ce9e761e7256ed3",
+   "exe": [
+    "quake3.exe"
+   ],
+   "steam_appid": "2200",
+   "status": "made with AI",
+   "ps": "PlayStation 2",
+   "updated": "2026-12-13"
   },
   {
    "id": "railroad_tycoon_ii",
@@ -2144,6 +2276,46 @@
    "status": "made with AI",
    "ps": "PS2",
    "updated": "2026-12-07"
+  },
+  {
+   "id": "rayman",
+   "name": "Rayman",
+   "file": "profiles/rayman.json",
+   "sha256": "d7733303d7ba43ab1a6a4b5271d4f963bbdf440b1da925ee765836c5e01d3ce2",
+   "exe": [
+    "RAYMAN.EXE"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PS1",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "rayman_2_the_great_escape",
+   "name": "Rayman 2: The Great Escape",
+   "file": "profiles/rayman_2_the_great_escape.json",
+   "sha256": "3256183ef8f32c582bc16342388b18953e668dc74f3ead74bd156a5995a4c5a4",
+   "exe": [
+    "GXSetup.exe",
+    "Rayman2.exe"
+   ],
+   "steam_appid": "15060",
+   "status": "made with AI",
+   "ps": "PS1",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "rayman_3_hoodlum_havoc",
+   "name": "Rayman 3: Hoodlum Havoc",
+   "file": "profiles/rayman_3_hoodlum_havoc.json",
+   "sha256": "22008d366bbb840193e80c6ef42abd957b9a7048c0eb376e5c51103aa5027a68",
+   "exe": [
+    "Rayman3.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PlayStation 2",
+   "updated": "2026-12-13"
   },
   {
    "id": "rayman_legends",
@@ -2437,6 +2609,19 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "sonic_heroes",
+   "name": "Sonic Heroes",
+   "file": "profiles/sonic_heroes.json",
+   "sha256": "d213fd68faba1e63313545f78e9e7dbc3605098e3d4e09b34181d2d1a3db2b1a",
+   "exe": [
+    "SonicHeroes.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PS2",
+   "updated": "2026-12-13"
+  },
+  {
    "id": "sonic_riders",
    "name": "Sonic Riders",
    "file": "profiles/sonic_riders.json",
@@ -2559,6 +2744,19 @@
    "updated": "2026-12-09"
   },
   {
+   "id": "star_wars_battlefront_ii",
+   "name": "Star Wars: Battlefront II",
+   "file": "profiles/star_wars_battlefront_ii.json",
+   "sha256": "dbf1ab77da2303bb1a1e20db8302aa48a72db469afc27bd78ddbe88028c96bfd",
+   "exe": [
+    "BattlefrontII.exe"
+   ],
+   "steam_appid": "6060",
+   "status": "made with AI",
+   "ps": "PS2",
+   "updated": "2026-12-13"
+  },
+  {
    "id": "star_wars_dark_forces",
    "name": "Star Wars: Dark Forces",
    "file": "profiles/star_wars_dark_forces.json",
@@ -2609,6 +2807,19 @@
    "status": "read from a public controls table",
    "ps": "PS2",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "star_wars_the_force_unleashed",
+   "name": "Star Wars: The Force Unleashed",
+   "file": "profiles/star_wars_the_force_unleashed.json",
+   "sha256": "d2abd5fc462ca444cb8b18696a446e88730bddea4d92b7904d31bf750e5ad02d",
+   "exe": [
+    "SWTFU.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PS2",
+   "updated": "2026-12-13"
   },
   {
    "id": "starlink_battle_for_atlas",
@@ -2753,6 +2964,19 @@
    "status": "made with AI",
    "ps": "PlayStation 2",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "the_simpsons_hit_run",
+   "name": "The Simpsons: Hit & Run",
+   "file": "profiles/the_simpsons_hit_run.json",
+   "sha256": "7aa93ba836a498a0da6cb1416918110acf3b2deb8bdd4e057b8ce6134c34bab4",
+   "exe": [
+    "simpsons.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PlayStation 2",
+   "updated": "2026-12-13"
   },
   {
    "id": "the_spongebob_squarepants_movie",

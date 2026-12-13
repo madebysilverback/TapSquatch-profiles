@@ -1,0 +1,107 @@
+{
+  "id": "rayman_2_the_great_escape",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Rayman 2: The Great Escape",
+  "playstation_version": "PS1",
+  "exe": [
+    "GXSetup.exe",
+    "Rayman2.exe"
+  ],
+  "steam_appid": "15060",
+  "wikidata": "Q2292393",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%WINDIR%\\Ubisoft\\ubi.ini",
+    "Data\\Options\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "great",
+      "escape"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Rayman 2 reads key bindings directly from the game options files.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Rayman_2:_The_Great_Escape/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Rayman_2:_The_Great_Escape"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump / Talk",
+      "commands": [
+        "Jump",
+        "Talk"
+      ],
+      "default_key": "A"
+    },
+    "square": {
+      "action": "Shoot",
+      "commands": [
+        "Shoot"
+      ],
+      "default_key": "SPACE"
+    },
+    "triangle": {
+      "action": "Display information",
+      "commands": [
+        "Display info"
+      ],
+      "default_key": "J"
+    },
+    "r2": {
+      "action": "Bring camera behind Rayman / Move sidewa",
+      "commands": [
+        "Target",
+        "Move sideways"
+      ],
+      "default_key": "LCTRL"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move Forward"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Move Backward"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Move Left"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Move Right"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

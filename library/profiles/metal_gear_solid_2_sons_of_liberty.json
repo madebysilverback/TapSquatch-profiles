@@ -1,0 +1,145 @@
+{
+  "id": "metal_gear_solid_2_sons_of_liberty",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Metal Gear Solid 2: Sons of Liberty",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "mgs2.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q907226",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\KONAMI\\METAL GEAR SOLID MASTER COLLECTION Vol. 1\\mgs2_savedata_win\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "sons",
+      "liberty"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure that PlayStation button prompts are selected in the game launcher if needed.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Metal_Gear_Solid_2:_Sons_of_Liberty/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_2:_Sons_of_Liberty_-_Master_Collection_Version"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Crawl button",
+      "commands": [
+        "Crawl"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Punch button",
+      "commands": [
+        "Punch"
+      ],
+      "default_key": "H"
+    },
+    "square": {
+      "action": "Weapon button",
+      "commands": [
+        "Weapon"
+      ],
+      "default_key": "U"
+    },
+    "triangle": {
+      "action": "Action button",
+      "commands": [
+        "Action"
+      ],
+      "default_key": "E"
+    },
+    "l1": {
+      "action": "Lock-on button",
+      "commands": [
+        "LockOn"
+      ],
+      "default_key": "N"
+    },
+    "l2": {
+      "action": "Select / Equip items",
+      "commands": [
+        "EquipItem"
+      ],
+      "default_key": "1"
+    },
+    "r1": {
+      "action": "First person view button",
+      "commands": [
+        "FirstPersonView"
+      ],
+      "default_key": "F"
+    },
+    "r2": {
+      "action": "Select / Equip weapons",
+      "commands": [
+        "EquipWeapon"
+      ],
+      "default_key": "2"
+    },
+    "options": {
+      "action": "Pause menu / Display map",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "touchpad": {
+      "action": "Enter codec mode",
+      "commands": [
+        "Codec"
+      ],
+      "default_key": "TAB"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

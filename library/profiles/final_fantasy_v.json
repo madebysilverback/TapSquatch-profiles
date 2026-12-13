@@ -1,0 +1,145 @@
+{
+  "id": "final_fantasy_v",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Final Fantasy V",
+  "playstation_version": "PlayStation 1",
+  "exe": [
+    "FFV_Launcher.exe"
+  ],
+  "steam_appid": "382890",
+  "wikidata": "Q900305",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%LOCALAPPDATA%\\FFV_Game\\FF5.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "5"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls mapped from PlayStation 1 configuration via StrategyWiki.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Final_Fantasy_V/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Final_Fantasy_V"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Confirm selection",
+      "commands": [
+        "Confirm",
+        "Talk",
+        "Examine"
+      ],
+      "default_key": "ENTER"
+    },
+    "circle": {
+      "action": "Cancel selection",
+      "commands": [
+        "Cancel",
+        "Run"
+      ],
+      "default_key": "BACKSPACE"
+    },
+    "triangle": {
+      "action": "Open Main menu",
+      "commands": [
+        "Menu"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Display the map",
+      "commands": [
+        "Map"
+      ],
+      "default_key": "M",
+      "check": true
+    },
+    "l1": {
+      "action": "Switch displayed character",
+      "commands": [
+        "SwitchCharacter"
+      ],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Switch displayed character",
+      "commands": [
+        "SwitchCharacterRight"
+      ],
+      "default_key": "E",
+      "check": true
+    },
+    "l2": {
+      "action": "Toggle multi-targeting",
+      "commands": [
+        "MultiTargetEnemy"
+      ],
+      "default_key": "Z",
+      "check": true
+    },
+    "r2": {
+      "action": "Toggle mini-map",
+      "commands": [
+        "ToggleMiniMap"
+      ],
+      "default_key": "X",
+      "check": true
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

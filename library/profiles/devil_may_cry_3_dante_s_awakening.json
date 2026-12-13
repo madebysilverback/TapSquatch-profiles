@@ -1,0 +1,175 @@
+{
+  "id": "devil_may_cry_3_dante_s_awakening",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Devil May Cry 3: Dante's Awakening",
+  "playstation_version": "PS2",
+  "exe": [
+    "GPadCfg.exe",
+    "dmc3se.exe"
+  ],
+  "steam_appid": "6550",
+  "wikidata": "Q839794",
+  "overlay_button": "ps",
+  "config_hints": [
+    "DMC3SE.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "dante",
+      "awakening"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Devil May Cry 3 Special Edition uses DirectInput for controllers, and DMC3SE.ini stores game configurations.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Devil_May_Cry_3:_Dante's_Awakening/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Devil_May_Cry_3:_Special_Edition"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "K"
+    },
+    "circle": {
+      "action": "Style action",
+      "commands": [
+        "Style action",
+        "Check"
+      ],
+      "default_key": "L"
+    },
+    "square": {
+      "action": "Shoot",
+      "commands": [
+        "Shoot"
+      ],
+      "default_key": "J"
+    },
+    "triangle": {
+      "action": "Melee attack",
+      "commands": [
+        "Melee attack"
+      ],
+      "default_key": "I"
+    },
+    "l1": {
+      "action": "Devil Trigger",
+      "commands": [
+        "Devil Trigger"
+      ],
+      "default_key": "N"
+    },
+    "r1": {
+      "action": "Lock-on",
+      "commands": [
+        "Lock-on"
+      ],
+      "default_key": "SPACE"
+    },
+    "l2": {
+      "action": "Change gun",
+      "commands": [
+        "Change gun"
+      ],
+      "default_key": "Q"
+    },
+    "r2": {
+      "action": "Change Devil Arms",
+      "commands": [
+        "Change Devil Arms"
+      ],
+      "default_key": "E"
+    },
+    "l3": {
+      "action": "Change target",
+      "commands": [
+        "Change target"
+      ],
+      "default_key": "C"
+    },
+    "r3": {
+      "action": "Default camera",
+      "commands": [
+        "Default camera"
+      ],
+      "default_key": "F"
+    },
+    "dpad_up": {
+      "action": "Item screen",
+      "commands": [
+        "Item screen"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_right": {
+      "action": "Map screen",
+      "commands": [
+        "Map screen"
+      ],
+      "default_key": "RIGHT"
+    },
+    "dpad_down": {
+      "action": "Equip screen",
+      "commands": [
+        "Equip screen"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "File screen",
+      "commands": [
+        "File screen"
+      ],
+      "default_key": "LEFT"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Walk/Run"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Walk/Run"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Walk/Run"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Walk/Run"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

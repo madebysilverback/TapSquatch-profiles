@@ -1,0 +1,146 @@
+{
+  "id": "quake_iii_arena",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Quake III Arena",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "quake3.exe"
+  ],
+  "steam_appid": "2200",
+  "wikidata": "Q726545",
+  "overlay_button": "ps",
+  "config_hints": [
+    "quake3\\baseq3\\q3config.cfg"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "3",
+      "arena"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller input is enabled in your Quake III Arena configuration.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Quake_III_Arena/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Quake_III_Arena"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Select / Attack",
+      "commands": [
+        "Select",
+        "Attack"
+      ],
+      "default_key": "ENTER"
+    },
+    "circle": {
+      "action": "Next weapon",
+      "commands": [
+        "NextWeapon"
+      ],
+      "default_key": "SLASH"
+    },
+    "triangle": {
+      "action": "Return to previous screen / Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Use item",
+      "commands": [
+        "UseItem"
+      ],
+      "default_key": "NUMPAD_ENTER"
+    },
+    "l1": {
+      "action": "Strafe left",
+      "commands": [
+        "StrafeLeft"
+      ],
+      "default_key": "A"
+    },
+    "r1": {
+      "action": "Strafe right",
+      "commands": [
+        "StrafeRight"
+      ],
+      "default_key": "D"
+    },
+    "l2": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "C"
+    },
+    "r2": {
+      "action": "Zoom",
+      "commands": [
+        "Zoom"
+      ],
+      "default_key": "MOUSE_MIDDLE"
+    },
+    "r3": {
+      "action": "Center view",
+      "commands": [
+        "CenterView"
+      ],
+      "default_key": "END"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveForward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "MoveBackward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "TurnLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "TurnRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

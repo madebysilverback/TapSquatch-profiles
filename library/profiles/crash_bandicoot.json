@@ -1,0 +1,122 @@
+{
+  "id": "crash_bandicoot",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Crash Bandicoot",
+  "playstation_version": "PS1",
+  "exe": [
+    "CrashBandicoot.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q719176",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "crash",
+      "bandicoot"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Mapped according to the original PS1 control layout for Crash Bandicoot.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Crash_Bandicoot/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Crash_Bandicoot"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "dpad_up": {
+      "action": "Movement",
+      "commands": [
+        "Movement"
+      ],
+      "default_key": "W"
+    },
+    "dpad_down": {
+      "action": "Movement",
+      "commands": [
+        "Movement"
+      ],
+      "default_key": "S"
+    },
+    "dpad_left": {
+      "action": "Movement",
+      "commands": [
+        "Movement"
+      ],
+      "default_key": "A"
+    },
+    "dpad_right": {
+      "action": "Movement",
+      "commands": [
+        "Movement"
+      ],
+      "default_key": "D"
+    },
+    "triangle": {
+      "action": "Show inventory status",
+      "commands": [
+        "Show inventory status"
+      ],
+      "default_key": "TAB"
+    },
+    "square": {
+      "action": "Spin",
+      "commands": [
+        "Spin"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Movement"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Movement"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Movement"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Movement"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

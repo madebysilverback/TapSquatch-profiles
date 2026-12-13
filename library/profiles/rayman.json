@@ -1,0 +1,134 @@
+{
+  "id": "rayman",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Rayman",
+  "playstation_version": "PS1",
+  "exe": [
+    "RAYMAN.EXE"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q13219473",
+  "overlay_button": "ps",
+  "config_hints": [
+    "RAYMAN.CFG"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "rayman"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controls are mapped correctly in the DOSBox environment.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Rayman/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Rayman"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "square": {
+      "action": "Fist",
+      "commands": [
+        "Alt"
+      ],
+      "default_key": "LALT"
+    },
+    "cross": {
+      "action": "Jump / Helicopter",
+      "commands": [
+        "Ctrl"
+      ],
+      "default_key": "LCTRL"
+    },
+    "circle": {
+      "action": "Poke tongue out / Plant seed / Race",
+      "commands": [
+        "X"
+      ],
+      "default_key": "X"
+    },
+    "l1": {
+      "action": "Crawl left",
+      "commands": [
+        "Crawl left"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "l2": {
+      "action": "Crawl left",
+      "commands": [
+        "Crawl left"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "r1": {
+      "action": "Crawl right",
+      "commands": [
+        "Crawl right"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "r2": {
+      "action": "Crawl right",
+      "commands": [
+        "Crawl right"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "options": {
+      "action": "Start",
+      "commands": [
+        "Esc"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Up"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Down"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Left"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Right"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

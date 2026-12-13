@@ -1,0 +1,137 @@
+{
+  "id": "sonic_heroes",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Sonic Heroes",
+  "playstation_version": "PS2",
+  "exe": [
+    "SonicHeroes.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q1068962",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%APPDATA%\\Sega\\SONICHEROES\\sonic_h.ini"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "sonic",
+      "heroes"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls map PlayStation buttons to the default Windows PC keyboard configuration of Sonic Heroes.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Sonic_Heroes/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Sonic_Heroes"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Rocket Accelerate",
+      "commands": [
+        "Thunder Shoot",
+        "Forward Punch",
+        "Rocket Accelerate"
+      ],
+      "default_key": "TAB"
+    },
+    "circle": {
+      "action": "Change Character",
+      "commands": [
+        "Change Character"
+      ],
+      "default_key": "Q"
+    },
+    "triangle": {
+      "action": "Change Character",
+      "commands": [
+        "Change Character"
+      ],
+      "default_key": "E"
+    },
+    "r1": {
+      "action": "Team Blast",
+      "commands": [
+        "Team Blast"
+      ],
+      "default_key": "Z"
+    },
+    "l2": {
+      "action": "Change Camera Position",
+      "commands": [
+        "Change Camera Position"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r2": {
+      "action": "Change Camera Position",
+      "commands": [
+        "Change Camera Position"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Leader View",
+      "Select"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Leader View",
+      "Select"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Leader View",
+      "Select"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Leader View",
+      "Select"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}

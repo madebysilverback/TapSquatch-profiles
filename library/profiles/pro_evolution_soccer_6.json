@@ -1,0 +1,121 @@
+{
+  "id": "pro_evolution_soccer_6",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "Pro Evolution Soccer 6",
+  "playstation_version": "PS2",
+  "exe": [
+    "pes6.exe"
+  ],
+  "steam_appid": null,
+  "wikidata": "Q739125",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\KONAMI\\Pro Evolution Soccer 6\\"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "soccer",
+      "6"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls mapped from the PS2 layout of Pro Evolution Soccer 6.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Pro_Evolution_Soccer_6/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Pro_Evolution_Soccer_6"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "triangle": {
+      "action": "Through pass",
+      "commands": [
+        "Through pass"
+      ],
+      "default_key": "T"
+    },
+    "circle": {
+      "action": "Short pass",
+      "commands": [
+        "Short pass",
+        "Tackle"
+      ],
+      "default_key": "X"
+    },
+    "cross": {
+      "action": "Long pass",
+      "commands": [
+        "Long pass",
+        "Sliding tackle"
+      ],
+      "default_key": "C"
+    },
+    "square": {
+      "action": "Shoot",
+      "commands": [
+        "Shoot"
+      ],
+      "default_key": "S"
+    },
+    "r1": {
+      "action": "Dash",
+      "commands": [
+        "Dash"
+      ],
+      "default_key": "R"
+    },
+    "r2": {
+      "action": "Dribble",
+      "commands": [
+        "Dribble/Trap ball",
+        "Dribble"
+      ],
+      "default_key": "F",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "MoveUp"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "MoveDown"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "MoveLeft"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "MoveRight"
+    ],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
