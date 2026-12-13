@@ -387,5 +387,6 @@
   "prompts": "auto",
   "tips": [
     "When a level has loaded, press Triangle to continue: it starts the level and switches to game controls."
-  ]
+  ],
+  "borderless": false
 }
