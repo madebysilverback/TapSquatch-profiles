@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13T12:17:51Z",
+ "updated": "2026-12-13T13:28:27Z",
  "count": 260,
  "profiles": [
   {
@@ -2734,7 +2734,7 @@
    "id": "splinter_cell_pandora_tomorrow",
    "name": "Splinter Cell: Pandora Tomorrow",
    "file": "profiles/splinter_cell_pandora_tomorrow.json",
-   "sha256": "e53023d61d62c34eb41a86f99e5bb9568904ad08585ab496121e0563b7eeab1c",
+   "sha256": "3194254a46610af1dd4c8d2483a166d1b9adf6728f86bad81533e11dcea303e1",
    "exe": [
     "SplinterCell2.exe"
    ],
