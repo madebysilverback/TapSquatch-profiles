@@ -2,7 +2,7 @@
   "id": "splinter_cell_pandora_tomorrow",
   "format": 2,
   "status": "checked against the game's files",
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "name": "Splinter Cell: Pandora Tomorrow",
   "playstation_version": "PS2 (2004)",
   "exe": [
@@ -20,7 +20,7 @@
       "system"
     ]
   },
-  "_note": "Library profile, checked against the PC version's key settings and manual. Keys are read from your own game files when the game starts. Laid out like the console versions: Square draws or holsters your weapon, D-pad Up opens the quick inventory. Menus and the OPSAT use a mouse pointer, so Tapsquatch switches to menu controls there (both sticks and the D-pad move the pointer, Cross selects). PS + Options switches by hand if it ever gets out of step. The PC version has no vibration, so for locks hold L2 and point the left stick: watch and listen for the pin to move, then keep pointing that way.",
+  "_note": "Library profile, checked against the PC version's key settings and manual. Keys are read from your own game files when the game starts. Laid out like the console versions: Square draws or holsters your weapon, D-pad Up opens the quick inventory. Menus and the OPSAT use a mouse pointer, so Tapsquatch switches to menu controls there (both sticks and the D-pad move the pointer, Cross selects). PS + Options switches by hand if it ever gets out of step. The PC version has no vibration, so for locks hold L2 and point the left stick: watch and listen for the pin to move, then keep pointing that way (it taps the key over and over, as the game expects). Run Tapsquatch Prompts once to change the game's own button hints to PlayStation buttons.",
   "buttons": {
     "cross": {
       "action": "Interact (hold: choose with D-pad)",
@@ -50,14 +50,12 @@
       "default_key": "NUMPAD0"
     },
     "square": {
-      "action": "Draw / holster weapon",
+      "action": "Use / equip (draws your weapon)",
       "commands": [
+        "Scope",
         "DrawWeapon",
         "UseEquip",
-        "Equip",
-        "Use",
-        "Holster",
-        "DrawGun"
+        "Equip"
       ],
       "default_key": "NUMPAD1"
     },
@@ -121,7 +119,22 @@
             "commands": [
               "Loadgame"
             ],
-            "default_key": "F8"
+            "default_key": "F8",
+            "menu": "enter"
+          },
+          "dpad_left": {
+            "action": "Previous gadget",
+            "commands": [
+              "PrevGadget"
+            ],
+            "default_key": "NUMPAD_MINUS"
+          },
+          "dpad_right": {
+            "action": "Next gadget",
+            "commands": [
+              "NextGadget"
+            ],
+            "default_key": "TAB"
           }
         }
       }
@@ -129,13 +142,13 @@
     "l3": {
       "action": "Back to wall",
       "commands": [
-        "BackToWall",
-        "WorldInteract"
+        "WorldInteract",
+        "BackToWall"
       ],
       "default_key": "NUMPAD4"
     },
     "r3": {
-      "action": "Sniper mode",
+      "action": "Binoculars / sniper",
       "commands": [
         "BlackSnipe",
         "Scope",
@@ -249,7 +262,126 @@
         "action": "Close OPSAT",
         "key": "F1",
         "leave": true
+      },
+      "triangle": {
+        "action": "Continue / resume game",
+        "key": "ENTER",
+        "leave": true
       }
     }
-  }
+  },
+  "prompt_text": [
+    [
+      "(BLACK BUTTON) Open Quick Inventory",
+      "(D-PAD UP) Open Quick Inventory"
+    ],
+    [
+      "(D-PAD) Equip / Unequip",
+      "(SQUARE) Equip / Unequip"
+    ],
+    [
+      "(D-PAD) Select",
+      "(RIGHT STICK) Select"
+    ],
+    [
+      "(D-PAD) (Right) Activate / Deactivate Night Vision",
+      "(D-PAD LEFT) Activate / Deactivate Night Vision"
+    ],
+    [
+      "(D-PAD) (LEFT) Activate / Deactivate Thermal Vision",
+      "(D-PAD RIGHT) Activate / Deactivate Thermal Vision"
+    ],
+    [
+      "(D-PAD) Left/Right Activate Night/Thermal Vision",
+      "(D-PAD LEFT/RIGHT) Activate Night/Thermal Vision"
+    ],
+    [
+      "(D-PAD) Zoom in/out",
+      "(HOLD L2 + D-PAD UP/DOWN) Zoom in/out"
+    ],
+    [
+      "(RIGHT TRIGGER)",
+      "(R1)"
+    ],
+    [
+      "(LEFT TRIGGER)",
+      "(L1)"
+    ],
+    [
+      "(X)",
+      "(SQUARE)"
+    ],
+    [
+      "(A) Deactivate",
+      "(CROSS) Deactivate"
+    ],
+    [
+      "(Click LEFT THUMBSTICK) Change rate of fire",
+      "(D-PAD DOWN) Change rate of fire"
+    ],
+    [
+      "(WHITE BUTTON)",
+      "(R2)"
+    ],
+    [
+      "(Y) Sniper Mode",
+      "(R3) Sniper Mode"
+    ],
+    [
+      "(RIGHT THUMBSTICK)",
+      "(RIGHT STICK)"
+    ],
+    [
+      "(LEFT THUMBSTICK) Wiggle in Active Quadrants",
+      "(HOLD L2 + LEFT STICK) Wiggle in Active Quadrants"
+    ],
+    [
+      "Press (Enter) to continue.",
+      "Press (Triangle) to continue."
+    ],
+    [
+      "Press (Enter) to resume game.",
+      "Press (Triangle) to resume game."
+    ],
+    [
+      "Press (Esc) to resume game.",
+      "Press (Options) to resume game."
+    ],
+    [
+      "Use the Movement keys (W/S/A/D) to move. Use Accelerate key (mouse wheel up)  and Decelerate key (mouse wheel down) to adjust your speed.",
+      "Use the Left Stick to move. Push it further to go faster, and only a little to move slowly and quietly."
+    ],
+    [
+      "(W or S or A or D by default)",
+      "(hold L2 and point the Left Stick)"
+    ],
+    [
+      "face the wall and press (Q)",
+      "face the wall and press (L3)"
+    ],
+    [
+      "Press (Tab) to select",
+      "Press (L2 + D-pad Right) to select"
+    ],
+    [
+      "(left mouse button)",
+      "(R1)"
+    ],
+    [
+      "(right mouse button)",
+      "(L1)"
+    ],
+    [
+      "(middle mouse button)",
+      "(R3)"
+    ],
+    [
+      "zoom in or zoom out (mouse wheel)",
+      "zoom in or zoom out (hold L2 + D-pad Up/Down)"
+    ],
+    [
+      "Use the mouse or arrows to select an item.",
+      "Use the Right Stick to select an item."
+    ]
+  ]
 }
