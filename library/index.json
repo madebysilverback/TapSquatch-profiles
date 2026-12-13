@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-13T19:52:51Z",
- "count": 260,
+ "updated": "2026-12-13T22:56:45Z",
+ "count": 261,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -1857,6 +1857,19 @@
    "status": "made with AI",
    "ps": "PlayStation 2",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "metal_gear_solid_master_collection_vol_1_bonus_content",
+   "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.1 BONUS CONTENT",
+   "file": "profiles/metal_gear_solid_master_collection_vol_1_bonus_content.json",
+   "sha256": "2df4eec6775ccae91f7f92f0c99a0e346aab490bc3b2a6a758835469041f7b77",
+   "exe": [
+    "MGS MC1 Bonus Content.exe"
+   ],
+   "steam_appid": "2306740",
+   "status": "made with AI",
+   "ps": "PS4",
+   "updated": "2026-12-13"
   },
   {
    "id": "metal_gear_solid_v_the_phantom_pain",
