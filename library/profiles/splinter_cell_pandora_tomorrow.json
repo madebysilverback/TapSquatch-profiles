@@ -20,7 +20,7 @@
       "system"
     ]
   },
-  "_note": "Library profile, checked against the PC version's key settings and manual. Keys are read from your own game files when the game starts. Laid out like the console versions: Square draws or holsters your weapon, D-pad Up opens the quick inventory. Menus and the OPSAT use a mouse pointer, so Tapsquatch switches to menu controls there (both sticks and the D-pad move the pointer, Cross selects). PS + Options switches by hand if it ever gets out of step. The PC version has no vibration, so for locks hold L2 and point the left stick: watch and listen for the pin to move, then keep pointing that way (it taps the key over and over, as the game expects). Run Tapsquatch Prompts once to change the game's own button hints to PlayStation buttons.",
+  "_note": "Library profile, checked against the PC version's key settings and manual. Keys are read from your own game files when the game starts. Laid out like the console versions: Square draws or holsters your weapon, D-pad Up opens the quick inventory. Menus and the OPSAT use a mouse pointer, so Tapsquatch switches to menu controls there (both sticks and the D-pad move the pointer, Cross selects). PS + Options switches by hand if it ever gets out of step. The PC version has no vibration, so for locks hold L2 and point the left stick: watch and listen for the pin to move, then keep pointing that way (it taps the key over and over, as the game expects). Tapsquatch also changes the game's own button hints to PlayStation buttons by itself (the first time, restart the game to see them). Tapsquatch Prompts, option 3, puts the keyboard hints back.",
   "buttons": {
     "cross": {
       "action": "Interact (hold: choose with D-pad)",
@@ -383,5 +383,6 @@
       "Use the mouse or arrows to select an item.",
       "Use the Right Stick to select an item."
     ]
-  ]
+  ],
+  "prompts": "auto"
 }
