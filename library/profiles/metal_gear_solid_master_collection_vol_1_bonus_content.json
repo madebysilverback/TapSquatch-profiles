@@ -1,0 +1,120 @@
+{
+  "id": "metal_gear_solid_master_collection_vol_1_bonus_content",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-13",
+  "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.1 BONUS CONTENT",
+  "playstation_version": "PS4",
+  "exe": [
+    "MGS MC1 Bonus Content.exe"
+  ],
+  "steam_appid": "2306740",
+  "wikidata": "Q123404244",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "bonus",
+      "content"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls map to the PC keyboard layout defined by the game's launcher.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Metal_Gear_(NES)_&_Metal_Gear_2:_Snake's_Revenge_(NES)_-_Master_Collection_Version"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Action",
+      "commands": [
+        "Action"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Weapon",
+      "commands": [
+        "Weapon"
+      ],
+      "default_key": "U"
+    },
+    "triangle": {
+      "action": "Item",
+      "commands": [
+        "Item"
+      ],
+      "default_key": "F"
+    },
+    "circle": {
+      "action": "Punch",
+      "commands": [
+        "Punch"
+      ],
+      "default_key": "H"
+    },
+    "l1": {
+      "action": "Radio",
+      "commands": [
+        "Radio"
+      ],
+      "default_key": "E"
+    },
+    "r1": {
+      "action": "Knock",
+      "commands": [
+        "Knock"
+      ],
+      "default_key": "M"
+    },
+    "l2": {
+      "action": "Crawl",
+      "commands": [
+        "Crawl"
+      ],
+      "default_key": "9"
+    },
+    "r2": {
+      "action": "Stand",
+      "commands": [
+        "Stand"
+      ],
+      "default_key": "0"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  }
+}
