@@ -5,6 +5,8 @@ Handles what players send in, using the project's GitHub posts ("issues"):
                 reports given to the AI, republished, and the reports closed.
   new-profile   A profile shared from the Profile Maker is checked and, if it
                 is valid and the game isn't in the library yet, added.
+  works-well    Players saying a layout plays well. Two different players (or
+                the library's owner) mark it "checked by players".
 
 Runs inside GitHub Actions (uses GITHUB_TOKEN and GITHUB_REPOSITORY).
 """
@@ -133,9 +135,30 @@ def handle_shared():
         print(f"  added shared profile {p['id']}")
 
 
+def handle_works_well():
+    repo = os.environ["GITHUB_REPOSITORY"]
+    owner = repo.split("/")[0].lower()
+    for pid, issues in group_reports(open_issues("works-well")).items():
+        path = os.path.join(PROFILES, f"{pid}.json")
+        if not os.path.isfile(path):
+            continue
+        people = {(i.get("user") or {}).get("login", "").lower() for i in issues}
+        if owner not in people and len(people) < 2:
+            continue                       # wait for a second player
+        p = json.load(open(path, encoding="utf-8"))
+        if p.get("status") in ("made with AI", "read from a public controls table"):
+            p["status"] = "checked by players"
+            p["updated"] = time.strftime("%Y-%m-%d")
+            write_profile(p)
+            print(f"  {pid}: checked by players")
+        for i in issues:
+            close(i, "Thank you! This layout is now marked as checked.")
+
+
 def ensure_labels():
     repo = os.environ["GITHUB_REPOSITORY"]
-    for name, colour in (("wrong-button", "d93f0b"), ("new-profile", "2f63ff"), ("needs-review", "fbca04")):
+    for name, colour in (("wrong-button", "d93f0b"), ("new-profile", "2f63ff"), ("needs-review", "fbca04"),
+                         ("works-well", "2e4a3b")):
         try:
             gh("POST", f"/repos/{repo}/labels", {"name": name, "color": colour})
         except Exception:  # noqa: BLE001
@@ -146,6 +169,7 @@ def main():
     import build
     ensure_labels()
     handle_shared()
+    handle_works_well()
     if build.ai_available():
         handle_reports(None)
     print(f"Library: {rebuild_index()} games")
