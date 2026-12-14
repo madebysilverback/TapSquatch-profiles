@@ -1,13 +1,13 @@
 {
  "version": 1,
- "updated": "2026-12-14T19:55:54Z",
+ "updated": "2026-12-14T22:55:10Z",
  "count": 253,
  "profiles": [
   {
    "id": "a_hat_in_time",
    "name": "A Hat in Time",
    "file": "profiles/a_hat_in_time.json",
-   "sha256": "5598f037ce99a055f9ec9461096bf476118bc7ba84a7e7ea0505c4d405c39d65",
+   "sha256": "99e64c4d045067df2c69cab44b839a395d74398a9947beff874ddfa66d0c7fc1",
    "exe": [
     "HatinTimeGame-Win64-Debug.exe",
     "HatinTimeGame.exe"
@@ -366,7 +366,7 @@
    "id": "bully",
    "name": "Bully",
    "file": "profiles/bully.json",
-   "sha256": "688c587ea1acdb722ab833e77b4378fda25af705c59d4a64dc90e7fb71a38afa",
+   "sha256": "48d224145747865a7886e053aba14ebc432f05a6837629c19527fbb7bbaf50fe",
    "exe": [
     "Bully.exe"
    ],
@@ -1044,7 +1044,7 @@
    "id": "final_fantasy_vii",
    "name": "Final Fantasy VII",
    "file": "profiles/final_fantasy_vii.json",
-   "sha256": "d71f91266645489ce33df9139b7afef4bf68ac9159e48f621072c41805b6a039",
+   "sha256": "d45760375491a1a9189e876be2708cdca62fff1453552ab10c6a8d7a313432ef",
    "exe": [
     "FF7_Launcher.exe"
    ],
@@ -1176,7 +1176,7 @@
    "id": "grand_theft_auto_2",
    "name": "Grand Theft Auto 2",
    "file": "profiles/grand_theft_auto_2.json",
-   "sha256": "14c1a526aeff93010408302b1ab89e5eca58437537e78572cf9a688fe3d2ae36",
+   "sha256": "ddc6c04cd27119e239869531f27a722dfe1c7b8dc84f0b18edc0ea0fd4abc064",
    "exe": [
     "gta2.exe"
    ],
