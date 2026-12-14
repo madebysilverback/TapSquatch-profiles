@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build  # noqa: E402
 import sources  # noqa: E402
 import tables  # noqa: E402
-from common import ROOT, load_state, norm_name, rebuild_index, save_state, slug, validate, write_profile  # noqa: E402
+from common import ROOT, load_state, norm_name, quality, rebuild_index, save_state, slug, validate, write_profile  # noqa: E402
 
 
 def collect(game, exes_by_app):
@@ -35,7 +35,10 @@ def make(game, facts, key=None, reports=""):
         gen, buttons = tables.from_wikitext(facts["sw_text"])
         if len(buttons) >= 5 and facts.get("exes"):
             profile = build.from_table(game, facts, gen, buttons)
-            if not validate(profile):
+            hold, notes = quality(profile)
+            if not validate(profile) and not hold:      # a table missing the basics goes to the AI instead
+                if notes:
+                    profile["review"] = notes
                 return profile
     if build.all_used_up():
         raise build.AIUsedUp("free AI allowance used up for today")
@@ -46,6 +49,11 @@ def make(game, facts, key=None, reports=""):
     problems = validate(profile)
     if problems:
         raise ValueError("; ".join(problems[:4]))
+    hold, notes = quality(profile, (facts.get("sw_text") or "") + "\n" + (facts.get("pcgw_text") or ""))
+    if hold:
+        raise ValueError("held back: " + "; ".join(hold))   # retried on Sundays
+    if notes:
+        profile["review"] = notes
     return profile
 
 

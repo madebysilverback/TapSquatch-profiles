@@ -139,6 +139,83 @@ def validate(p):
     return problems
 
 
+# How a key might be written in a controls page (to check the AI didn't invent it)
+_KEY_WORDS = {
+    "SPACE": ["space", "spacebar"], "ENTER": ["enter", "return"], "ESCAPE": ["esc", "escape"],
+    "TAB": ["tab"], "BACKSPACE": ["backspace"], "LSHIFT": ["shift"], "RSHIFT": ["shift"],
+    "LCTRL": ["ctrl", "control"], "RCTRL": ["ctrl", "control"], "LALT": ["alt"], "RALT": ["alt"],
+    "MOUSE_LEFT": ["left mouse", "left click", "lmb", "mouse 1", "mouse1", "left button", "fire"],
+    "MOUSE_RIGHT": ["right mouse", "right click", "rmb", "mouse 2", "mouse2", "right button"],
+    "MOUSE_MIDDLE": ["middle mouse", "mouse wheel click", "mmb", "mouse 3", "wheel button"],
+    "WHEEL_UP": ["wheel", "scroll"], "WHEEL_DOWN": ["wheel", "scroll"],
+    "UP": ["up arrow", "arrow", "cursor"], "DOWN": ["down arrow", "arrow", "cursor"],
+    "LEFT": ["left arrow", "arrow", "cursor"], "RIGHT": ["right arrow", "arrow", "cursor"],
+    "PAGEUP": ["page up", "pgup"], "PAGEDOWN": ["page down", "pgdn"], "HOME": ["home"], "END": ["end"],
+    "INSERT": ["insert", "ins"], "DELETE": ["delete", "del"], "CAPSLOCK": ["caps"],
+}
+_BASICS = re.compile(r"jump|fire|shoot|attack|interact|use|action|select|confirm|accept|punch|kick|"
+                     r"accelerat|brake|grab|talk|open", re.I)
+
+
+def key_in_text(key, text):
+    """Is this key plausibly mentioned in the source text?"""
+    if not text:
+        return False
+    low = text.lower()
+    if key.startswith("NUMPAD"):
+        return "numpad" in low or "keypad" in low or "num " in low or "kp" in low
+    if key.startswith("F") and key[1:].isdigit():
+        return re.search(rf"\b{key.lower()}\b", low) is not None
+    if len(key) == 1:                               # letters and digits: needs a key-like mention
+        k = re.escape(key.lower())
+        return re.search(rf"(\[{k}\]|\({k}\)|\b{k} key|key {k}\b|'{k}'|\"{k}\"|\b{k}\s*[-=:|]|\|\s*{k}\s*\|)",
+                         low) is not None
+    return any(w in low for w in _KEY_WORDS.get(key, [key.lower()]))
+
+
+def quality(p, source_text=None):
+    """
+    (hold, notes) for a layout made with AI.
+      hold  - reasons not to publish it now (it's retried later)
+      notes - smaller doubts, kept on the layout as "review" so they get looked at
+    source_text: the controls pages the AI read (None = not available here).
+    """
+    hold, notes = [], []
+    btns = {b: m for b, m in p.get("buttons", {}).items() if b != "ps"}
+    ls = p.get("left_stick", {})
+    move = {ls.get(f"{d}_default") for d in ("up", "down", "left", "right")}
+    keyed = {b: m.get("default_key") for b, m in btns.items() if m.get("default_key", "NONE") != "NONE"}
+    for b, k in keyed.items():
+        if k in move:
+            notes.append(f"{b} uses {k}, which also moves")
+    if not any(k in ("ESCAPE", "P", "F10", "TAB", "ENTER", "BACKSPACE") for k in
+               [btns.get("options", {}).get("default_key"), btns.get("create", {}).get("default_key")]):
+        notes.append("no pause/menu button (Options)")
+    main = [btns.get(b, {}) for b in ("cross", "square", "circle", "triangle", "r1", "r2", "l1", "l2")]
+    mapped = [m for m in main if m.get("default_key", "NONE") != "NONE"]
+    if len(mapped) < 2:
+        hold.append("fewer than 2 actions on the face buttons and triggers")
+    elif not any(_BASICS.search(m.get("action", "")) for m in main):
+        if p.get("status") == "read from a public controls table":
+            # a table that gives no jump/fire/use at all was read wrongly
+            hold.append("no main action (jump, fire, use...): the controls table was read wrongly")
+        else:
+            notes.append("no obvious main action (jump, fire, use...)")
+    unsure = [b for b, m in btns.items() if m.get("check")]
+    if len(unsure) >= 4:
+        notes.append(f"{len(unsure)} buttons the AI wasn't sure about")
+    if source_text is not None:
+        if not source_text.strip():
+            notes.append("made from memory: no controls page to check against")
+        else:
+            missing = [f"{b}={k}" for b, k in keyed.items() if not key_in_text(k, source_text)]
+            if keyed and len(missing) / len(keyed) > 0.5:
+                hold.append(f"most keys aren't in the controls pages it read ({', '.join(missing[:5])})")
+            elif missing:
+                notes.append("keys not found in the sources: " + ", ".join(missing[:6]))
+    return hold, notes
+
+
 def write_profile(p):
     os.makedirs(PROFILES, exist_ok=True)
     path = os.path.join(PROFILES, f"{p['id']}.json")

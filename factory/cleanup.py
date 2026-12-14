@@ -85,6 +85,19 @@ def main():
         for dup in g[1:]:
             remove[dup] = ("dup", f"same game as '{profiles[g[0]].get('name')}'")
 
+    # layouts that fail the quality check: rebuild them (the table reader got them wrong, or the AI did)
+    from common import quality
+    for pid, p in profiles.items():
+        if pid in remove or p.get("status", "made with AI") not in AUTO:
+            continue
+        hold, notes = quality(p)
+        if hold:
+            remove[pid] = ("rebuild", "; ".join(hold))
+        elif notes and p.get("review") != notes and not args.dry_run:
+            p["review"] = notes
+            with open(os.path.join(PROFILES, pid + ".json"), "w", encoding="utf-8") as f:
+                json.dump(p, f, indent=2, ensure_ascii=False)
+
     for pid, (kind, why) in sorted(remove.items()):
         print(f"  - {profiles[pid].get('name')}: {why}")
         if args.dry_run:
@@ -93,6 +106,8 @@ def main():
         state["done"].pop(pid, None)
         if kind == "dup":
             state["done"][pid] = f"{today}: {why}"          # never remake a duplicate
+        elif kind == "rebuild":
+            state["skipped"].pop(pid, None)                 # back in the queue: made again on the next run
         else:
             state["skipped"][pid] = f"{today}: {why}"       # retry later with the stricter search
     if not args.dry_run:

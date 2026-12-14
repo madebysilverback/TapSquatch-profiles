@@ -143,7 +143,8 @@ def from_wikitext(wikitext):
                 continue
             btn = ps_button(plain(r[ps_col]))
             key = pc_key(plain(r[pc_col]))
-            action = first_option(plain(r[act_col]))[:40]
+            action = re.sub(r"^(desc|description|action|function)\s*[:=]?\s+", "",
+                            first_option(plain(r[act_col])), flags=re.I)[:40]
             if not btn or not key or not action or btn in buttons or key in used:
                 continue
             words = [w for w in re.split(r"\s*(?:/|,| and |;)\s*", plain(r[act_col])) if w][:3]
