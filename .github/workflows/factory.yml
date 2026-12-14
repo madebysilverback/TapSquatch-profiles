@@ -45,6 +45,9 @@ jobs:
       - name: Tidy the library (wrong games, duplicates)
         run: python factory/cleanup.py
 
+      - name: Use players' key checks
+        run: python factory/keychecks.py
+
       - name: Make profiles
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
