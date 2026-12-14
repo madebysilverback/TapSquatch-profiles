@@ -126,5 +126,10 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "cross uses A, which also moves",
+    "circle uses S, which also moves",
+    "square uses D, which also moves"
+  ]
 }

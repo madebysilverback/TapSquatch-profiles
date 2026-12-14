@@ -138,5 +138,10 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "square uses S, which also moves",
+    "no pause/menu button (Options)",
+    "no obvious main action (jump, fire, use...)"
+  ]
 }

@@ -133,5 +133,10 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "cross uses UP, which also moves",
+    "triangle uses DOWN, which also moves",
+    "no pause/menu button (Options)"
+  ]
 }

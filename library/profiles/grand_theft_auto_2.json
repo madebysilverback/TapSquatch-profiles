@@ -1,8 +1,8 @@
 {
   "id": "grand_theft_auto_2",
   "format": 2,
-  "status": "read from a public controls table",
-  "updated": "2026-11-30",
+  "status": "made with AI",
+  "updated": "2026-12-14",
   "name": "Grand Theft Auto 2",
   "playstation_version": "PS1",
   "exe": [
@@ -11,7 +11,10 @@
   "steam_appid": "12180",
   "wikidata": "Q94460",
   "overlay_button": "ps",
-  "config_hints": [],
+  "config_hints": [
+    "HKEY_LOCAL_MACHINE\\Software\\DMA Design Ltd\\GTA2",
+    "HKEY_LOCAL_MACHINE\\Software\\WOW6432Node\\DMA Design Ltd\\GTA2"
+  ],
   "game_files": {
     "folder_contains": [
       "2"
@@ -23,7 +26,7 @@
       "localization"
     ]
   },
-  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Controls reflect the original PS1 tank-style control scheme.",
   "sources": {
     "strategywiki": "https://strategywiki.org/wiki/Grand_Theft_Auto_2/Controls",
     "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Grand_Theft_Auto_2"
@@ -32,39 +35,113 @@
   "native_controller_support": true,
   "buttons": {
     "cross": {
-      "action": "U",
+      "action": "Forward",
       "commands": [
-        "U"
+        "Forward",
+        "Accelerate",
+        "Move Forward"
       ],
       "default_key": "UP"
     },
-    "r2": {
-      "action": "Space",
+    "square": {
+      "action": "Backward / Reverse",
       "commands": [
-        "Space"
+        "Backward",
+        "Reverse",
+        "Move Backward"
       ],
-      "default_key": "LCTRL"
+      "default_key": "DOWN"
+    },
+    "triangle": {
+      "action": "Enter / Exit Vehicle",
+      "commands": [
+        "Enter/Exit",
+        "Enter",
+        "Exit"
+      ],
+      "default_key": "ENTER"
+    },
+    "circle": {
+      "action": "Special / Horn",
+      "commands": [
+        "Special",
+        "Horn"
+      ],
+      "default_key": "TAB"
     },
     "r1": {
-      "action": "P",
+      "action": "Handbrake / Jump",
       "commands": [
-        "P"
+        "Handbrake/Jump",
+        "Jump",
+        "Handbrake"
       ],
       "default_key": "SPACE"
     },
-    "l2": {
-      "action": "Left Shift",
+    "r2": {
+      "action": "Attack",
       "commands": [
-        "LeftShift"
+        "Attack",
+        "Fire"
+      ],
+      "default_key": "LCTRL"
+    },
+    "l1": {
+      "action": "Next Weapon",
+      "commands": [
+        "Next Weapon",
+        "NextWeapon"
+      ],
+      "default_key": "X"
+    },
+    "l2": {
+      "action": "Previous Weapon",
+      "commands": [
+        "Previous Weapon",
+        "PrevWeapon"
       ],
       "default_key": "Z"
     },
-    "l1": {
-      "action": "Tab",
+    "dpad_up": {
+      "action": "Previous Radio Station",
       "commands": [
-        "Tab"
+        "Previous Radio",
+        "Prev Radio",
+        "Radio Prev"
       ],
-      "default_key": "X"
+      "default_key": "F1"
+    },
+    "dpad_left": {
+      "action": "Turn Left",
+      "commands": [
+        "Turn Left",
+        "Left"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Turn Right",
+      "commands": [
+        "Turn Right",
+        "Right"
+      ],
+      "default_key": "RIGHT"
+    },
+    "options": {
+      "action": "Pause Menu",
+      "commands": [
+        "Pause",
+        "Pause Menu"
+      ],
+      "default_key": "F6"
+    },
+    "create": {
+      "action": "Replay Message",
+      "commands": [
+        "Replay Message",
+        "Message"
+      ],
+      "default_key": "F7"
     },
     "ps": {
       "action": "Hold: show this button list",
@@ -80,20 +157,36 @@
       "levels": 5,
       "rezero_on_release": true
     },
-    "up_commands": [],
-    "up_default": "W",
-    "down_commands": [],
-    "down_default": "S",
-    "left_commands": [],
-    "left_default": "A",
-    "right_commands": [],
-    "right_default": "D"
+    "up_commands": [
+      "Forward"
+    ],
+    "up_default": "UP",
+    "down_commands": [
+      "Backward"
+    ],
+    "down_default": "DOWN",
+    "left_commands": [
+      "Turn Left"
+    ],
+    "left_default": "LEFT",
+    "right_commands": [
+      "Turn Right"
+    ],
+    "right_default": "RIGHT"
   },
   "right_stick": {
-    "mode": "mouse",
+    "mode": "none",
     "sensitivity": 18,
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "cross uses UP, which also moves",
+    "square uses DOWN, which also moves",
+    "dpad_left uses LEFT, which also moves",
+    "dpad_right uses RIGHT, which also moves",
+    "no pause/menu button (Options)",
+    "keys not found in the sources: l1=X, l2=Z"
+  ]
 }

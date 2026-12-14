@@ -1,17 +1,19 @@
 {
   "id": "bastion",
   "format": 2,
-  "status": "read from a public controls table",
-  "updated": "2026-12-03",
+  "status": "made with AI",
+  "updated": "2026-12-14",
   "name": "Bastion",
-  "playstation_version": "PS1",
+  "playstation_version": "PS3",
   "exe": [
     "Bastion.exe"
   ],
   "steam_appid": "107100",
   "wikidata": "Q810662",
   "overlay_button": "ps",
-  "config_hints": [],
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\Saved Games\\Bastion\\"
+  ],
   "game_files": {
     "folder_contains": [
       "bastion"
@@ -23,7 +25,7 @@
       "localization"
     ]
   },
-  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Bastion reads its configuration from the Saved Games folder in Documents.",
   "sources": {
     "strategywiki": "https://strategywiki.org/wiki/Bastion/Controls",
     "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Bastion"
@@ -32,60 +34,81 @@
   "native_controller_support": true,
   "buttons": {
     "cross": {
-      "action": "desc Evade",
+      "action": "Evade",
       "commands": [
-        "DescEvade"
+        "Evade"
       ],
       "default_key": "SPACE"
     },
-    "r2": {
-      "action": "desc Secret Skill",
+    "circle": {
+      "action": "Attack 1",
       "commands": [
-        "DescSecretSkill"
+        "Attack 1"
       ],
-      "default_key": "Q"
+      "default_key": "MOUSE_LEFT"
     },
-    "l2": {
-      "action": "desc Defend",
+    "square": {
+      "action": "Attack 2",
       "commands": [
-        "DescDefend"
+        "Attack 2"
       ],
-      "default_key": "LSHIFT"
+      "default_key": "MOUSE_RIGHT"
     },
-    "r3": {
-      "action": "desc Reload",
+    "triangle": {
+      "action": "Heal",
       "commands": [
-        "DescReload"
+        "Heal"
       ],
-      "default_key": "R"
-    },
-    "touchpad": {
-      "action": "desc Open pack",
-      "commands": [
-        "DescOpenPack"
-      ],
-      "default_key": "TAB"
+      "default_key": "F"
     },
     "l1": {
-      "action": "desc Next target",
+      "action": "Next target",
       "commands": [
-        "DescNextTarget"
+        "Next target"
       ],
       "default_key": "PAGEUP"
     },
     "r1": {
-      "action": "desc Previous target",
+      "action": "Previous target",
       "commands": [
-        "DescPreviousTarget"
+        "Previous target"
       ],
       "default_key": "PAGEDOWN"
     },
-    "options": {
-      "action": "desc Pause",
+    "l2": {
+      "action": "Defend",
       "commands": [
-        "DescPause"
+        "Defend"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r2": {
+      "action": "Secret Skill",
+      "commands": [
+        "Secret Skill"
+      ],
+      "default_key": "Q"
+    },
+    "r3": {
+      "action": "Reload",
+      "commands": [
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "options": {
+      "action": "Pause",
+      "commands": [
+        "Pause"
       ],
       "default_key": "ESCAPE"
+    },
+    "touchpad": {
+      "action": "Open pack",
+      "commands": [
+        "Open pack"
+      ],
+      "default_key": "TAB"
     },
     "ps": {
       "action": "Hold: show this button list",
@@ -101,20 +124,31 @@
       "levels": 5,
       "rezero_on_release": true
     },
-    "up_commands": [],
+    "up_commands": [
+      "Move"
+    ],
     "up_default": "W",
-    "down_commands": [],
+    "down_commands": [
+      "Move"
+    ],
     "down_default": "S",
-    "left_commands": [],
+    "left_commands": [
+      "Move"
+    ],
     "left_default": "A",
-    "right_commands": [],
+    "right_commands": [
+      "Move"
+    ],
     "right_default": "D"
   },
   "right_stick": {
-    "mode": "mouse",
+    "mode": "none",
     "sensitivity": 18,
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "keys not found in the sources: circle=MOUSE_LEFT, square=MOUSE_RIGHT, triangle=F, r2=Q, r3=R"
+  ]
 }

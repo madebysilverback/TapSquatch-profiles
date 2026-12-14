@@ -175,5 +175,12 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "dpad_up uses W, which also moves",
+    "dpad_down uses S, which also moves",
+    "dpad_left uses A, which also moves",
+    "dpad_right uses D, which also moves",
+    "no pause/menu button (Options)"
+  ]
 }

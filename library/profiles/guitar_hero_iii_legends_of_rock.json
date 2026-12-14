@@ -98,5 +98,11 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "l2 uses A, which also moves",
+    "l1 uses S, which also moves",
+    "no pause/menu button (Options)",
+    "no obvious main action (jump, fire, use...)"
+  ]
 }

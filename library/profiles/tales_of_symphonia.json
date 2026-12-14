@@ -147,5 +147,10 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "circle uses S, which also moves",
+    "square uses A, which also moves",
+    "triangle uses D, which also moves"
+  ]
 }

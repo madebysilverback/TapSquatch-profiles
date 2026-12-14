@@ -139,5 +139,8 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "8 buttons the AI wasn't sure about"
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "a_hat_in_time",
   "format": 2,
-  "status": "read from a public controls table",
-  "updated": "2026-12-03",
+  "status": "made with AI",
+  "updated": "2026-12-14",
   "name": "A Hat in Time",
   "playstation_version": "PS4",
   "exe": [
@@ -12,7 +12,9 @@
   "steam_appid": "253230",
   "wikidata": "Q15934711",
   "overlay_button": "ps",
-  "config_hints": [],
+  "config_hints": [
+    "HatinTimeGame\\Config\\"
+  ],
   "game_files": {
     "folder_contains": [
       "hat",
@@ -25,7 +27,7 @@
       "localization"
     ]
   },
-  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. A Hat in Time natively supports PlayStation controllers and will read keybindings directly from your settings.",
   "sources": {
     "strategywiki": "https://strategywiki.org/wiki/A_Hat_in_Time/Controls",
     "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/A_Hat_in_Time"
@@ -33,41 +35,123 @@
   "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
   "native_controller_support": true,
   "buttons": {
-    "options": {
-      "action": "desc Pause menu",
+    "cross": {
+      "action": "Jump",
       "commands": [
-        "DescPauseMenu"
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "circle": {
+      "action": "Talk/Interact / Grapple",
+      "commands": [
+        "Talk/Interact",
+        "Grapple"
+      ],
+      "default_key": "E"
+    },
+    "triangle": {
+      "action": "Look up",
+      "commands": [
+        "Look up"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [
+        "Pause menu"
       ],
       "default_key": "ESCAPE"
     },
-    "l2": {
-      "action": "desc Hat ability",
+    "l1": {
+      "action": "Hat wheel",
       "commands": [
-        "DescHatAbility"
+        "Hat wheel"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "l2": {
+      "action": "Hat ability",
+      "commands": [
+        "Hat ability"
       ],
       "default_key": "LSHIFT"
     },
     "r2": {
-      "action": "desc Crouch",
+      "action": "Crouch / Dash",
       "commands": [
-        "DescCrouch",
-        "DashWhileMovingOrInMidair"
+        "Crouch",
+        "Dash"
       ],
       "default_key": "LCTRL"
     },
     "r1": {
-      "action": "desc Reset camera",
+      "action": "Reset camera",
       "commands": [
-        "DescResetCamera"
+        "Reset camera"
       ],
-      "default_key": "N"
+      "default_key": "NONE",
+      "check": true
     },
     "touchpad": {
-      "action": "desc Photo Mode",
+      "action": "Photo Mode",
       "commands": [
-        "DescPhotoMode"
+        "Photo Mode"
       ],
       "default_key": "Q"
+    },
+    "l3": {
+      "action": "Emote",
+      "commands": [
+        "Emote"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "r3": {
+      "action": "Open sticker menu",
+      "commands": [
+        "Open sticker menu"
+      ],
+      "default_key": "NONE",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Taunt",
+      "commands": [
+        "Taunt"
+      ],
+      "default_key": "1"
+    },
+    "dpad_down": {
+      "action": "Smooch",
+      "commands": [
+        "Smooch"
+      ],
+      "default_key": "4"
+    },
+    "dpad_left": {
+      "action": "Cycle hats",
+      "commands": [
+        "Cycle hats"
+      ],
+      "default_key": "2"
+    },
+    "dpad_right": {
+      "action": "Cycle hats",
+      "commands": [
+        "Cycle hats"
+      ],
+      "default_key": "3"
     },
     "ps": {
       "action": "Hold: show this button list",
@@ -83,13 +167,21 @@
       "levels": 5,
       "rezero_on_release": true
     },
-    "up_commands": [],
+    "up_commands": [
+      "MoveForward"
+    ],
     "up_default": "W",
-    "down_commands": [],
+    "down_commands": [
+      "MoveBackward"
+    ],
     "down_default": "S",
-    "left_commands": [],
+    "left_commands": [
+      "StrafeLeft"
+    ],
     "left_default": "A",
-    "right_commands": [],
+    "right_commands": [
+      "StrafeRight"
+    ],
     "right_default": "D"
   },
   "right_stick": {
@@ -98,5 +190,9 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "4 buttons the AI wasn't sure about",
+    "keys not found in the sources: square=MOUSE_LEFT, circle=E, l1=MOUSE_RIGHT, touchpad=Q, dpad_up=1"
+  ]
 }

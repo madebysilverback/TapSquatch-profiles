@@ -176,5 +176,9 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "l3 uses W, which also moves",
+    "no pause/menu button (Options)"
+  ]
 }

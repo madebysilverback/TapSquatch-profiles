@@ -1,8 +1,8 @@
 {
   "id": "oddworld_abe_s_oddysee",
   "format": 2,
-  "status": "read from a public controls table",
-  "updated": "2026-12-01",
+  "status": "made with AI",
+  "updated": "2026-12-14",
   "name": "Oddworld: Abe's Oddysee",
   "playstation_version": "PS1",
   "exe": [
@@ -11,7 +11,9 @@
   "steam_appid": "15700",
   "wikidata": "Q1064350",
   "overlay_button": "ps",
-  "config_hints": [],
+  "config_hints": [
+    "abe.ini"
+  ],
   "game_files": {
     "folder_contains": [
       "abe",
@@ -24,7 +26,7 @@
       "localization"
     ]
   },
-  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Original PlayStation controls mapped for Oddworld: Abe's Oddysee.",
   "sources": {
     "strategywiki": "https://strategywiki.org/wiki/Oddworld:_Abe's_Oddysee/Controls",
     "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Oddworld:_Abe's_Oddysee"
@@ -32,38 +34,80 @@
   "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
   "native_controller_support": true,
   "buttons": {
-    "r1": {
-      "action": "desc Run",
+    "dpad_left": {
+      "action": "Walk Left / Roll",
       "commands": [
-        "DescRun"
+        "Left"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Walk Right / Roll",
+      "commands": [
+        "Right"
+      ],
+      "default_key": "RIGHT"
+    },
+    "dpad_down": {
+      "action": "Crouch, dismount",
+      "commands": [
+        "Down"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_up": {
+      "action": "Stand, hoist, mount, enter door, jump in",
+      "commands": [
+        "Up"
+      ],
+      "default_key": "UP"
+    },
+    "r1": {
+      "action": "Run",
+      "commands": [
+        "Run"
       ],
       "default_key": "LSHIFT"
     },
-    "r2": {
-      "action": "desc Sneak",
+    "square": {
+      "action": "Action",
       "commands": [
-        "DescSneak"
+        "Action"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r2": {
+      "action": "Sneak",
+      "commands": [
+        "Sneak"
       ],
       "default_key": "LALT"
     },
-    "cross": {
-      "action": "desc Crouch",
+    "circle": {
+      "action": "Throw",
       "commands": [
-        "DescCrouch"
+        "Throw"
+      ],
+      "default_key": "Z"
+    },
+    "triangle": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "cross": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
       ],
       "default_key": "X"
     },
-    "l1": {
-      "action": "desc Chant",
-      "commands": [
-        "DescChant"
-      ],
-      "default_key": "0"
-    },
     "options": {
-      "action": "desc Pause menu",
+      "action": "Pause menu",
       "commands": [
-        "DescPauseMenu"
+        "Pause"
       ],
       "default_key": "ESCAPE"
     },
@@ -96,5 +140,8 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "keys not found in the sources: circle=Z, cross=X"
+  ]
 }

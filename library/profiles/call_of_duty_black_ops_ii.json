@@ -1,17 +1,21 @@
 {
   "id": "call_of_duty_black_ops_ii",
   "format": 2,
-  "status": "read from a public controls table",
-  "updated": "2026-12-03",
+  "status": "made with AI",
+  "updated": "2026-12-14",
   "name": "Call of Duty: Black Ops II",
-  "playstation_version": "PS3",
+  "playstation_version": "PlayStation 3",
   "exe": [
     "t6sp.exe"
   ],
   "steam_appid": "202970",
   "wikidata": "Q380918",
   "overlay_button": "ps",
-  "config_hints": [],
+  "config_hints": [
+    "players\\bindings_sp.bdg",
+    "players\\bindings_mp.bdg",
+    "players\\bindings_zm.bdg"
+  ],
   "game_files": {
     "folder_contains": [
       "ops",
@@ -24,7 +28,7 @@
       "localization"
     ]
   },
-  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Tapsquatch reads the active key bindings from the game's players folder.",
   "sources": {
     "strategywiki": "https://strategywiki.org/wiki/Call_of_Duty:_Black_Ops_II/Controls",
     "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Call_of_Duty:_Black_Ops_II"
@@ -32,40 +36,80 @@
   "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
   "native_controller_support": true,
   "buttons": {
-    "cross": {
-      "action": "desc Stand",
+    "r1": {
+      "action": "Attack",
       "commands": [
-        "DescStand",
+        "Attack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "cross": {
+      "action": "Stand/Jump",
+      "commands": [
         "Jump"
       ],
       "default_key": "SPACE"
     },
-    "r3": {
-      "action": "desc Melee Attack",
+    "circle": {
+      "action": "Crouch",
       "commands": [
-        "DescMeleeAttack"
+        "Crouch"
+      ],
+      "default_key": "C"
+    },
+    "l1": {
+      "action": "Aim Down Sights",
+      "commands": [
+        "Aim"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r3": {
+      "action": "Melee Attack",
+      "commands": [
+        "Melee"
       ],
       "default_key": "V"
     },
-    "l3": {
-      "action": "desc Sprint",
+    "triangle": {
+      "action": "Switch Weapons",
       "commands": [
-        "DescSprint",
-        "SteadyScope"
+        "SwitchWeapon"
+      ],
+      "default_key": "1"
+    },
+    "l3": {
+      "action": "Sprint/Steady Scope",
+      "commands": [
+        "Sprint"
       ],
       "default_key": "LSHIFT"
     },
-    "l2": {
-      "action": "desc Throw Special Grenade",
+    "r2": {
+      "action": "Throw Frag/Throw Back Grenade",
       "commands": [
-        "DescThrowSpecialGrenade"
+        "ThrowGrenade"
+      ],
+      "default_key": "G"
+    },
+    "l2": {
+      "action": "Throw Special Grenade",
+      "commands": [
+        "ThrowSpecial"
       ],
       "default_key": "4"
     },
-    "options": {
-      "action": "desc Show Score",
+    "square": {
+      "action": "Reload",
       "commands": [
-        "DescShowScore"
+        "Reload"
+      ],
+      "default_key": "R"
+    },
+    "options": {
+      "action": "Show Score",
+      "commands": [
+        "Scores"
       ],
       "default_key": "TAB"
     },
@@ -83,13 +127,21 @@
       "levels": 5,
       "rezero_on_release": true
     },
-    "up_commands": [],
+    "up_commands": [
+      "MoveForward"
+    ],
     "up_default": "W",
-    "down_commands": [],
+    "down_commands": [
+      "MoveBackward"
+    ],
     "down_default": "S",
-    "left_commands": [],
+    "left_commands": [
+      "StrafeLeft"
+    ],
     "left_default": "A",
-    "right_commands": [],
+    "right_commands": [
+      "StrafeRight"
+    ],
     "right_default": "D"
   },
   "right_stick": {
@@ -98,5 +150,8 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "keys not found in the sources: r1=MOUSE_LEFT, l1=MOUSE_RIGHT, triangle=1, r2=G, square=R"
+  ]
 }

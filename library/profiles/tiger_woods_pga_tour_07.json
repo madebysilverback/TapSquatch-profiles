@@ -133,5 +133,9 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "no obvious main action (jump, fire, use...)",
+    "8 buttons the AI wasn't sure about"
+  ]
 }

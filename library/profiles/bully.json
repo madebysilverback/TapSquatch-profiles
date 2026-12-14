@@ -1,8 +1,8 @@
 {
   "id": "bully",
   "format": 2,
-  "status": "read from a public controls table",
-  "updated": "2026-11-25",
+  "status": "made with AI",
+  "updated": "2026-12-14",
   "name": "Bully",
   "playstation_version": "PS2",
   "exe": [
@@ -11,7 +11,9 @@
   "steam_appid": "12200",
   "wikidata": "Q822849",
   "overlay_button": "ps",
-  "config_hints": [],
+  "config_hints": [
+    "HKCU\\Software\\Rockstar Games\\Bully Scholarship Edition\\A0\\"
+  ],
   "game_files": {
     "folder_contains": [
       "bully"
@@ -23,7 +25,7 @@
       "localization"
     ]
   },
-  "_note": "Made automatically from a public controls table. Keys are read from your own game files when the game starts. Read from the controls table on StrategyWiki.",
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure controller support is enabled in the in-game controls menu.",
   "sources": {
     "strategywiki": "https://strategywiki.org/wiki/Bully/Controls",
     "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Bully:_Scholarship_Edition"
@@ -31,40 +33,103 @@
   "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
   "native_controller_support": true,
   "buttons": {
-    "cross": {
-      "action": "desc Sprint",
+    "triangle": {
+      "action": "Grapple / Interact",
       "commands": [
-        "DescSprint"
+        "Grapple / Interact"
+      ],
+      "default_key": "R"
+    },
+    "circle": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "cross": {
+      "action": "Sprint",
+      "commands": [
+        "Sprint"
       ],
       "default_key": "LALT"
     },
-    "l3": {
-      "action": "desc Look back",
+    "square": {
+      "action": "Melee attack",
       "commands": [
-        "DescLookBack"
+        "Melee attack"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "l3": {
+      "action": "Look back",
+      "commands": [
+        "Look back"
       ],
       "default_key": "X"
     },
-    "r3": {
-      "action": "desc Crouch",
+    "l2": {
+      "action": "Cycle weapon left",
       "commands": [
-        "DescCrouch"
+        "Cycle weapon left"
+      ],
+      "default_key": "WHEEL_UP"
+    },
+    "l1": {
+      "action": "Lock-on",
+      "commands": [
+        "Lock-on"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "dpad_up": {
+      "action": "Zoom in",
+      "commands": [
+        "Zoom in"
+      ],
+      "default_key": "UP"
+    },
+    "dpad_down": {
+      "action": "Zoom out",
+      "commands": [
+        "Zoom out"
+      ],
+      "default_key": "DOWN"
+    },
+    "dpad_left": {
+      "action": "Show secondary tasks",
+      "commands": [
+        "Show secondary tasks"
+      ],
+      "default_key": "LEFT"
+    },
+    "dpad_right": {
+      "action": "Show tasks/objectives",
+      "commands": [
+        "Show tasks/objectives"
+      ],
+      "default_key": "RIGHT"
+    },
+    "r3": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
       ],
       "default_key": "C"
     },
-    "create": {
-      "action": "desc Show map screen",
+    "r2": {
+      "action": "Cycle weapon right",
       "commands": [
-        "DescShowMapScreen"
+        "Cycle weapon right"
       ],
-      "default_key": "TAB"
+      "default_key": "WHEEL_DOWN"
     },
-    "options": {
-      "action": "desc Show option screen",
+    "r1": {
+      "action": "Weapon fire",
       "commands": [
-        "DescShowOptionScreen"
+        "Weapon fire"
       ],
-      "default_key": "ESCAPE"
+      "default_key": "MOUSE_LEFT"
     },
     "ps": {
       "action": "Hold: show this button list",
@@ -80,13 +145,21 @@
       "levels": 5,
       "rezero_on_release": true
     },
-    "up_commands": [],
+    "up_commands": [
+      "Movement"
+    ],
     "up_default": "W",
-    "down_commands": [],
+    "down_commands": [
+      "Movement"
+    ],
     "down_default": "S",
-    "left_commands": [],
+    "left_commands": [
+      "Movement"
+    ],
     "left_default": "A",
-    "right_commands": [],
+    "right_commands": [
+      "Movement"
+    ],
     "right_default": "D"
   },
   "right_stick": {
@@ -95,5 +168,9 @@
     "curve": 2.0,
     "deadzone": 0.12,
     "invert_y": false
-  }
+  },
+  "review": [
+    "no pause/menu button (Options)",
+    "keys not found in the sources: triangle=R, l3=X, l1=MOUSE_RIGHT, r3=C"
+  ]
 }
