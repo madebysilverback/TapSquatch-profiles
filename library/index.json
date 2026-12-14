@@ -1,27 +1,27 @@
 {
  "version": 1,
- "updated": "2026-12-14T14:33:27Z",
- "count": 262,
+ "updated": "2026-12-14T17:34:01Z",
+ "count": 253,
  "profiles": [
   {
    "id": "a_hat_in_time",
    "name": "A Hat in Time",
    "file": "profiles/a_hat_in_time.json",
-   "sha256": "344292318cfe2afe08d135b41d91112130f2fe567b468e6e24a1a4c6c3ef87ae",
+   "sha256": "5598f037ce99a055f9ec9461096bf476118bc7ba84a7e7ea0505c4d405c39d65",
    "exe": [
     "HatinTimeGame-Win64-Debug.exe",
     "HatinTimeGame.exe"
    ],
    "steam_appid": "253230",
-   "status": "read from a public controls table",
+   "status": "made with AI",
    "ps": "PS4",
-   "updated": "2026-12-03"
+   "updated": "2026-12-14"
   },
   {
    "id": "ace_combat_7_skies_unknown",
    "name": "Ace Combat 7: Skies Unknown",
    "file": "profiles/ace_combat_7_skies_unknown.json",
-   "sha256": "e7514e5c9e83b9df2bb8a5f4a2530ee080b800fa12d1be338f1fc89a1395da20",
+   "sha256": "f6a023dbde6021144f552b530d267539f2fece25bfff40f8cf011ad1a464f5b9",
    "exe": [
     "Ace7Game.exe"
    ],
@@ -34,7 +34,7 @@
    "id": "ace_combat_zero_the_belkan_war",
    "name": "Ace Combat Zero: The Belkan War",
    "file": "profiles/ace_combat_zero_the_belkan_war.json",
-   "sha256": "8d7f847aa4a2c5b7078ef7de18274919b39402ffd62c380569ff69b56f975182",
+   "sha256": "b177fd6e6f481a78852409de1ec8d0e283bfc05ca7dda8ac94d9d523a860e8ce",
    "exe": [
     "acz.exe",
     "aczTest.exe"
@@ -48,7 +48,7 @@
    "id": "aliens_vs_predator",
    "name": "Aliens vs. Predator",
    "file": "profiles/aliens_vs_predator.json",
-   "sha256": "8f7c8897a114aa228d41f62d5a206796f34b151a74007dfee9018722a24db023",
+   "sha256": "878dc42d1f0066acfece5c5c48fe86871f28a94aa0b91ee3b0d887b1f4b1d469",
    "exe": [
     "AvP.exe",
     "AvP_DX11.exe",
@@ -78,7 +78,7 @@
    "id": "arthur_and_the_invisibles",
    "name": "Arthur and the Invisibles",
    "file": "profiles/arthur_and_the_invisibles.json",
-   "sha256": "3374de3480c26087ed7e4c28c87b818c854d29a55d43ffbc22588269230048b3",
+   "sha256": "4880e5bc3260f1b4d09ae60ce51bd78299a811451b89b129e02381fd9eb17ce2",
    "exe": [
     "Arthur.exe"
    ],
@@ -88,23 +88,10 @@
    "updated": "2026-12-02"
   },
   {
-   "id": "assassin_s_creed",
-   "name": "Assassin's Creed",
-   "file": "profiles/assassin_s_creed.json",
-   "sha256": "ab63d9aa0fd02695ea143c7edc62f38ee5dc1c5543165cfdf3bfe478de270de4",
-   "exe": [
-    "AssassinsCreed_Game.exe"
-   ],
-   "steam_appid": "15100",
-   "status": "read from a public controls table",
-   "ps": "PS3",
-   "updated": "2026-12-03"
-  },
-  {
    "id": "assassin_s_creed_brotherhood",
    "name": "Assassin's Creed: Brotherhood",
    "file": "profiles/assassin_s_creed_brotherhood.json",
-   "sha256": "ca305c661bcff6dfce9e3291da1b8106eb741517a08200692aa0328197b22116",
+   "sha256": "37fc6a98b7c2832321dd08f0fe7bd226abcb21a88079742c6fa6104069b49212",
    "exe": [
     "ACBSP.exe"
    ],
@@ -114,23 +101,10 @@
    "updated": "2026-12-03"
   },
   {
-   "id": "assassin_s_creed_ii",
-   "name": "Assassin's Creed II",
-   "file": "profiles/assassin_s_creed_ii.json",
-   "sha256": "93eb5a588d8e3ee97a8e58833046449a7d6f713d6df77914f426c197b8f36447",
-   "exe": [
-    "AssassinsCreedIIGame.exe"
-   ],
-   "steam_appid": "33230",
-   "status": "read from a public controls table",
-   "ps": "PS3",
-   "updated": "2026-12-03"
-  },
-  {
    "id": "avatar_the_last_airbender",
    "name": "Avatar: The Last Airbender",
    "file": "profiles/avatar_the_last_airbender.json",
-   "sha256": "4b20a30edf9894edf4a861d7e89903a1a8996ec0c9c4014b18df242709c6db63",
+   "sha256": "be200c887e9ed8d5c8f089e8b1b7e09fb3d0803b18b3517dcaa7d7bced56a087",
    "exe": [
     "Avatar.exe"
    ],
@@ -143,7 +117,7 @@
    "id": "baldur_s_gate_dark_alliance",
    "name": "Baldur's Gate: Dark Alliance",
    "file": "profiles/baldur_s_gate_dark_alliance.json",
-   "sha256": "09f23a5288706693283a3f01256dbd40125b0dc41a8efd1b1c76ec9e6f5088a7",
+   "sha256": "7ad8a18307007de04b1113af5732c4fa596d8b0a1c3ddd5c996662569b1310c6",
    "exe": [
     "Baldur's Gate - Dark Alliance.exe"
    ],
@@ -156,7 +130,7 @@
    "id": "barnyard",
    "name": "Barnyard",
    "file": "profiles/barnyard.json",
-   "sha256": "ff7b89affe81911c77830515445d2c35c2de9418e8780f89c641606da1c6a567",
+   "sha256": "7f18e1d1f4c111df1ec0940c36077ff2be5e6af6ceee9d1eb81dfeca20bae0d4",
    "exe": [
     "Barnyard.exe"
    ],
@@ -169,27 +143,14 @@
    "id": "bastion",
    "name": "Bastion",
    "file": "profiles/bastion.json",
-   "sha256": "740b6cd7af9d146fc052af11fa5463e9e9f657301c03f2b5876d8c1a687df91e",
+   "sha256": "80519cbb6ec6482b77f332f2b73493bbb548a5745fd91c4a84cd79caa25f80a8",
    "exe": [
     "Bastion.exe"
    ],
    "steam_appid": "107100",
-   "status": "read from a public controls table",
-   "ps": "PS1",
-   "updated": "2026-12-03"
-  },
-  {
-   "id": "batman_arkham_asylum",
-   "name": "Batman: Arkham Asylum",
-   "file": "profiles/batman_arkham_asylum.json",
-   "sha256": "631881d7889f1a58cc15f8a72745e253b21b298e75e24ea0a5ed86d4581b4143",
-   "exe": [
-    "BmLauncher.exe"
-   ],
-   "steam_appid": "35140",
-   "status": "read from a public controls table",
+   "status": "made with AI",
    "ps": "PS3",
-   "updated": "2026-12-03"
+   "updated": "2026-12-14"
   },
   {
    "id": "batman_arkham_city",
@@ -235,7 +196,7 @@
    "id": "batman_arkham_origins_blackgate",
    "name": "Batman: Arkham Origins Blackgate",
    "file": "profiles/batman_arkham_origins_blackgate.json",
-   "sha256": "56df3c84f6af3f4d60f8b30be82654c952d53f52f7c7a2a6f99942d452f87885",
+   "sha256": "49ab782b4758437454ed28b77ce8179328af12ea4943231c30040a0549a21789",
    "exe": [
     "Game.exe"
    ],
@@ -248,7 +209,7 @@
    "id": "battlefield_3",
    "name": "Battlefield 3",
    "file": "profiles/battlefield_3.json",
-   "sha256": "8257a9b432275801a136c59d456468423a22417a374ce1e9bade4fa83a0e16e2",
+   "sha256": "ea8ff74fce58eed57c66a863d82c849a74a536e2f3839c3d97ea594d80ce3358",
    "exe": [
     "bf3.exe"
    ],
@@ -274,7 +235,7 @@
    "id": "beyond_galaxyland",
    "name": "Beyond Galaxyland",
    "file": "profiles/beyond_galaxyland.json",
-   "sha256": "6e983c675f367cfb9fadc4e3e6fd94fce55d25b4a6476ff3a55e011c8e17106c",
+   "sha256": "5cc043856778a1d2ba87a22ecb2215c1f7e45058c58b14d95e37a6ba324f7d4d",
    "exe": [
     "Beyond Galaxyland.exe"
    ],
@@ -282,20 +243,6 @@
    "status": "made with AI",
    "ps": "PS4",
    "updated": "2026-12-12"
-  },
-  {
-   "id": "beyond_good_evil",
-   "name": "Beyond Good & Evil",
-   "file": "profiles/beyond_good_evil.json",
-   "sha256": "6e5259330186dbc692912f1bf97d3e004375bd160f79ed73eb1115ab12586b8d",
-   "exe": [
-    "BGE.exe",
-    "SettingsApplication.exe"
-   ],
-   "steam_appid": "15130",
-   "status": "read from a public controls table",
-   "ps": "PS2",
-   "updated": "2026-12-01"
   },
   {
    "id": "bioshock",
@@ -341,7 +288,7 @@
    "id": "bolt",
    "name": "Bolt",
    "file": "profiles/bolt.json",
-   "sha256": "3661758e1dc2b01cfccae952c2d67c40d7b1cad77429b2c12d5d9a7fddeb4d75",
+   "sha256": "02733b94ef4a959f07abb7c52213b9c6c06562769d7e63d6bd0e992a0c5e4411",
    "exe": [
     "DisneyBolt.exe"
    ],
@@ -393,7 +340,7 @@
    "id": "brothers_in_arms_hell_s_highway",
    "name": "Brothers in Arms: Hell's Highway",
    "file": "profiles/brothers_in_arms_hell_s_highway.json",
-   "sha256": "34983c073f190b7eb65c0f28f627e72cdaeb279216285e314da77267e15c3fe8",
+   "sha256": "32b551f358fbbc1bb306d2ccf4cf992bea78a47961a71e4942ca76713a56a645",
    "exe": [
     "biahh.exe"
    ],
@@ -406,7 +353,7 @@
    "id": "bug_fables_the_everlasting_sapling",
    "name": "Bug Fables: The Everlasting Sapling",
    "file": "profiles/bug_fables_the_everlasting_sapling.json",
-   "sha256": "aab3f9090aebc445d44ff94a8f29d48d4c1aabcd734de5b5da71fda47db9cdd2",
+   "sha256": "44f7393cea77171dd1e200182f8871a95cccf19b9b8259d21a4af012c78195f9",
    "exe": [
     "Bug Fables.exe"
    ],
@@ -419,20 +366,20 @@
    "id": "bully",
    "name": "Bully",
    "file": "profiles/bully.json",
-   "sha256": "43675af89478d47ce99d3c1c381720bce99e865e5555e7ad29043ed5d3e8e486",
+   "sha256": "688c587ea1acdb722ab833e77b4378fda25af705c59d4a64dc90e7fb71a38afa",
    "exe": [
     "Bully.exe"
    ],
    "steam_appid": "12200",
-   "status": "read from a public controls table",
+   "status": "made with AI",
    "ps": "PS2",
-   "updated": "2026-11-25"
+   "updated": "2026-12-14"
   },
   {
    "id": "burnout_paradise",
    "name": "Burnout Paradise",
    "file": "profiles/burnout_paradise.json",
-   "sha256": "ec05463e26a0ee0bbbaab2a2f7822c73e8423c56fb9fd7dbad1275a4db06ad8c",
+   "sha256": "bc5207057aa71140e09a2c854815576acd5356e899d5e3af78671bebc5ee2ed1",
    "exe": [
     "BurnoutParadise.exe"
    ],
@@ -458,27 +405,14 @@
    "id": "call_of_duty_black_ops_ii",
    "name": "Call of Duty: Black Ops II",
    "file": "profiles/call_of_duty_black_ops_ii.json",
-   "sha256": "97080a6b1193c6ac98390c9fb2ca75a3c0865a60c7aee6c936c4a5cec8427c8f",
+   "sha256": "8542fefe9c03d83985262b31261b7101478baa3f11d595c43e11610969b75764",
    "exe": [
     "t6sp.exe"
    ],
    "steam_appid": "202970",
-   "status": "read from a public controls table",
-   "ps": "PS3",
-   "updated": "2026-12-03"
-  },
-  {
-   "id": "call_of_duty_modern_warfare_2",
-   "name": "Call of Duty: Modern Warfare 2",
-   "file": "profiles/call_of_duty_modern_warfare_2.json",
-   "sha256": "debaf2ef8c3ce9735e839baf767f1e92760a7d4bb2dbb40ba8685cf742ebd7a6",
-   "exe": [
-    "iw4sp.exe"
-   ],
-   "steam_appid": "10180",
-   "status": "read from a public controls table",
-   "ps": "PS3",
-   "updated": "2026-12-03"
+   "status": "made with AI",
+   "ps": "PlayStation 3",
+   "updated": "2026-12-14"
   },
   {
    "id": "call_of_duty_world_at_war",
@@ -498,7 +432,7 @@
    "id": "cars",
    "name": "Cars",
    "file": "profiles/cars.json",
-   "sha256": "7fb3c95f596bac817b4f010590413a1e3ea69fa770e33dedb3e20225161387f5",
+   "sha256": "03f03514bf764c33a903ce9ac61a838d06656893563996d04b4e28250a49ebed",
    "exe": [
     "Cars.exe"
    ],
@@ -524,7 +458,7 @@
    "id": "chrono_cross",
    "name": "Chrono Cross",
    "file": "profiles/chrono_cross.json",
-   "sha256": "9fbf711d4e35766b3d418a2817371c22204fe68c3a3c526fadddd8110f064e98",
+   "sha256": "9fce25cb2a62143be2e983509f4e98ff0447e633df9a2a7846beafbeaa30e409",
    "exe": [
     "ChronoCross.exe"
    ],
@@ -537,7 +471,7 @@
    "id": "chrono_trigger",
    "name": "Chrono Trigger",
    "file": "profiles/chrono_trigger.json",
-   "sha256": "4bdbb80c53f83b514c4f0fd196c253d1ccd948ba576e651d52798ee7715c0792",
+   "sha256": "1cdb1fd4971b1dd17a445dca33f9521046ce8b3fb62794e09c989ea6ae6ccc1a",
    "exe": [
     "Chrono Trigger.exe"
    ],
@@ -550,7 +484,7 @@
    "id": "command_conquer",
    "name": "Command & Conquer",
    "file": "profiles/command_conquer.json",
-   "sha256": "67714612f1fea872e4bd50de1fa6534d994510d8dbd02fde33813e5d1387e085",
+   "sha256": "5a731e139fa51072c55b880ec6a4f5e0ebacc99d5eb173f006264040cb279e18",
    "exe": [
     "C&C95.EXE",
     "CCSETUP.EXE"
@@ -564,7 +498,7 @@
    "id": "command_conquer_red_alert",
    "name": "Command & Conquer: Red Alert",
    "file": "profiles/command_conquer_red_alert.json",
-   "sha256": "27f52898fa35eed2e359666ce78f4b77d64cb9b475864f715a9246e1284b1ef8",
+   "sha256": "50f663700d619a96ae2af98762e9c27a77c9a00f78ae959745721756ea8e76f7",
    "exe": [
     "EDWIN.EXE",
     "RA95.EXE",
@@ -579,7 +513,7 @@
    "id": "construction_simulator",
    "name": "Construction Simulator",
    "file": "profiles/construction_simulator.json",
-   "sha256": "d43e0bdbe4a7b2061905001e8e72089ff121b862f8dd03b742c29b80200e3a54",
+   "sha256": "14eb42082fae600d845607ba65eea20fda8626176aa5b6eb363bf8bb31f95c98",
    "exe": [
     "ConSim.exe"
    ],
@@ -592,7 +526,7 @@
    "id": "crash_bandicoot",
    "name": "Crash Bandicoot",
    "file": "profiles/crash_bandicoot.json",
-   "sha256": "adcf2c0ec82cbdab4ea80ab5b193cca26aaf5c2ee7188f384e584714f436e8d8",
+   "sha256": "740f8b6cc41a44fa813e97dbe99c02588aa767ad076ddc257af70c0d1b606028",
    "exe": [
     "CrashBandicoot.exe"
    ],
@@ -605,7 +539,7 @@
    "id": "croc_2",
    "name": "Croc 2",
    "file": "profiles/croc_2.json",
-   "sha256": "b63165503ae23130ec8704926ce5376481aa53bf1538f8d8f94a7271d23ff5a4",
+   "sha256": "17a3bd2ab7c5705332f3d52cd8cbedd8660dded7bc25bc07c048e5dde6ce9471",
    "exe": [
     "Croc2.exe"
    ],
@@ -644,7 +578,7 @@
    "id": "ct_special_forces_nemesis_strike",
    "name": "CT Special Forces: Nemesis Strike",
    "file": "profiles/ct_special_forces_nemesis_strike.json",
-   "sha256": "7e8422da371a44adbc5b91768550d4f4460691d4bb188ef629823ad47662d1d3",
+   "sha256": "434072ccb1a992cc114c5cbc772b5d4a0dcdb6d61860c5492fa8b7737b455085",
    "exe": [
     "CT Special Forces.exe"
    ],
@@ -657,7 +591,7 @@
    "id": "cyberpunk_2077",
    "name": "Cyberpunk 2077",
    "file": "profiles/cyberpunk_2077.json",
-   "sha256": "7797642d269c9856cfcd5d943ead8dee147225990776ee609dd98f5b2ed14ad3",
+   "sha256": "cd4786ff9a1f0f0be0d726c58287573e7846acea79637eb1fee2db8f5b1c36a1",
    "exe": [
     "Cyberpunk2077.exe",
     "redprelauncher.exe"
@@ -671,7 +605,7 @@
    "id": "dark_souls_ii",
    "name": "Dark Souls II",
    "file": "profiles/dark_souls_ii.json",
-   "sha256": "74a6a2e067979b65badc90bfb0604d804fd56bd0a8645216c46be20a730edb6b",
+   "sha256": "4e3f9751b688de89f53ee7cb910771abbefb61b7d55fd409a91044c0a1baf15c",
    "exe": [
     "DarkSoulsII.exe"
    ],
@@ -684,20 +618,20 @@
    "id": "dark_souls_iii",
    "name": "Dark Souls III",
    "file": "profiles/dark_souls_iii.json",
-   "sha256": "86256971334c2e55e39eb3a6acb6cd75258528954d0af6aba796ecae77fde014",
+   "sha256": "ea2c837145255d550efed13c9d5d4d007dd36b3fbc2506b1b649b54aef7aef64",
    "exe": [
     "DarkSoulsIII.exe"
    ],
    "steam_appid": "374320",
-   "status": "read from a public controls table",
+   "status": "made with AI",
    "ps": "PS4",
-   "updated": "2026-12-03"
+   "updated": "2026-12-14"
   },
   {
    "id": "darksiders_ii",
    "name": "Darksiders II",
    "file": "profiles/darksiders_ii.json",
-   "sha256": "429dfb06851ef5c33c559ba2ae065da1637fe7268a43e549eb9117af5cb9fad8",
+   "sha256": "faf4b6a84844ce374943915fee5c18e27de98df57e7477f28ef1d80d60b50f8a",
    "exe": [
     "Darksiders2.exe"
    ],
@@ -710,7 +644,7 @@
    "id": "daytona_usa",
    "name": "Daytona USA",
    "file": "profiles/daytona_usa.json",
-   "sha256": "5e93dea14a46876d0e8ddcfb2862c5387f5f9fb3b829bddcbf4c482553c3c13c",
+   "sha256": "f7c1d895f17af525565b06489e249c10aa0eb7b987e67fb9f78ed6a56ed429af",
    "exe": [
     "DAYTONA.EXE"
    ],
@@ -723,7 +657,7 @@
    "id": "dc_universe_online",
    "name": "DC Universe Online",
    "file": "profiles/dc_universe_online.json",
-   "sha256": "62b0210809b48858b30bd7a4cb92c9b19374feaa8ec3a2a00fd384b3f762176c",
+   "sha256": "16a8d6a77b4d3a132c033a8cab97b03b27ba3a6ebb2e9076a6a0ef9716c08ddf",
    "exe": [
     "LaunchPad.exe"
    ],
@@ -806,7 +740,7 @@
    "id": "deltarune",
    "name": "Deltarune",
    "file": "profiles/deltarune.json",
-   "sha256": "d42157cd085fc62830e225cb89c267616683f7b9493dcaac97956fd66e418747",
+   "sha256": "90315f404554fb2d5b83de129a7c3ef74e359ed391e22a858ad0a26ce5a370b2",
    "exe": [
     "DELTARUNE.exe"
    ],
@@ -819,7 +753,7 @@
    "id": "deus_ex",
    "name": "Deus Ex",
    "file": "profiles/deus_ex.json",
-   "sha256": "31f76a3165c51880aac061427beaa5492481576c70138886745d625e3fdd1bde",
+   "sha256": "f5aafc8106d8da28fc925265fffdb44f7a44e88465eb5217e67433b535201603",
    "exe": [
     "DeusEx.exe"
    ],
@@ -845,7 +779,7 @@
    "id": "devil_may_cry_3_dante_s_awakening",
    "name": "Devil May Cry 3: Dante's Awakening",
    "file": "profiles/devil_may_cry_3_dante_s_awakening.json",
-   "sha256": "142cc88e355d3729715975567ab61ad78df2134e83bc31cdcaf100af746f184a",
+   "sha256": "4c9a90ed5cbac2e65c5630768f69ad062314bf2b94846961ae92960a04527dc0",
    "exe": [
     "GPadCfg.exe",
     "dmc3se.exe"
@@ -873,7 +807,7 @@
    "id": "disgaea_hour_of_darkness",
    "name": "Disgaea: Hour of Darkness",
    "file": "profiles/disgaea_hour_of_darkness.json",
-   "sha256": "b64fc2995ea7aac917fe1ab71120fa00da7bb1b82436f87beeea67995d0569b3",
+   "sha256": "5bf96e7307c75726447725306fa548b3d2833cb39d54bf73d1c30e1edf51e1c1",
    "exe": [
     "Disgaea.exe"
    ],
@@ -886,7 +820,7 @@
    "id": "doom_3",
    "name": "Doom 3",
    "file": "profiles/doom_3.json",
-   "sha256": "e68e3fd6a6dd82d4d097ed2931053f4126f166368fa99cc57fb561eca7fe723b",
+   "sha256": "797486fcfc07297e37bb86213a4ebec4429168743fdc5b1242511c2276d5e46b",
    "exe": [
     "Doom3.exe"
    ],
@@ -952,7 +886,7 @@
    "id": "dynasty_warriors_5",
    "name": "Dynasty Warriors 5",
    "file": "profiles/dynasty_warriors_5.json",
-   "sha256": "b7c3728256d60a5973caac795e0fc39c6cf02350022ec11fdba562c121d3c8f5",
+   "sha256": "c743d67cd7a6ad328eb0e474d8a137c0cbb7c9000efebec4efa5415439d0259d",
    "exe": [
     "Dynasty Warriors 5.exe"
    ],
@@ -965,7 +899,7 @@
    "id": "dynasty_warriors_8",
    "name": "Dynasty Warriors 8",
    "file": "profiles/dynasty_warriors_8.json",
-   "sha256": "1b104bbbdba375965bddce70beac895321ed80f62d6efdd3452479cfd6009334",
+   "sha256": "a6d4068ec82f1d3a2e432713bb8f9813e668510d04d0cc9897b796a454d40b6b",
    "exe": [
     "Config.exe",
     "Launch.exe"
@@ -1005,7 +939,7 @@
    "id": "enslaved_odyssey_to_the_west",
    "name": "Enslaved: Odyssey to the West",
    "file": "profiles/enslaved_odyssey_to_the_west.json",
-   "sha256": "cff434ad6e7a7b658f8a89dd3e297f9fbb4322c6d83492679984bd54260e5966",
+   "sha256": "c1c7ce50e941e74fcc4e704d8dded85725f543fbf5e9061a4e8dfe2878d06499",
    "exe": [
     "Enslaved.exe"
    ],
@@ -1041,23 +975,10 @@
    "updated": "2026-12-02"
   },
   {
-   "id": "fallout_new_vegas",
-   "name": "Fallout: New Vegas",
-   "file": "profiles/fallout_new_vegas.json",
-   "sha256": "b8693d7da8e6e3b172e78e3532d14ab9ff39a0d8e772eaa7371b3dab9517cf18",
-   "exe": [
-    "FalloutNVLauncher.exe"
-   ],
-   "steam_appid": "22380",
-   "status": "read from a public controls table",
-   "ps": "PS3",
-   "updated": "2026-12-03"
-  },
-  {
    "id": "family_guy_back_to_the_multiverse",
    "name": "Family Guy: Back to the Multiverse",
    "file": "profiles/family_guy_back_to_the_multiverse.json",
-   "sha256": "e847aa2973dedad083e920a80b54cd8a7d5c30082e724587eb35a1642bdf6875",
+   "sha256": "cf1accd3932fabe9142b1aa833487fc1692e4cd798285d0ded3c64ea79841609",
    "exe": [
     "FamilyGuy.exe"
    ],
@@ -1070,7 +991,7 @@
    "id": "final_fantasy_iii",
    "name": "Final Fantasy III",
    "file": "profiles/final_fantasy_iii.json",
-   "sha256": "d53fa75cc63bf3a6e0011dee70cca4d0ab55aebe90102a844b2db8f5e3388e57",
+   "sha256": "20bf06ba167c0168f5ebe4f0e8706d614946c7e8e2265faec7105bd409982a5f",
    "exe": [
     "FF3_Launcher.exe"
    ],
@@ -1083,7 +1004,7 @@
    "id": "final_fantasy_iv",
    "name": "Final Fantasy IV",
    "file": "profiles/final_fantasy_iv.json",
-   "sha256": "536f12802a951348d87d8d47e58719f11386531f081816a2755ebd3eb9b6a3b8",
+   "sha256": "e6bc6ec684ed0859d8a90ace8d76419c748953cd32acd94d173864bb83dec830",
    "exe": [
     "FINAL FANTASY IV.exe"
    ],
@@ -1096,7 +1017,7 @@
    "id": "final_fantasy_v",
    "name": "Final Fantasy V",
    "file": "profiles/final_fantasy_v.json",
-   "sha256": "83dd1537c23e8f72912a9272eab4ee38e2929614f23c2d2ba5637402e46fb2dc",
+   "sha256": "18909051e6c2e16a37fa2eded843db672716cf99ff36948fb06ca5812cd46adf",
    "exe": [
     "FFV_Launcher.exe"
    ],
@@ -1109,7 +1030,7 @@
    "id": "final_fantasy_vi",
    "name": "Final Fantasy VI",
    "file": "profiles/final_fantasy_vi.json",
-   "sha256": "6b941ee3b49f850a96d9af158cfa2f38e7c90373e70a2518ae1ec963f70fad41",
+   "sha256": "ebcce7632b7879b2417bb00165d7667dc007212da176952fb3aff860708d1e1f",
    "exe": [
     "FF6.exe",
     "FF6_Launcher.exe"
@@ -1123,20 +1044,20 @@
    "id": "final_fantasy_vii",
    "name": "Final Fantasy VII",
    "file": "profiles/final_fantasy_vii.json",
-   "sha256": "629cf8b6558a8e4455ffb88554cf32af2c3037417133507218390adc0e009730",
+   "sha256": "d71f91266645489ce33df9139b7afef4bf68ac9159e48f621072c41805b6a039",
    "exe": [
     "FF7_Launcher.exe"
    ],
    "steam_appid": "39140",
-   "status": "read from a public controls table",
+   "status": "made with AI",
    "ps": "PS1",
-   "updated": "2026-11-25"
+   "updated": "2026-12-14"
   },
   {
    "id": "final_fantasy_vii_rebirth",
    "name": "Final Fantasy VII Rebirth",
    "file": "profiles/final_fantasy_vii_rebirth.json",
-   "sha256": "3f019eef6be9d186a106029d1948cfbeabfeb5349b28ed2ed64af378bd86ecbe",
+   "sha256": "bc6f723797b987270b78033e63ed26f6eecb9ca1784f64378101839028481528",
    "exe": [
     "ff7rebirth.exe"
    ],
@@ -1149,7 +1070,7 @@
    "id": "final_fantasy_viii",
    "name": "Final Fantasy VIII",
    "file": "profiles/final_fantasy_viii.json",
-   "sha256": "e7a3b296a233d599da5d2dd61b322d2ad4b5ce04d9c3e3cba9e85487a49091d7",
+   "sha256": "2ab68befa56ff71685e68c494059235779d37816b904a55ad8e55cf448ea4790",
    "exe": [
     "FF8.exe"
    ],
@@ -1162,7 +1083,7 @@
    "id": "final_fantasy_xiii",
    "name": "Final Fantasy XIII",
    "file": "profiles/final_fantasy_xiii.json",
-   "sha256": "977d896a8483301fb8cea8259e19a05113f7aa27050bb4741af348b60cbef129",
+   "sha256": "66efca45c3d23f0f25af940662f5e5e563f3738958d0d92cc10c657e444a00d6",
    "exe": [
     "FFXIIIInstaller.exe",
     "FFXiiiLauncher.exe"
@@ -1203,7 +1124,7 @@
    "id": "gex_enter_the_gecko",
    "name": "Gex: Enter the Gecko",
    "file": "profiles/gex_enter_the_gecko.json",
-   "sha256": "64dd2dd3314921bc6201ade209e2e99b2089ecaf9600b1507985b30b12d5c507",
+   "sha256": "7daf141ac9eac410d0f8800be0eebd8d99bafa9a6e1a992e38aafa83d90b9786",
    "exe": [
     "Gex2.exe"
    ],
@@ -1216,7 +1137,7 @@
    "id": "ghost_in_the_shell",
    "name": "Ghost in the Shell",
    "file": "profiles/ghost_in_the_shell.json",
-   "sha256": "58d121c9cd7311d6ab4eca885592cf1fc5c2e1328f86e1ce4b01dbda36dddff2",
+   "sha256": "499c37a9628a473c7c2d3bab6ac6a5fda48c348b1b186e1e8157146e744c2bd2",
    "exe": [
     "Ghost in the Shell.exe"
    ],
@@ -1242,7 +1163,7 @@
    "id": "grand_theft_auto",
    "name": "Grand Theft Auto",
    "file": "profiles/grand_theft_auto.json",
-   "sha256": "f01b67abc11ad532babd920f7aa24bf5997591ccdb9771903b6f5be995a9c0a1",
+   "sha256": "72e717fcc9d36779cce1f940a758f35f0b75bdd2cecf5ca2d1a36f49d604f504",
    "exe": [
     "gta.exe"
    ],
@@ -1255,14 +1176,14 @@
    "id": "grand_theft_auto_2",
    "name": "Grand Theft Auto 2",
    "file": "profiles/grand_theft_auto_2.json",
-   "sha256": "ef9f295caabe5d9f4471a2a79513edf2a518097699ebc1c567d44075ffd124d1",
+   "sha256": "14c1a526aeff93010408302b1ab89e5eca58437537e78572cf9a688fe3d2ae36",
    "exe": [
     "gta2.exe"
    ],
    "steam_appid": "12180",
-   "status": "read from a public controls table",
+   "status": "made with AI",
    "ps": "PS1",
-   "updated": "2026-11-30"
+   "updated": "2026-12-14"
   },
   {
    "id": "grand_theft_auto_iii",
@@ -1281,7 +1202,7 @@
    "id": "grand_theft_auto_iv",
    "name": "Grand Theft Auto IV",
    "file": "profiles/grand_theft_auto_iv.json",
-   "sha256": "0ad99a48b0eab62848539b67f4cc1e35983ee7391bb50a916418bd74f5da229b",
+   "sha256": "fb9737097f12e7363a829a01b5f1aaab477bd0054de16073acee1f25ef975955",
    "exe": [
     "PlayGTAIV.exe"
    ],
@@ -1334,7 +1255,7 @@
    "id": "guitar_hero_iii_legends_of_rock",
    "name": "Guitar Hero III: Legends of Rock",
    "file": "profiles/guitar_hero_iii_legends_of_rock.json",
-   "sha256": "cb3a0b54f2dd9e744a69b1965ee25b622624d6b051afeaf44b6301a869d983be",
+   "sha256": "0140c2fbbfac368584d4dc63e50478a177a35143c9d6e89651cefd4a0e28748b",
    "exe": [
     "GuitarHeroIII.exe"
    ],
@@ -1347,7 +1268,7 @@
    "id": "guitar_hero_world_tour",
    "name": "Guitar Hero World Tour",
    "file": "profiles/guitar_hero_world_tour.json",
-   "sha256": "d89a6fbe3a8bbce1a29f44c79a9969c41f21ea6b226dc50435ceb38be426b827",
+   "sha256": "9acb54a40c49ab52f95e8673bd67291fe52cc56b877a830e4607d06446b9023f",
    "exe": [
     "GuitarHero.exe"
    ],
@@ -1386,7 +1307,7 @@
    "id": "harry_potter_and_the_prisoner_of_azkaban",
    "name": "Harry Potter and the Prisoner of Azkaban",
    "file": "profiles/harry_potter_and_the_prisoner_of_azkaban.json",
-   "sha256": "c2f92ab83c452154e87d18853a0771f28feea57f0b32a8c3abd3167f32606a99",
+   "sha256": "a6df55f2abd090557ad6e43c0e82fbc4bf196c8740426e8fe39445bf2cd8bc4e",
    "exe": [
     "hppoa.exe"
    ],
@@ -1399,7 +1320,7 @@
    "id": "heavy_rain",
    "name": "Heavy Rain",
    "file": "profiles/heavy_rain.json",
-   "sha256": "bbdc6eadaa39769109dbfd5f7490b31cec57bcae7302628f5790fcb58b4fff1e",
+   "sha256": "64dd9135691b3324d8c799bbc474614dddf30e9a554e97bf89abaaba118c4e68",
    "exe": [
     "HeavyRain.exe"
    ],
@@ -1426,7 +1347,7 @@
    "id": "hogs_of_war",
    "name": "Hogs of War",
    "file": "profiles/hogs_of_war.json",
-   "sha256": "41c363679c128b663df5d22d18f344a3f70fca736cb7c2154a1a6d18652ab53c",
+   "sha256": "3bf3fdcf52c03be2bec6b6fc478a80ee2d81ad42e44b40448b1645cad9b57cc0",
    "exe": [
     "HOWMenu.exe"
    ],
@@ -1439,7 +1360,7 @@
    "id": "hydro_thunder",
    "name": "Hydro Thunder",
    "file": "profiles/hydro_thunder.json",
-   "sha256": "3519d7daa16b700e7749a217dc7197c1f32bd495aacdb4cc14565f890603669e",
+   "sha256": "7262a2ff3518baf3875bff1ce54710361a78c0a9b7930341fdce64d6d55ace64",
    "exe": [
     "Hydro Thunder.exe"
    ],
@@ -1452,7 +1373,7 @@
    "id": "indiana_jones_and_the_great_circle",
    "name": "Indiana Jones and the Great Circle",
    "file": "profiles/indiana_jones_and_the_great_circle.json",
-   "sha256": "ff56f552a1398e46d7b65f124b8a48b0fa686ef2363db66fd0a8928318d7ed11",
+   "sha256": "e2f36fb22e3dd26d76d251498c8948810c08be335847efe88c099c59727de622",
    "exe": [
     "TheGreatCircle.exe"
    ],
@@ -1465,7 +1386,7 @@
    "id": "injustice_2",
    "name": "Injustice 2",
    "file": "profiles/injustice_2.json",
-   "sha256": "e67faa6dbf384464e73ce716351fd806d49aa719c687931b8690973fec9bdc99",
+   "sha256": "b1c81f184a67b3f01466d1f85e03475f9a5ff5696cce0c8f1b1b2d69fe6b7d09",
    "exe": [
     "Injustice2.exe"
    ],
@@ -1478,7 +1399,7 @@
    "id": "injustice_gods_among_us",
    "name": "Injustice: Gods Among Us",
    "file": "profiles/injustice_gods_among_us.json",
-   "sha256": "666fe9b79c5ab0ac9be49e815491a71ca61187273de6498eb164ae696dfed22b",
+   "sha256": "82834de86ff9f01a75c511141b8bb8e095bc7f3f80f228b040ef741f264f459e",
    "exe": [
     "Injustice.exe",
     "InjusticeLauncher.exe"
@@ -1492,7 +1413,7 @@
    "id": "jersey_devil",
    "name": "Jersey Devil",
    "file": "profiles/jersey_devil.json",
-   "sha256": "ed0a0f63dea660cbee33b1ea3c8b681e95fd3e457143d30371a98e0b833263b2",
+   "sha256": "e25d26d2273ab0dfb2e43efaf0348ec0833b09bcea55f40dee98440734226178",
    "exe": [
     "Jersey Devil.exe"
    ],
@@ -1505,7 +1426,7 @@
    "id": "jurassic_park_operation_genesis",
    "name": "Jurassic Park: Operation Genesis",
    "file": "profiles/jurassic_park_operation_genesis.json",
-   "sha256": "8abf98c9cb95db16636f6a1159998d3f5ea66b4044647e222cfc15f4339dc1f0",
+   "sha256": "d99b3d82c26b9723753dfef2c1d76bad787fb54f2b76e5d765749b03d8088723",
    "exe": [
     "jpog.exe"
    ],
@@ -1518,7 +1439,7 @@
    "id": "just_cause_2",
    "name": "Just Cause 2",
    "file": "profiles/just_cause_2.json",
-   "sha256": "a73298269b846ca34561a34015a51f5ae1f2bd9b430b425fa971e89a0acf1745",
+   "sha256": "3241f050a007ca4309c677b4bbca23d86ceaf7f19778d694fb56b24274d262a0",
    "exe": [
     "JustCause2.exe"
    ],
@@ -1531,7 +1452,7 @@
    "id": "legacy_of_kain_soul_reaver",
    "name": "Legacy of Kain: Soul Reaver",
    "file": "profiles/legacy_of_kain_soul_reaver.json",
-   "sha256": "8d5127b816b3132fa3f72f2cc8c988ad96afe2211388163fe5535c5a2c51335b",
+   "sha256": "edcc648b256c8fab90083f50bc1a972e98486c6d1a08b0ded021e883dc3b6cf4",
    "exe": [
     "kain2.exe"
    ],
@@ -1610,7 +1531,7 @@
    "id": "lego_marvel_super_heroes",
    "name": "Lego Marvel Super Heroes",
    "file": "profiles/lego_marvel_super_heroes.json",
-   "sha256": "f1e3d32d0c5e02d0f0fae7a4449be33d7176d721da68d5734255942e0e24a6f2",
+   "sha256": "510159fac77b1ca71bb1c48a32f2d997899f7b2ebefa8efa29497b5737c481e0",
    "exe": [
     "LEGOMarvel.exe"
    ],
@@ -1623,7 +1544,7 @@
    "id": "lego_racers",
    "name": "Lego Racers",
    "file": "profiles/lego_racers.json",
-   "sha256": "ac9254b14ff465ffe652ebd5cbe62fab4f6af7f7b23bc7ef9fd73365b88fe088",
+   "sha256": "25da52fb086291a028a5fd56a9f45eceedad21ae7419f9286aaf143bec664900",
    "exe": [
     "Lego.exe"
    ],
@@ -1649,7 +1570,7 @@
    "id": "limbo",
    "name": "Limbo",
    "file": "profiles/limbo.json",
-   "sha256": "b3de7f9faad411d901b29777de84ba8fb23443853a5ddef97a2479a4cbe4c7bd",
+   "sha256": "8621b0c49105afcbed382ec1b8896d0ae82e115cf39aa9a1a193202c7e9d5c4c",
    "exe": [
     "Limbo.exe"
    ],
@@ -1675,7 +1596,7 @@
    "id": "madden_nfl_06",
    "name": "Madden NFL 06",
    "file": "profiles/madden_nfl_06.json",
-   "sha256": "6df80a977ea92e96b608bf2901ba81415d0c4d77c55cee87396a94da5d8aecbf",
+   "sha256": "4ecc384421d4d3dfc79dc95dd4779d970a13caa07eda69f6ff1d9694ce334f64",
    "exe": [
     "Madden06.exe"
    ],
@@ -1688,7 +1609,7 @@
    "id": "mafia_definitive_edition",
    "name": "Mafia: Definitive Edition",
    "file": "profiles/mafia_definitive_edition.json",
-   "sha256": "4cd01406749df6930ec7ed99325d7c8ed364dfb6a7c6ea629331a764978daa52",
+   "sha256": "b5a8c08aeeaf17186a43a60b2a80d1909b3a763dcf195aa53df0e78df3aaf373",
    "exe": [
     "Scotch_Master.exe",
     "Scotch_release.exe",
@@ -1703,23 +1624,10 @@
    "updated": "2026-12-03"
   },
   {
-   "id": "mafia_ii",
-   "name": "Mafia II",
-   "file": "profiles/mafia_ii.json",
-   "sha256": "d8ae021396007bacb6f865d9ecd224c28f65d63b80eeab3ff9714f8ab101a779",
-   "exe": [
-    "mafia2.exe"
-   ],
-   "steam_appid": "50130",
-   "status": "read from a public controls table",
-   "ps": "PS3",
-   "updated": "2026-12-03"
-  },
-  {
    "id": "magical_drop_iii",
    "name": "Magical Drop III",
    "file": "profiles/magical_drop_iii.json",
-   "sha256": "6fc4ce7592689fc7c5202eaa0fadf1dc1c45e79c017f02760a5a3bbef36d55bb",
+   "sha256": "e3b750726922ae181ba7e10d40afbb021064dd639039ca809efe81486088ac97",
    "exe": [
     "MagicalDrop3.exe"
    ],
@@ -1732,7 +1640,7 @@
    "id": "marvel_ultimate_alliance",
    "name": "Marvel: Ultimate Alliance",
    "file": "profiles/marvel_ultimate_alliance.json",
-   "sha256": "e8c7c09224489b771ae4b0950dfd558bc84ad0733be8b52315a7bb9218c083d6",
+   "sha256": "e9dde554beae8dd62865f0b95a2622d3ae049ce2937b73eee05054ce8f070ac8",
    "exe": [
     "Marvel.exe"
    ],
@@ -1758,7 +1666,7 @@
    "id": "mega_man_legends",
    "name": "Mega Man Legends",
    "file": "profiles/mega_man_legends.json",
-   "sha256": "8eb95fd5229db663fef9f11d66703bc32839cfe94c65f6762c7bfbf117afdc72",
+   "sha256": "87be198ec3b0acf7303438d0b5b228a2a39c05a5a42da8852c3977f3a294f65b",
    "exe": [
     "Mega Man Legends.exe"
    ],
@@ -1771,7 +1679,7 @@
    "id": "mega_man_legends_2",
    "name": "Mega Man Legends 2",
    "file": "profiles/mega_man_legends_2.json",
-   "sha256": "431be6a0d5f4a68e9d4be11c22089f8175660ff13d08b67be56646c069aaf905",
+   "sha256": "8d0782064502ce0a4e43d14a8c09bef6e66de26a7eb7bb063dcbeee8f7a1c5cc",
    "exe": [
     "dash2.exe"
    ],
@@ -1784,7 +1692,7 @@
    "id": "mega_man_x3",
    "name": "Mega Man X3",
    "file": "profiles/mega_man_x3.json",
-   "sha256": "e6288e4b80ed0f5c9d9d33c62e430096ffadf9b3e8f3024fa85ec56c0d8394ef",
+   "sha256": "c9ea7d9dd89895dafedc45c415b0ba3196fea9ebc111e6fa23cee00c94f1e40e",
    "exe": [
     "Mega Man X3.exe"
    ],
@@ -1810,7 +1718,7 @@
    "id": "mega_man_x8",
    "name": "Mega Man X8",
    "file": "profiles/mega_man_x8.json",
-   "sha256": "98c71cf16e935e6093f4c5754b0308a68b88f2680ec5f49b9f7b853deb07b22b",
+   "sha256": "47a38d9e90472d66827f3f25a51b4bf4f59243ee8481a1405947fef8b5465d4c",
    "exe": [
     "mmx8.exe"
    ],
@@ -1875,7 +1783,7 @@
    "id": "metal_gear_solid_master_collection_vol_1_bonus_content",
    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.1 BONUS CONTENT",
    "file": "profiles/metal_gear_solid_master_collection_vol_1_bonus_content.json",
-   "sha256": "2df4eec6775ccae91f7f92f0c99a0e346aab490bc3b2a6a758835469041f7b77",
+   "sha256": "24bab4f25aaccb7aa8a08f7217dc22d2bf229089bed6d0bb6970ebc09a258cbf",
    "exe": [
     "MGS MC1 Bonus Content.exe"
    ],
@@ -1883,19 +1791,6 @@
    "status": "made with AI",
    "ps": "PS4",
    "updated": "2026-12-13"
-  },
-  {
-   "id": "metal_gear_solid_v_the_phantom_pain",
-   "name": "Metal Gear Solid V: The Phantom Pain",
-   "file": "profiles/metal_gear_solid_v_the_phantom_pain.json",
-   "sha256": "c0e7e455e7f077244c84313edd96eae9b12f07e2c4fd365355394bd4e526e761",
-   "exe": [
-    "mgsvtpp.exe"
-   ],
-   "steam_appid": "287700",
-   "status": "read from a public controls table",
-   "ps": "PS3",
-   "updated": "2026-12-03"
   },
   {
    "id": "metal_slug_3",
@@ -1914,7 +1809,7 @@
    "id": "metal_slug_5",
    "name": "Metal Slug 5",
    "file": "profiles/metal_slug_5.json",
-   "sha256": "abe63c1d66795b1cc954c72e2ee545a9fc151ea1e86a75df59b50f837d2d4746",
+   "sha256": "8e08ae4dd2483f31818d8639e920e94be3942e0ca58eff3a87979ba2634f5de5",
    "exe": [
     "mslug5.exe"
    ],
@@ -1940,7 +1835,7 @@
    "id": "minecraft",
    "name": "Minecraft",
    "file": "profiles/minecraft.json",
-   "sha256": "4020acfafc66afa1cede5d416bc3ca9319d4da6d802f97c291c8e305ba412a8a",
+   "sha256": "2b865203906114507843e70d55f16e457c9c43feebd53e7162478494266dd104",
    "exe": [
     "minecraft.exe"
    ],
@@ -1979,7 +1874,7 @@
    "id": "need_for_speed_carbon",
    "name": "Need for Speed: Carbon",
    "file": "profiles/need_for_speed_carbon.json",
-   "sha256": "5951b6b7b26069ff15684d571764eac63bfc2835fe997f69a60dd9f5734a63c6",
+   "sha256": "6849071629bb6eda12569a17a3538190b50d1721ae71604b36515bf119bf4c26",
    "exe": [
     "Carbon.exe"
    ],
@@ -2018,7 +1913,7 @@
    "id": "no_more_heroes",
    "name": "No More Heroes",
    "file": "profiles/no_more_heroes.json",
-   "sha256": "bd4f27144c3d56285aba47fb9498b2509f1e7c0f13f69e9cb3eb407ad6bc8d79",
+   "sha256": "970e920dd6ba2f0c0ff16767862644f96ba39d73ec89de817b277fef1e821932",
    "exe": [
     "ConfigurationTool.exe",
     "nmh.exe"
@@ -2032,14 +1927,14 @@
    "id": "oddworld_abe_s_oddysee",
    "name": "Oddworld: Abe's Oddysee",
    "file": "profiles/oddworld_abe_s_oddysee.json",
-   "sha256": "ba7b7216289ce965fc73ace75d1682aef26afa84b6f2284a4cc958a1a3013580",
+   "sha256": "d510bc79790684ef5991fc9d4ef0288a27d9b6672f79b18c9280a06a873c068f",
    "exe": [
     "AbeWin.exe"
    ],
    "steam_appid": "15700",
-   "status": "read from a public controls table",
+   "status": "made with AI",
    "ps": "PS1",
-   "updated": "2026-12-01"
+   "updated": "2026-12-14"
   },
   {
    "id": "onechanbara_z2_chaos",
@@ -2058,7 +1953,7 @@
    "id": "oni",
    "name": "Oni",
    "file": "profiles/oni.json",
-   "sha256": "b87a966617253c19d5598ef14cc6bef7a48c093cfa37f46da0d2b7e9836cfb14",
+   "sha256": "4443889e0b9008553f0b02225507dde59dbcfb27e235c9f13903100ab68fd3ff",
    "exe": [
     "oni.exe"
    ],
@@ -2071,7 +1966,7 @@
    "id": "over_the_hedge",
    "name": "Over the Hedge",
    "file": "profiles/over_the_hedge.json",
-   "sha256": "00e98b5512141e1f4da71a1fef3654f57b75b500775c7f509770d1d8e58361cf",
+   "sha256": "2098d5c7ee729f1d00f3766c1acda96d1708722ae6bc23dc3ff4c5678ace1741",
    "exe": [
     "Game.exe"
    ],
@@ -2084,7 +1979,7 @@
    "id": "pandemonium",
    "name": "Pandemonium!",
    "file": "profiles/pandemonium.json",
-   "sha256": "6871632dcb881ca3f8598ca3ffb7ee486204005b3224ca56feb1fd4244711e84",
+   "sha256": "8b058a57c9b17bc5966e2f13f48c2282ad3255edc1dfbd366c944da7dcab9416",
    "exe": [
     "Pandy3.exe"
    ],
@@ -2097,7 +1992,7 @@
    "id": "persona_4_golden",
    "name": "Persona 4: Golden",
    "file": "profiles/persona_4_golden.json",
-   "sha256": "e466cacece1998ab86b9357775585732637e6610167b5a67030f8154ebb9e099",
+   "sha256": "05faedd6d4762148f4e559c78a793b072d59e1caa8bce83ce266247128f3ef91",
    "exe": [
     "P4G.exe"
    ],
@@ -2110,7 +2005,7 @@
    "id": "phantom_brave",
    "name": "Phantom Brave",
    "file": "profiles/phantom_brave.json",
-   "sha256": "d448879c29671cfa9922bddfe35dd635bef0c9c87b46dd961f1a110e75823d9c",
+   "sha256": "b3c9c12f36a98924bbcaa9fcf1164a44c528598a540e6b99a745601c169d404f",
    "exe": [
     "PhantomBrave.exe"
    ],
@@ -2123,7 +2018,7 @@
    "id": "phantom_breaker_battle_grounds",
    "name": "Phantom Breaker: Battle Grounds",
    "file": "profiles/phantom_breaker_battle_grounds.json",
-   "sha256": "2ff6d4a47f085da3a8e9823efd95208ae774da56c6f2ceb74dbbd7db05e31fc4",
+   "sha256": "ac2b303a9e5c68ad058c96d61408e8d11eb323a5c9b02fb872c1f4aff19f410a",
    "exe": [
     "pbbg_win32.exe"
    ],
@@ -2136,7 +2031,7 @@
    "id": "pocket_bravery",
    "name": "Pocket Bravery",
    "file": "profiles/pocket_bravery.json",
-   "sha256": "727d80e806350cda58f509352666ce334c7b8304249a60173fd351dbb7e6e581",
+   "sha256": "bf60b10916be8ccb90a053d2c66a13c2029912d0686db24f65ac44f431a90dd5",
    "exe": [
     "Bravery.exe"
    ],
@@ -2162,7 +2057,7 @@
    "id": "powerslave",
    "name": "PowerSlave",
    "file": "profiles/powerslave.json",
-   "sha256": "e6e00725445206b9162d57c6ecdc8547ade42502c67795e72a30123cace0c6a6",
+   "sha256": "67cbeac859856a0fd386921adc613a56ed6a8f9b4bb5fbde350aced728c86d7a",
    "exe": [
     "dosbox.exe"
    ],
@@ -2175,7 +2070,7 @@
    "id": "prince_of_persia_the_forgotten_sands",
    "name": "Prince of Persia: The Forgotten Sands",
    "file": "profiles/prince_of_persia_the_forgotten_sands.json",
-   "sha256": "3eb10ceca1724f423633560fca282b87a2a0978364aa84b3dff7af3103c9717e",
+   "sha256": "87f6bf16c5ae92f1dbc3a28190e838e08fe296e4953b891d8560ddbe5d6bcd0c",
    "exe": [
     "Prince of Persia.exe"
    ],
@@ -2201,7 +2096,7 @@
    "id": "prince_of_persia_warrior_within",
    "name": "Prince of Persia: Warrior Within",
    "file": "profiles/prince_of_persia_warrior_within.json",
-   "sha256": "29b0d65a880d08474c7fa1864e7ffafdbaeabdf36a807d9d7f5fd1ce6e8c7b6c",
+   "sha256": "0dd32663c4cd3d4b4c36397cac3a8eb8635dbea44c202febbfdc3d32e2810cc4",
    "exe": [
     "POP2.exe",
     "PrinceOfPersia.exe"
@@ -2215,7 +2110,7 @@
    "id": "pro_evolution_soccer_6",
    "name": "Pro Evolution Soccer 6",
    "file": "profiles/pro_evolution_soccer_6.json",
-   "sha256": "a8f9eaed971b5c4dd4207dc2c4056ea11c02ff9f0ab8607d12d71fce843ca92f",
+   "sha256": "c4177b0ea24899cb91fedbf784392ce968516e2754e30e353da8303378b5e39d",
    "exe": [
     "pes6.exe"
    ],
@@ -2254,7 +2149,7 @@
    "id": "quake",
    "name": "Quake",
    "file": "profiles/quake.json",
-   "sha256": "b92aa8e4891b99f19a0810c54c5c05277bfd93fc2f7e33b3d903969e0199f075",
+   "sha256": "be2d6d0e0e4ce1e1f1c7640bb1cc1225a5188d4fd266e31c456993c126bbc59b",
    "exe": [
     "Quake_x64_steam.exe",
     "glquake.exe"
@@ -2281,7 +2176,7 @@
    "id": "railroad_tycoon_ii",
    "name": "Railroad Tycoon II",
    "file": "profiles/railroad_tycoon_ii.json",
-   "sha256": "fa61c33fe1ea7acccaa03a41e30dd2bb6a4f98ce7d9393d5973cedd94c81df0d",
+   "sha256": "2a3d1dd01e002cb705c9bd710197f44766584d298b1f6709f3fece9971d34ea2",
    "exe": [
     "RT2_PLAT.EXE"
    ],
@@ -2294,7 +2189,7 @@
    "id": "ratatouille",
    "name": "Ratatouille",
    "file": "profiles/ratatouille.json",
-   "sha256": "bf3dbd2b5b058121ae57963cccbd286c7bf08480322ef7eb76a40b646a274d4a",
+   "sha256": "d7c30d0ede6f1824cf3a04c51cf090a1f702de95b2b84732c6de3087bdcf2a6a",
    "exe": [
     "Ratatouille.exe"
    ],
@@ -2307,7 +2202,7 @@
    "id": "rayman",
    "name": "Rayman",
    "file": "profiles/rayman.json",
-   "sha256": "d7733303d7ba43ab1a6a4b5271d4f963bbdf440b1da925ee765836c5e01d3ce2",
+   "sha256": "c2434899fdcdeb6455fc1ab993b64b622397107a005143968b564d5a39a21fdd",
    "exe": [
     "RAYMAN.EXE"
    ],
@@ -2320,7 +2215,7 @@
    "id": "rayman_2_the_great_escape",
    "name": "Rayman 2: The Great Escape",
    "file": "profiles/rayman_2_the_great_escape.json",
-   "sha256": "3256183ef8f32c582bc16342388b18953e668dc74f3ead74bd156a5995a4c5a4",
+   "sha256": "3cabf003724c4bd279f2b755c6a30771df0611826231c881d307e3dd982c293b",
    "exe": [
     "GXSetup.exe",
     "Rayman2.exe"
@@ -2360,7 +2255,7 @@
    "id": "rayman_origins",
    "name": "Rayman Origins",
    "file": "profiles/rayman_origins.json",
-   "sha256": "dac5f44d6558ff664b42c1be4dea79e5915a75d40eca90aeea76c061ecdec44e",
+   "sha256": "dc6d58e688debad29c325f5ecd9a1c2da89508105d0ea259a5f5b74e87f27cbe",
    "exe": [
     "Rayman Origins.exe"
    ],
@@ -2386,7 +2281,7 @@
    "id": "resident_evil",
    "name": "Resident Evil",
    "file": "profiles/resident_evil.json",
-   "sha256": "43cc20e918082aed0ddceeb8d9b61459df4e0c32f6954ae700eac68b9ec66fa7",
+   "sha256": "2d95cf8a7edf50c5f256e4039bbffc71f433dd65b939206c77868d878ad7a29d",
    "exe": [
     "4249100_Launcher.exe"
    ],
@@ -2399,7 +2294,7 @@
    "id": "resident_evil_2",
    "name": "Resident Evil 2",
    "file": "profiles/resident_evil_2.json",
-   "sha256": "02142ee9ac768beddc8b35ef88b3d7ebb183e02938c036253e27216ef69eed0d",
+   "sha256": "b22f32deab43f7b7395b32dc0278f8360e4786b0c6c9b1ff13aaeb72b6308754",
    "exe": [
     "4249110_Launcher.exe",
     "ClaireU.exe",
@@ -2414,7 +2309,7 @@
    "id": "resident_evil_3_nemesis",
    "name": "Resident Evil 3: Nemesis",
    "file": "profiles/resident_evil_3_nemesis.json",
-   "sha256": "1682556fb295e74ab91d28259e1e675b2a85634f9691710705f8c942c55bc380",
+   "sha256": "a9adac30c3a994eda01b1ab621968498f2ec95c2ab155e1c5fb4a708adeb5768",
    "exe": [
     "4249120_Launcher.exe",
     "bio3.exe"
@@ -2428,7 +2323,7 @@
    "id": "resident_evil_4",
    "name": "Resident Evil 4",
    "file": "profiles/resident_evil_4.json",
-   "sha256": "3c9a333817adb6db47481e9321b8f1e8076e0ac77d2f33ead546f9b042dbbdfa",
+   "sha256": "3515968bbc275c45b73e364498e5dc11a042a32e57c3d0f806643c76cf7c68bd",
    "exe": [
     "bio4.exe"
    ],
@@ -2441,7 +2336,7 @@
    "id": "resident_evil_revelations",
    "name": "Resident Evil: Revelations",
    "file": "profiles/resident_evil_revelations.json",
-   "sha256": "3d7056aaabecb2a2fcdc878cecfb3cc3f3049145f8b9d78e85a31e99ee4794ae",
+   "sha256": "f44b1fa39667a657b809e1980b48a87feed53dad9cde1af894244fc42ea55d77",
    "exe": [
     "rerev.exe"
    ],
@@ -2506,7 +2401,7 @@
    "id": "sega_bass_fishing",
    "name": "Sega Bass Fishing",
    "file": "profiles/sega_bass_fishing.json",
-   "sha256": "9ea5fdf1168e7f841d0120df5200066fa15b839a1f192fabe3fc5c6f1c825102",
+   "sha256": "cf1c7869c57e776274e68047eb5a520b7d89027788580b647896c88e6ba2e4af",
    "exe": [
     "AppLauncher.exe"
    ],
@@ -2519,7 +2414,7 @@
    "id": "sentient",
    "name": "Sentient",
    "file": "profiles/sentient.json",
-   "sha256": "42a67ed5b9fe55d16e8bb29b139a5263841b5c0014e0ba48a91ce42194ea6709",
+   "sha256": "16c0e53d9dd56fde54bcc0cf68a1837157ed3f9cecef9c5328cfa9a52909a7f0",
    "exe": [
     "sentient.exe"
    ],
@@ -2532,7 +2427,7 @@
    "id": "shadow_warrior_2",
    "name": "Shadow Warrior 2",
    "file": "profiles/shadow_warrior_2.json",
-   "sha256": "166d7f87f89990f824168b5f737371b8375b7edfa863184df026bbab3c757a04",
+   "sha256": "23fa9e93015fea970251c8d3637b6f70d07899ad9ed6ca934d5620c44b6c7bf7",
    "exe": [
     "ShadowWarrior2.exe"
    ],
@@ -2572,7 +2467,7 @@
    "id": "shrek_superslam",
    "name": "Shrek SuperSlam",
    "file": "profiles/shrek_superslam.json",
-   "sha256": "07dde4e29d81b564fe4500644f7d4c263312e63f7612b76f2ac1d00a8af02f16",
+   "sha256": "862340865d439ae963b7f38c1cc943d61e3a78557a9db1baaa82fb7711cb8b8c",
    "exe": [
     "Shrek.exe"
    ],
@@ -2585,7 +2480,7 @@
    "id": "silent_hill_3",
    "name": "Silent Hill 3",
    "file": "profiles/silent_hill_3.json",
-   "sha256": "84bf29f61fc8fc35b1801693bdc97ef4b2418524c562fce40d79b633cbe6336b",
+   "sha256": "fdc27411d1d9622f4f22364cbbb0e6e304af732257e80ed6fda831fe2e52a75e",
    "exe": [
     "sh3.exe"
    ],
@@ -2598,7 +2493,7 @@
    "id": "snoopy_vs_the_red_baron",
    "name": "Snoopy vs. the Red Baron",
    "file": "profiles/snoopy_vs_the_red_baron.json",
-   "sha256": "0dd3d46dbb0eee3d865c463914c9537f7b593f90b16a38088d5ecbcb7cddffc3",
+   "sha256": "ce4c9379cab799d5b66d2a1f951aa277ab511f063c2989c86b1fb8179cf38eb4",
    "exe": [
     "Snoopy vs. the Red Baron.exe"
    ],
@@ -2625,7 +2520,7 @@
    "id": "sonic_generations",
    "name": "Sonic Generations",
    "file": "profiles/sonic_generations.json",
-   "sha256": "b0007ab06f8d9a42260e2d7e7b4e7328a53e43ba1c4c2ca9affde579a7d6ecf9",
+   "sha256": "f9a51bd5fd1f3b63e590a5bdd34af6a4faba3dbe572bf5ce0a4bb0562c6a93ce",
    "exe": [
     "SonicGenerations.exe"
    ],
@@ -2651,7 +2546,7 @@
    "id": "sonic_riders",
    "name": "Sonic Riders",
    "file": "profiles/sonic_riders.json",
-   "sha256": "f314e840b2f475746f31f0495c993b34615927a2db11289dc9249cfc2c902532",
+   "sha256": "71fd02998cba823094c56f691287e4f377c2d985b8e6554402f6b7121ee15698",
    "exe": [
     "sonic_riders.exe"
    ],
@@ -2664,7 +2559,7 @@
    "id": "sonic_sega_all_stars_racing",
    "name": "Sonic & Sega All-Stars Racing",
    "file": "profiles/sonic_sega_all_stars_racing.json",
-   "sha256": "ad9f182a9a1417b43196960ef0f7a239ac946f9198f0b2fb2005c62ee2fd7179",
+   "sha256": "907347672b38dad551cdce1357147163dcc5c3bc9df94886c622f76d34627b55",
    "exe": [
     "Config.exe",
     "Sonic & SEGA All-Stars Racing.exe"
@@ -2678,7 +2573,7 @@
    "id": "sonic_superstars",
    "name": "Sonic Superstars",
    "file": "profiles/sonic_superstars.json",
-   "sha256": "1d87b5162a87b873ac20b70c64e956bfec56fc41e29d2a6a94d060a710bf44c0",
+   "sha256": "3c032179d23b5897b1c8170428768186d777c61d9a208d9f462173c4204dc83e",
    "exe": [
     "SonicSuperstarsArtAndMusic.exe",
     "SonicSuperstars_boot.exe"
@@ -2692,7 +2587,7 @@
    "id": "sonic_the_hedgehog_4_episode_i",
    "name": "Sonic the Hedgehog 4: Episode I",
    "file": "profiles/sonic_the_hedgehog_4_episode_i.json",
-   "sha256": "28b481a4bc372e4465e41513416d45ed227616f3727de3a2c2ee76134e557240",
+   "sha256": "7e9738030db660b2dd72657dd166c17b75a550fdb6894810bc1f79d067735363",
    "exe": [
     "SonicLauncher.exe"
    ],
@@ -2705,7 +2600,7 @@
    "id": "spider_man_2",
    "name": "Spider-Man 2",
    "file": "profiles/spider_man_2.json",
-   "sha256": "ddb15c82600889de0741ba43c1ba171cedd92ddcbeae06c2df8c83ba6416e84b",
+   "sha256": "a2455ab8651423e0c6dd18f6ac83623336a3f13e7342c5a6015eac523b9eb08d",
    "exe": [
     "spider-man2.exe"
    ],
@@ -2718,7 +2613,7 @@
    "id": "spider_man_3",
    "name": "Spider-Man 3",
    "file": "profiles/spider_man_3.json",
-   "sha256": "e39a17ed31a229dcade58bd45fcc91d4fbbf2cfac502be247b2dbd65c8cfb64d",
+   "sha256": "3f24d9e6522a735ba575aa5a91bd78d4987705c838f425b606139f74d18288e0",
    "exe": [
     "Spider-Man 3.exe"
    ],
@@ -2747,7 +2642,7 @@
    "id": "spider_man_shattered_dimensions",
    "name": "Spider-Man: Shattered Dimensions",
    "file": "profiles/spider_man_shattered_dimensions.json",
-   "sha256": "888be8439d109d8b357e1de8e825d00a4f5f780e474f17242a03fe91f9699dba",
+   "sha256": "4f92152a64f60f477b6487d43b5f4af3e4e0a98278652e5164c54a20c7b085cd",
    "exe": [
     "Launcher.exe"
    ],
@@ -2773,7 +2668,7 @@
    "id": "star_wars_battlefront_ii",
    "name": "Star Wars: Battlefront II",
    "file": "profiles/star_wars_battlefront_ii.json",
-   "sha256": "dbf1ab77da2303bb1a1e20db8302aa48a72db469afc27bd78ddbe88028c96bfd",
+   "sha256": "129630517a67917805a3254c90c30cad3b22fd4b9e64b91dee2cc0fa1c1cfe62",
    "exe": [
     "BattlefrontII.exe"
    ],
@@ -2786,7 +2681,7 @@
    "id": "star_wars_dark_forces",
    "name": "Star Wars: Dark Forces",
    "file": "profiles/star_wars_dark_forces.json",
-   "sha256": "501b48e4f15be3263e777f39ebbe7e136b068ba684a490e867860f8ac313ac4c",
+   "sha256": "839bfd7d0994d300c67ce3de9c2ffb1c36f6af1a4e8c6d095365dfa83aae92ff",
    "exe": [
     "dosbox.exe"
    ],
@@ -2799,7 +2694,7 @@
    "id": "star_wars_episode_i_jedi_power_battles",
    "name": "Star Wars Episode I: Jedi Power Battles",
    "file": "profiles/star_wars_episode_i_jedi_power_battles.json",
-   "sha256": "29b1b783400abe4b4746a347f354790b8915ea7ffa718eac08d79280a6df3da0",
+   "sha256": "b62064483d9d9478b4d5bb82347f9c798582ca31f36edbddd679a35aa6244a2c",
    "exe": [
     "game.exe"
    ],
@@ -2825,7 +2720,7 @@
    "id": "star_wars_starfighter",
    "name": "Star Wars: Starfighter",
    "file": "profiles/star_wars_starfighter.json",
-   "sha256": "989b1d6a6adb5bb9bf74689235c57fd3512bf2813dcd9d81a23a7f036d0dcb8c",
+   "sha256": "d8c9967e5d6d39bcf9af1b69929a41e7988c221f087cb7e695e78b70abe20fac",
    "exe": [
     "Starfighter.exe"
    ],
@@ -2851,7 +2746,7 @@
    "id": "starlink_battle_for_atlas",
    "name": "Starlink: Battle for Atlas",
    "file": "profiles/starlink_battle_for_atlas.json",
-   "sha256": "6ac76493fa559826e65b5d3733ca2c36687765d8ea6d5416ab0f63aa490c583b",
+   "sha256": "b2a41724d8e92b266727f5c3a1f8489e0e7672234f09eba9af4ec50ee7633eea",
    "exe": [
     "Starlink.exe"
    ],
@@ -2890,7 +2785,7 @@
    "id": "tales_of_symphonia",
    "name": "Tales of Symphonia",
    "file": "profiles/tales_of_symphonia.json",
-   "sha256": "e434ed501f61f4c6728c71181f94a70eed0827fcc9c1bcac471637aacd696237",
+   "sha256": "35563716b427ee5644eb651e2051a2332d2e1d45a4a3df120f03ed9a4367bdcb",
    "exe": [
     "TOS.exe"
    ],
@@ -2903,7 +2798,7 @@
    "id": "team_fortress_2",
    "name": "Team Fortress 2",
    "file": "profiles/team_fortress_2.json",
-   "sha256": "b3a61f5d4d5c5789d433c2b880b5b1f0fa120380ae16bbbfcd3de4efaa181757",
+   "sha256": "751f8399bdb8713aaef820e80f358c6a53442aed60e13ce14d2b3f86010eacac",
    "exe": [
     "tf.exe",
     "tf_win64.exe"
@@ -2917,7 +2812,7 @@
    "id": "teenage_mutant_ninja_turtles_mutants_in_manhattan",
    "name": "Teenage Mutant Ninja Turtles: Mutants in Manhattan",
    "file": "profiles/teenage_mutant_ninja_turtles_mutants_in_manhattan.json",
-   "sha256": "ef166b001e31f5f2707fd720e9b857623fd8e326f3aa4eee51a7ec78f7e13f63",
+   "sha256": "92820326b28b06a2c1cb86a1d20d1fc5102f6d44799b00b41a0b71897e92c8db",
    "exe": [
     "TMNT_MiM.exe"
    ],
@@ -2943,7 +2838,7 @@
    "id": "terraria",
    "name": "Terraria",
    "file": "profiles/terraria.json",
-   "sha256": "342cb185038bb143aaa72490ddeb3650969aa8532c7129c1103ef95cbeee28c6",
+   "sha256": "16eaf2b7c47269b8a1b840764511bb581cf073f5687bb33288159de859211099",
    "exe": [
     "Terraria.exe"
    ],
@@ -2969,7 +2864,7 @@
    "id": "the_elder_scrolls_iv_oblivion",
    "name": "The Elder Scrolls IV: Oblivion",
    "file": "profiles/the_elder_scrolls_iv_oblivion.json",
-   "sha256": "c6b1221df9b3e2b1d0bc4b27602b1ca71244322a2d9232c28bb25f8c4540e491",
+   "sha256": "e05f2b03802815acc2aaefe99e326cb562e3e07ccedc7531130db1b3bc3c2434",
    "exe": [
     "OblivionLauncher.exe"
    ],
@@ -2982,7 +2877,7 @@
    "id": "the_incredibles",
    "name": "The Incredibles",
    "file": "profiles/the_incredibles.json",
-   "sha256": "96b4479bfac2b41ad8f5ef2b856fbbc8e425014309a6469aed06fc061cf7f2c4",
+   "sha256": "98c0b495fc3986140a12479056c56b18d61d4e0597404658cb83960b6f647ba2",
    "exe": [
     "TheIncredibles.exe"
    ],
@@ -2995,7 +2890,7 @@
    "id": "the_simpsons_hit_run",
    "name": "The Simpsons: Hit & Run",
    "file": "profiles/the_simpsons_hit_run.json",
-   "sha256": "7aa93ba836a498a0da6cb1416918110acf3b2deb8bdd4e057b8ce6134c34bab4",
+   "sha256": "33143c0ff148ea688f12d7526fb17dd6992ff5addde622f90371f0d956c340c2",
    "exe": [
     "simpsons.exe"
    ],
@@ -3008,7 +2903,7 @@
    "id": "the_spongebob_squarepants_movie",
    "name": "The SpongeBob SquarePants Movie",
    "file": "profiles/the_spongebob_squarepants_movie.json",
-   "sha256": "1c50862e812a081f642b05c303e47d3a62510bdd6a55e4c1e9e7f2f51f59818b",
+   "sha256": "0bf6ecc42912508ba8e67a0f706dedc3b02f3fd9359450353f7713e2162ef177",
    "exe": [
     "SpongeBob 4.exe"
    ],
@@ -3034,7 +2929,7 @@
    "id": "tiger_woods_pga_tour_07",
    "name": "Tiger Woods PGA Tour 07",
    "file": "profiles/tiger_woods_pga_tour_07.json",
-   "sha256": "4b6bd9d697f7dea6eacacc635ae01ad5663307cbaa44115ea319126944701d87",
+   "sha256": "fde8fae015e840bdab75b66c142bf5554102e97f868e6925067f713b35424e5e",
    "exe": [
     "twn07.exe"
    ],
@@ -3060,7 +2955,7 @@
    "id": "tom_clancy_s_ghost_recon_future_soldier",
    "name": "Tom Clancy's Ghost Recon: Future Soldier",
    "file": "profiles/tom_clancy_s_ghost_recon_future_soldier.json",
-   "sha256": "69d36f65cac28ff645d4979e318fea849740c3edc8dd8229f9ffeba21f0eb370",
+   "sha256": "c7e9eea469cf118aaa61199a1b8cc677af464047a97824be6082d34408c83150",
    "exe": [
     "Future Soldier.exe"
    ],
@@ -3073,7 +2968,7 @@
    "id": "tom_clancy_s_rainbow_six_vegas",
    "name": "Tom Clancy's Rainbow Six: Vegas",
    "file": "profiles/tom_clancy_s_rainbow_six_vegas.json",
-   "sha256": "9b9d775c4eb0fd030dac0563982c6c0c87276c1966b5da9e94cc560b02d2219d",
+   "sha256": "c5422646a4e7878e7d8f3b76cbeb0c180b647c36c4cec4d1deba6bf1be7962b8",
    "exe": [
     "R6Vegas_Game.exe"
    ],
@@ -3086,7 +2981,7 @@
    "id": "tom_clancy_s_rainbow_six_vegas_2",
    "name": "Tom Clancy's Rainbow Six: Vegas 2",
    "file": "profiles/tom_clancy_s_rainbow_six_vegas_2.json",
-   "sha256": "98c0b463283e68c27998f595115b8e042eb1dd4014c3c4ce8857ce9445cdb9fd",
+   "sha256": "2dd351a08c577ce27a7d2fb5b6730ce8adfc48b32733ee898716e6f03741a167",
    "exe": [
     "R6Vegas2_Game.exe"
    ],
@@ -3127,7 +3022,7 @@
    "id": "tony_hawk_s_pro_skater_2",
    "name": "Tony Hawk's Pro Skater 2",
    "file": "profiles/tony_hawk_s_pro_skater_2.json",
-   "sha256": "c824da04026a18a695f0e88aace189cbcdc64af9a23f261b8196b3b0af62ebe8",
+   "sha256": "c7d695cdcc0f22c2ff684e85871f31bb152a0d3d66e557378261c5dc56311fdd",
    "exe": [
     "TH2.exe"
    ],
@@ -3140,7 +3035,7 @@
    "id": "tony_hawk_s_pro_skater_3",
    "name": "Tony Hawk's Pro Skater 3",
    "file": "profiles/tony_hawk_s_pro_skater_3.json",
-   "sha256": "e3c04dc858e8552c5714337d0afbb1cb05dc127106a19e1577c35ca7211c1804",
+   "sha256": "79a6cd8272db268f9da4850f4a633c79982075a508b03d9499998f197320408e",
    "exe": [
     "THPS3.exe"
    ],
@@ -3153,7 +3048,7 @@
    "id": "toy_story_2_buzz_lightyear_to_the_rescue",
    "name": "Toy Story 2: Buzz Lightyear to the Rescue",
    "file": "profiles/toy_story_2_buzz_lightyear_to_the_rescue.json",
-   "sha256": "703deb7d02c64772c4be8397f61a5ac3257f78917d09504afff834eb0c1ac012",
+   "sha256": "9e67078c26181c8e0e39aa161e31d911246eed7f00e3d03078f2b1b14960d4d4",
    "exe": [
     "Toy2.exe"
    ],
@@ -3166,7 +3061,7 @@
    "id": "transformers_devastation",
    "name": "Transformers: Devastation",
    "file": "profiles/transformers_devastation.json",
-   "sha256": "97ce7f895cd5d936cb0660978d9b762cd1c692969d2b66cfc11dffdd331d01bf",
+   "sha256": "893a3d106319f5546824803d384833097de31f6b992688f35e1448dfe5846392",
    "exe": [
     "TransformersDevastation.exe"
    ],
@@ -3192,7 +3087,7 @@
    "id": "trials_of_mana",
    "name": "Trials of Mana",
    "file": "profiles/trials_of_mana.json",
-   "sha256": "5eca29d448cb8e9c4ef853d527599eac21ef7e99ecbf3be6f0413c484c49adb8",
+   "sha256": "9dbd7e3796ff32a0ca2719b9ba1bc3602332aa1bc085676564d078758a1dbba3",
    "exe": [
     "Trials of Mana-Win64-Shipping.exe"
    ],
@@ -3202,23 +3097,10 @@
    "updated": "2026-12-05"
   },
   {
-   "id": "trinity_trigger",
-   "name": "Trinity Trigger",
-   "file": "profiles/trinity_trigger.json",
-   "sha256": "ac57bb05efdfe0a5ccfe61d0960b61a495726a8fa8f96ffe5a3c06831a3d2c76",
-   "exe": [
-    "TRINITY TRIGGER.exe"
-   ],
-   "steam_appid": "2176930",
-   "status": "read from a public controls table",
-   "ps": "PS1",
-   "updated": "2026-12-08"
-  },
-  {
    "id": "turok",
    "name": "Turok",
    "file": "profiles/turok.json",
-   "sha256": "59c6471dbb27c9e7608e629720631df729770bc440e6055cfa49e10b6e39a41f",
+   "sha256": "2675d91ba9a2739dab20373acd033e9bcdf52f29074048bae106c706fbca4c6f",
    "exe": [
     "Turok.exe",
     "TurokGame.exe"
@@ -3245,7 +3127,7 @@
    "id": "ty_the_tasmanian_tiger_2_bush_rescue",
    "name": "Ty the Tasmanian Tiger 2: Bush Rescue",
    "file": "profiles/ty_the_tasmanian_tiger_2_bush_rescue.json",
-   "sha256": "1a3b7cad8714c4c001b81dabf47ed72af5c0080c548308d84794dfedc4e37d01",
+   "sha256": "91348d57c575845356df03e35a30f54d457336d3dbf928c629f41d8c9bc22080",
    "exe": [
     "TY2.exe"
    ],
@@ -3312,7 +3194,7 @@
    "id": "up",
    "name": "Up",
    "file": "profiles/up.json",
-   "sha256": "ed01c6b0aba1b887fe24fc157e0f4ff15725d870998b04674503a6ab154b0569",
+   "sha256": "a6e22a5349bba2bc05f32cf011cb7262acae7021446962995d71b615f4a2c5a7",
    "exe": [
     "Up.exe"
    ],
@@ -3325,7 +3207,7 @@
    "id": "viking_battle_for_asgard",
    "name": "Viking: Battle for Asgard",
    "file": "profiles/viking_battle_for_asgard.json",
-   "sha256": "3d2f82ec4c6560fda4fb2b6d7dcfb7048d67d1f3180ded232efc046178b3f7e4",
+   "sha256": "cacc3fc195ee90556cf179700317d0ade7b2cbbd2ec2b259f30ff0d4c83e6633",
    "exe": [
     "ConfigTool.exe",
     "viking.exe"
@@ -3339,7 +3221,7 @@
    "id": "wall_e",
    "name": "WALL-E",
    "file": "profiles/wall_e.json",
-   "sha256": "33a12dd4732f2b42ce3c3376e5c9be9035d5e57c04cafc4b3bd921365da93eff",
+   "sha256": "b407f2334446bc8b84307fcd019bb051229ef7bc2bab4b76a240c70f61255d96",
    "exe": [
     "WALL-E.exe"
    ],
@@ -3392,7 +3274,7 @@
    "id": "wolfenstein_the_new_order",
    "name": "Wolfenstein: The New Order",
    "file": "profiles/wolfenstein_the_new_order.json",
-   "sha256": "2d46f7db980dd18017412dc6c55d20b6a6db3e9b4b107951a560ae8ff810fe7b",
+   "sha256": "e21d6e4f4a282cadaab42bd5a290b5ab872cadf3938dd3640d80eaed85b843aa",
    "exe": [
     "WolfNewOrder_x64.exe"
    ],
@@ -3418,7 +3300,7 @@
    "id": "x_men_legends_ii_rise_of_apocalypse",
    "name": "X-Men Legends II: Rise of Apocalypse",
    "file": "profiles/x_men_legends_ii_rise_of_apocalypse.json",
-   "sha256": "afbb234497cb8476b6abb3ba258f40f98046e5fc6e81c76565c253991fbf936e",
+   "sha256": "ca863c104204258d90478c6e347c0c372ea7187b862cb8b258f5bd9018beca8c",
    "exe": [
     "xmen2.exe"
    ],
@@ -3444,7 +3326,7 @@
    "id": "ys_x_nordics",
    "name": "Ys X: Nordics",
    "file": "profiles/ys_x_nordics.json",
-   "sha256": "91f9d64ca1ea3e98c823418cfe67fb154ef4ae9f81304ad2c9b4495a174d0429",
+   "sha256": "ce170e27455b52ea06ae11637739b5bcd8c02ef4c2f2d241cfff9d96830ca93b",
    "exe": [
     "ysx.exe",
     "ysx_dev.exe",
@@ -3459,7 +3341,7 @@
    "id": "zapper_one_wicked_cricket",
    "name": "Zapper: One Wicked Cricket",
    "file": "profiles/zapper_one_wicked_cricket.json",
-   "sha256": "cdb4fa28102d6f86e77b2bcb84636c0b28b87b7707700d26fc0dc12d76a0824f",
+   "sha256": "041a468066281bb72faa695885ea6fcf5e153e0256887f2c6e1d1b9bf60e6232",
    "exe": [
     "ConsoleLauncher.exe"
    ],
