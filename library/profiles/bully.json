@@ -170,7 +170,6 @@
     "invert_y": false
   },
   "review": [
-    "no pause/menu button (Options)",
-    "keys not found in the sources: triangle=R, l3=X, l1=MOUSE_RIGHT, r3=C"
+    "no pause/menu button (Options)"
   ]
 }

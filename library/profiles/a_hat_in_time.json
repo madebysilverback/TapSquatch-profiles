@@ -192,7 +192,6 @@
     "invert_y": false
   },
   "review": [
-    "4 buttons the AI wasn't sure about",
-    "keys not found in the sources: square=MOUSE_LEFT, circle=E, l1=MOUSE_RIGHT, touchpad=Q, dpad_up=1"
+    "4 buttons the AI wasn't sure about"
   ]
 }

@@ -186,7 +186,6 @@
     "square uses DOWN, which also moves",
     "dpad_left uses LEFT, which also moves",
     "dpad_right uses RIGHT, which also moves",
-    "no pause/menu button (Options)",
-    "keys not found in the sources: l1=X, l2=Z"
+    "no pause/menu button (Options)"
   ]
 }
