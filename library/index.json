@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-14T02:29:31Z",
- "count": 261,
+ "updated": "2026-12-14T05:32:48Z",
+ "count": 262,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -934,6 +934,19 @@
    "status": "read from a public controls table",
    "ps": "PS3",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "dynasty_warriors_4",
+   "name": "Dynasty Warriors 4",
+   "file": "profiles/dynasty_warriors_4.json",
+   "sha256": "4dcd362c697679ebc085997b69fd06798e0ee0c097860922bae8179f7b9e6922",
+   "exe": [
+    "Dynasty Warriors 4 Hyper.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PS2",
+   "updated": "2026-12-14"
   },
   {
    "id": "dynasty_warriors_5",
