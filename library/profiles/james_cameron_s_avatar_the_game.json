@@ -1,0 +1,177 @@
+{
+  "id": "james_cameron_s_avatar_the_game",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-20",
+  "name": "James Cameron's Avatar: The Game",
+  "playstation_version": "PS3",
+  "exe": [
+    "Avatar.exe"
+  ],
+  "steam_appid": "33280",
+  "wikidata": "Q1462437",
+  "overlay_button": "ps",
+  "config_hints": [
+    "%USERPROFILE%\\Documents\\My Games\\AVATAR\\GamerProfile.xml"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "cameron",
+      "avatar"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure mouse smoothing is disabled in GamerProfile.xml for optimal controller mapping.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/James_Cameron's_Avatar:_The_Game/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/James_Cameron's_Avatar:_The_Game"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [
+        "Jump"
+      ],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Scan zoom out",
+      "commands": [
+        "Scan zoom out"
+      ],
+      "default_key": "MINUS"
+    },
+    "square": {
+      "action": "Reload / Special attack",
+      "commands": [
+        "Reload",
+        "Special attack"
+      ],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Interact",
+      "commands": [
+        "Interact"
+      ],
+      "default_key": "F"
+    },
+    "l1": {
+      "action": "Skill 1",
+      "commands": [
+        "Skill 1"
+      ],
+      "default_key": "1"
+    },
+    "r1": {
+      "action": "Scan",
+      "commands": [
+        "Scan"
+      ],
+      "default_key": "MOUSE_MIDDLE"
+    },
+    "l2": {
+      "action": "Dodge",
+      "commands": [
+        "Dodge"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r2": {
+      "action": "Attack",
+      "commands": [
+        "Attack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "options": {
+      "action": "Game menu",
+      "commands": [
+        "Game menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "create": {
+      "action": "Quest tracker",
+      "commands": [
+        "Quest tracker"
+      ],
+      "default_key": "TAB"
+    },
+    "dpad_up": {
+      "action": "Weapon 1",
+      "commands": [
+        "Weapon 1"
+      ],
+      "default_key": "F1"
+    },
+    "dpad_right": {
+      "action": "Weapon 2",
+      "commands": [
+        "Weapon 2"
+      ],
+      "default_key": "F2"
+    },
+    "dpad_down": {
+      "action": "Weapon 3",
+      "commands": [
+        "Weapon 3"
+      ],
+      "default_key": "F3"
+    },
+    "dpad_left": {
+      "action": "Weapon 4",
+      "commands": [
+        "Weapon 4"
+      ],
+      "default_key": "F4"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "review": [
+    "keys not found in the sources: circle=MINUS, square=R, triangle=F, r1=MOUSE_MIDDLE, r2=MOUSE_LEFT"
+  ]
+}
