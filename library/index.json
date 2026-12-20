@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-20T01:27:55Z",
- "count": 253,
+ "updated": "2026-12-20T04:56:00Z",
+ "count": 254,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -1408,6 +1408,19 @@
    "status": "read from a public controls table",
    "ps": "PS1",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "james_cameron_s_avatar_the_game",
+   "name": "James Cameron's Avatar: The Game",
+   "file": "profiles/james_cameron_s_avatar_the_game.json",
+   "sha256": "d5f9e238f6cecde2f7cc56de56b29d1238baaceb8a94cc7e5342b2013c654b8f",
+   "exe": [
+    "Avatar.exe"
+   ],
+   "steam_appid": "33280",
+   "status": "made with AI",
+   "ps": "PS3",
+   "updated": "2026-12-20"
   },
   {
    "id": "jersey_devil",
