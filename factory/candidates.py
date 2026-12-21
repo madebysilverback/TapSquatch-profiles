@@ -9,6 +9,7 @@ Writes factory/candidates.json.
 
 import json
 import os
+import time
 
 from common import ROOT, get
 
@@ -34,7 +35,15 @@ LIMIT 12000
 
 
 def main():
-    data = get("https://query.wikidata.org/sparql", {"query": QUERY, "format": "json"}, timeout=120)
+    out = os.path.join(ROOT, "factory", "candidates.json")
+    try:
+        data = get("https://query.wikidata.org/sparql", {"query": QUERY, "format": "json"},
+                   timeout=180, tries=4)
+    except RuntimeError as e:
+        if os.path.exists(out):                # Wikidata had a bad moment: keep last week's list
+            print(f"Couldn't refresh the game list this time ({e}); using the saved one.")
+            return
+        raise
     games, seen = [], set()
     for row in data["results"]["bindings"]:
         qid = row["game"]["value"].rsplit("/", 1)[-1]
@@ -49,8 +58,13 @@ def main():
     old = [g for g in games if set(g["playstation"]) & {"PS1", "PS2", "PSP"}]
     new = [g for g in games if g not in old]
     ordered = old + new
-    with open(os.path.join(ROOT, "factory", "candidates.json"), "w", encoding="utf-8") as f:
+    if len(ordered) < 1000 and os.path.exists(out):
+        print(f"Wikidata only sent {len(ordered)} games (cut short?); keeping the saved list.")
+        return
+    with open(out, "w", encoding="utf-8") as f:
         json.dump(ordered, f, indent=1, ensure_ascii=False)
+    with open(os.path.join(ROOT, "factory", "candidates-date.txt"), "w") as f:
+        f.write(time.strftime("%Y-%m-%d") + "\n")
     print(f"{len(ordered)} candidate games ({len(old)} from the PS1/PS2/PSP era first)")
 
 

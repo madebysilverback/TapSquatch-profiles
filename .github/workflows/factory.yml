@@ -36,10 +36,12 @@ jobs:
           curl -sqL "https://steamcdn-a.akamaihd.net/client/installer/steamcmd_linux.tar.gz" | tar zxf -
           ./steamcmd.sh +quit || true
 
-      - name: Refresh the list of games (Mondays, or if missing)
+      - name: Refresh the list of games (weekly, or if missing)
         run: |
-          if [ ! -f factory/candidates.json ] || { [ "$(date +%u)" = "1" ] && [ "$(date +%-H)" -lt 9 ]; }; then
-            python factory/candidates.py
+          last=$(cat factory/candidates-date.txt 2>/dev/null || echo 2000-01-01)
+          age=$(( ( $(date +%s) - $(date -d "$last" +%s) ) / 86400 ))
+          if [ ! -f factory/candidates.json ] || [ "$age" -ge 7 ]; then
+            python factory/candidates.py || echo "Game list refresh failed; carrying on with the saved list."
           fi
 
       - name: Tidy the library (wrong games, duplicates)

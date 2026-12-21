@@ -1,6 +1,7 @@
 """Shared helpers for the Tapsquatch profile factory."""
 
 import hashlib
+import http.client
 import json
 import os
 import re
@@ -89,7 +90,8 @@ def get(url, params=None, timeout=40, tries=3, as_json=True):
                 data = r.read()
             time.sleep(1.0)                       # be polite to free services
             return json.loads(data) if as_json else data.decode("utf-8", "replace")
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError,
+                http.client.HTTPException, ConnectionError) as e:   # dropped connections too
             last = e
             time.sleep(3 * (i + 1))
     raise RuntimeError(f"{url[:90]}: {last}")
