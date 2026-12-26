@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T18:13:51Z",
+ "updated": "2026-12-26T19:32:49Z",
  "count": 263,
  "profiles": [
   {
@@ -1416,7 +1416,7 @@
    "id": "hydro_thunder",
    "name": "Hydro Thunder",
    "file": "profiles/hydro_thunder.json",
-   "sha256": "1d07d3d6104ae0f0e75d8d01c2e09f675d0516dc9bf5c1077a1864cee189a0f8",
+   "sha256": "add79c4f9eb8a80df5c777b5df08336eb60173c4d150fca260a48276e6c3b864",
    "exe": [
     "Hydro Thunder.exe"
    ],
