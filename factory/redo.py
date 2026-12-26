@@ -26,7 +26,7 @@ def again(old, why):
             "playstation": [old.get("playstation_version", "")]}
     keys = "; ".join(f"{b} = {m.get('action')} ({m.get('default_key')})" for b, m in old.get("buttons", {}).items()
                      if b != "ps")
-    reports = f"{why}\nThe current layout was: {keys}"
+    reports = "" if why.startswith("recheck") else f"{why}\nThe current layout was: {keys}"
     facts = run.collect(game, {})
     facts["exes"] = old.get("exe", [])
     if old.get("from_memory"):
@@ -72,6 +72,11 @@ def main():
             print(f"  - {old['name']}: kept as it is ({str(e)[:160]})")
             if str(e).startswith(("Gemini API", "Claude API")):
                 continue                                   # AI was just busy: try again next run
+            if old.get("from_memory") and (old.get("checks") or {}).get("models", 2) < 2:
+                os.remove(path)                            # never had a real second opinion, and now failed one
+                state["done"].pop(pid, None)
+                state.setdefault("memory", {})[pid] = f"{time.strftime('%Y-%m-%d')}: removed, {str(e)[:120]}"
+                print("    (removed: it failed its second opinion)")
         queue.pop(pid)
         state.setdefault("redone", {})[pid] = version           # once per version, not every run
         save_state(state)

@@ -321,7 +321,17 @@
  "rebuilds": {
   "hydro_thunder": "2026-12-26"
  },
- "redo": {},
+ "redo": {
+  "assassin_s_creed": "recheck with a different AI",
+  "call_of_duty_4_modern_warfare": "recheck with a different AI",
+  "call_of_duty_modern_warfare_3": "recheck with a different AI",
+  "far_cry_3": "recheck with a different AI",
+  "mafia_ii": "recheck with a different AI",
+  "pro_evolution_soccer_2014": "recheck with a different AI",
+  "re_volt": "recheck with a different AI",
+  "red_dead_redemption_2": "recheck with a different AI",
+  "tom_clancy_s_splinter_cell": "recheck with a different AI"
+ },
  "redone": {
   "hydro_thunder": "2026-12-26"
  },

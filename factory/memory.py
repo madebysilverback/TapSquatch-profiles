@@ -130,10 +130,10 @@ def same_key(a, b):
     return a == b or any(a in g and b in g for g in SAME_KEYS)
 
 
-def ask_second(game, ps, order, buttons, avoid):
+def ask_second(game, ps, order, buttons, avoid, strict=False):
     prompt = SECOND.format(name=game["name"], ps=ps, keys=", ".join(KEYS), buttons=", ".join(BUTTONS),
                            actions="\n".join(f"{i}. {buttons[b]['action']}" for i, b in enumerate(order, 1)))
-    reply = build.parse(build.ask_ai(prompt, avoid=avoid))
+    reply = build.parse(build.ask_ai(prompt, avoid=avoid, strict=strict))
     out = {}
     for i, b in enumerate(order, 1):
         a = (reply.get("answers") or {}).get(str(i)) or {}
@@ -176,7 +176,7 @@ def review(p, avoid, exes):
     ask = "" if exes else ('\nAlso give "exe": the exact file name of the single-player game program (not a launcher), '
                            "or null if you don't remember it.\n")
     reply = build.parse(build.ask_ai(REVIEW.format(name=p["name"], ps=p["playstation_version"], layout=layout,
-                                                   exe_question=ask), avoid=avoid))
+                                                   exe_question=ask), avoid=avoid, strict=True))
     says = reply.get("buttons") if isinstance(reply.get("buttons"), dict) else {}
     return {b: str(v).lower() for b, v in says.items()}, str(reply.get("exe") or "")
 
@@ -209,7 +209,8 @@ def make(game, exes, facts, reports=""):
         name=game["name"], ps=", ".join(game.get("playstation", [])) or "unknown", exes=", ".join(exes) or "unknown",
         pcgw=(facts.get("pcgw_text") or "(none)")[:4000], keys=", ".join(KEYS), buttons=", ".join(BUTTONS),
         reports=f"\nPLAYERS SAY THE CURRENT LAYOUT IS WRONG (fix this):\n<<<\n{reports}\n>>>\n" if reports else "")
-    reply = build.parse(build.ask_ai(prompt))
+    # the light model (biggest free allowance) writes; the stronger ones are saved for checking
+    reply = build.parse(build.ask_ai(prompt, avoid=[m for m in build.GEMINI_MODELS if "lite" not in m]))
     first = build.last_model
     if reply.get("skip"):
         raise ValueError(f"skipped by AI: {reply['skip']}")
@@ -220,7 +221,7 @@ def make(game, exes, facts, reports=""):
     if len(order) < 6:
         raise ValueError(f"only {len(order)} buttons remembered")
 
-    a2, move = ask_second(game, p["playstation_version"], order, p["buttons"], [first])
+    a2, move = ask_second(game, p["playstation_version"], order, p["buttons"], [first], strict=True)
     second = build.last_model
     answers = [a2]
     agreed, open_ = compare(p, answers)
