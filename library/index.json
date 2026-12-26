@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-26T17:35:25Z",
- "count": 254,
+ "updated": "2026-12-26T18:13:51Z",
+ "count": 263,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -86,6 +86,20 @@
    "status": "made with AI",
    "ps": "PlayStation 2",
    "updated": "2026-12-02"
+  },
+  {
+   "id": "assassin_s_creed",
+   "name": "Assassin's Creed",
+   "file": "profiles/assassin_s_creed.json",
+   "sha256": "3fb0fb6240a65f9a4ac32461da6a9d78dd8e26eb846da2e68541eae57cff3e94",
+   "exe": [
+    "AssassinsCreed_Game.exe"
+   ],
+   "steam_appid": "15100",
+   "status": "made with AI",
+   "ps": "PS3 (2008)",
+   "updated": "2026-12-26",
+   "unchecked": true
   },
   {
    "id": "assassin_s_creed_brotherhood",
@@ -389,6 +403,20 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "call_of_duty_4_modern_warfare",
+   "name": "Call of Duty 4: Modern Warfare",
+   "file": "profiles/call_of_duty_4_modern_warfare.json",
+   "sha256": "21ca1ca91826e146ea54955c271740cd2548f258b30dcd2f1b53f854931fbbc4",
+   "exe": [
+    "iw3sp.exe"
+   ],
+   "steam_appid": "7940",
+   "status": "made with AI",
+   "ps": "PS3 (2007)",
+   "updated": "2026-12-26",
+   "unchecked": true
+  },
+  {
    "id": "call_of_duty_advanced_warfare",
    "name": "Call of Duty: Advanced Warfare",
    "file": "profiles/call_of_duty_advanced_warfare.json",
@@ -413,6 +441,20 @@
    "status": "made with AI",
    "ps": "PlayStation 3",
    "updated": "2026-12-14"
+  },
+  {
+   "id": "call_of_duty_modern_warfare_3",
+   "name": "Call of Duty: Modern Warfare 3",
+   "file": "profiles/call_of_duty_modern_warfare_3.json",
+   "sha256": "7ab8c82e095d1223c206c397086b542e5124879607d9fef34c82559f44a89e4a",
+   "exe": [
+    "iw5sp.exe"
+   ],
+   "steam_appid": "115300",
+   "status": "made with AI",
+   "ps": "PS3",
+   "updated": "2026-12-26",
+   "unchecked": true
   },
   {
    "id": "call_of_duty_world_at_war",
@@ -988,6 +1030,20 @@
    "updated": "2026-12-04"
   },
   {
+   "id": "far_cry_3",
+   "name": "Far Cry 3",
+   "file": "profiles/far_cry_3.json",
+   "sha256": "2d22f7ff1685391d1e6090d3ee93c927e607ca279879787cc58dacdcda25b0a9",
+   "exe": [
+    "farcry3.exe"
+   ],
+   "steam_appid": "220240",
+   "status": "made with AI",
+   "ps": "PS3 (2012)",
+   "updated": "2026-12-26",
+   "unchecked": true
+  },
+  {
    "id": "final_fantasy_iii",
    "name": "Final Fantasy III",
    "file": "profiles/final_fantasy_iii.json",
@@ -1360,14 +1416,14 @@
    "id": "hydro_thunder",
    "name": "Hydro Thunder",
    "file": "profiles/hydro_thunder.json",
-   "sha256": "7262a2ff3518baf3875bff1ce54710361a78c0a9b7930341fdce64d6d55ace64",
+   "sha256": "1d07d3d6104ae0f0e75d8d01c2e09f675d0516dc9bf5c1077a1864cee189a0f8",
    "exe": [
     "Hydro Thunder.exe"
    ],
    "steam_appid": null,
    "status": "made with AI",
-   "ps": "PS1",
-   "updated": "2026-12-02"
+   "ps": "PS1 (2000)",
+   "updated": "2026-12-26"
   },
   {
    "id": "indiana_jones_and_the_great_circle",
@@ -1635,6 +1691,20 @@
    "status": "made with AI",
    "ps": "PlayStation 4",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "mafia_ii",
+   "name": "Mafia II",
+   "file": "profiles/mafia_ii.json",
+   "sha256": "439d1e5fe178355f40c31dba6ede09cd09f99b4f6977028661fcffe4631c5198",
+   "exe": [
+    "mafia2.exe"
+   ],
+   "steam_appid": "50130",
+   "status": "made with AI",
+   "ps": "PS3 (2010)",
+   "updated": "2026-12-26",
+   "unchecked": true
   },
   {
    "id": "magical_drop_iii",
@@ -2120,6 +2190,20 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "pro_evolution_soccer_2014",
+   "name": "Pro Evolution Soccer 2014",
+   "file": "profiles/pro_evolution_soccer_2014.json",
+   "sha256": "cadc684ee807687f57b2e715f148e42d6ebd112e1279bb456da3934eac7262b5",
+   "exe": [
+    "PES2014.exe"
+   ],
+   "steam_appid": "250870",
+   "status": "made with AI",
+   "ps": "PS2 (PES 2014)",
+   "updated": "2026-12-26",
+   "unchecked": true
+  },
+  {
    "id": "pro_evolution_soccer_6",
    "name": "Pro Evolution Soccer 6",
    "file": "profiles/pro_evolution_soccer_6.json",
@@ -2278,6 +2362,21 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "re_volt",
+   "name": "Re-Volt",
+   "file": "profiles/re_volt.json",
+   "sha256": "dac02abea8fe14076e720d83ed05aac19d0c9201f72adc121c83faa15f3073fa",
+   "exe": [
+    "Re-Volt.exe",
+    "revolt.exe"
+   ],
+   "steam_appid": "287310",
+   "status": "made with AI",
+   "ps": "PS1 (1999)",
+   "updated": "2026-12-26",
+   "unchecked": true
+  },
+  {
    "id": "red_dead_redemption",
    "name": "Red Dead Redemption",
    "file": "profiles/red_dead_redemption.json",
@@ -2289,6 +2388,20 @@
    "status": "made with AI",
    "ps": "PlayStation 3",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "red_dead_redemption_2",
+   "name": "Red Dead Redemption 2",
+   "file": "profiles/red_dead_redemption_2.json",
+   "sha256": "cc84bf4ae9a042a0d7da26137975ac6c9ee5d6e664a4dc65e2a71f2aa77209ea",
+   "exe": [
+    "PlayRDR2.exe"
+   ],
+   "steam_appid": "1174180",
+   "status": "made with AI",
+   "ps": "PS4",
+   "updated": "2026-12-26",
+   "unchecked": true
   },
   {
    "id": "resident_evil",
@@ -3002,6 +3115,20 @@
    "status": "made with AI",
    "ps": "PlayStation 3",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "tom_clancy_s_splinter_cell",
+   "name": "Tom Clancy's Splinter Cell",
+   "file": "profiles/tom_clancy_s_splinter_cell.json",
+   "sha256": "82fb54a0bf98b04c86af6e46ff350fcd68d427febdb99c2dccc13e20fc0230d6",
+   "exe": [
+    "splintercell.exe"
+   ],
+   "steam_appid": "13560",
+   "status": "made with AI",
+   "ps": "PS2",
+   "updated": "2026-12-26",
+   "unchecked": true
   },
   {
    "id": "tomb_raider",
