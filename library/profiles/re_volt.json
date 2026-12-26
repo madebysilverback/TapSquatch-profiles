@@ -1,0 +1,107 @@
+{
+  "id": "re_volt",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Re-Volt",
+  "playstation_version": "PS1 (1999)",
+  "exe": [
+    "Re-Volt.exe",
+    "revolt.exe"
+  ],
+  "steam_appid": "287310",
+  "wikidata": "Q1065861",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "volt"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Maps the classic PS1 layout to Re-Volt's default keyboard controls.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Re-Volt"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Accelerate",
+      "commands": [],
+      "default_key": "UP"
+    },
+    "square": {
+      "action": "Brake / Reverse",
+      "commands": [],
+      "default_key": "DOWN"
+    },
+    "triangle": {
+      "action": "Use Weapon",
+      "commands": [],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Reset Car",
+      "commands": [],
+      "default_key": "R"
+    },
+    "r1": {
+      "action": "Horn",
+      "commands": [],
+      "default_key": "H"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [],
+      "default_key": "ESCAPE",
+      "check": true
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "UP",
+    "down_commands": [],
+    "down_default": "DOWN",
+    "left_commands": [],
+    "left_default": "LEFT",
+    "right_commands": [],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 5,
+    "ai_asked": 5,
+    "models": 1,
+    "to_check": [],
+    "play_test": "passed"
+  },
+  "review": [
+    "cross uses UP, which also moves",
+    "square uses DOWN, which also moves"
+  ]
+}

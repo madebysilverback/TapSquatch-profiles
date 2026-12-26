@@ -2,9 +2,9 @@
   "id": "hydro_thunder",
   "format": 2,
   "status": "made with AI",
-  "updated": "2026-12-02",
+  "updated": "2026-12-26",
   "name": "Hydro Thunder",
-  "playstation_version": "PS1",
+  "playstation_version": "PS1 (2000)",
   "exe": [
     "Hydro Thunder.exe"
   ],
@@ -24,7 +24,7 @@
       "localization"
     ]
   },
-  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Press F2 during a race to access settings and rebind controls if needed.",
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Press F2 during the game to access keyboard and controller configuration menus.",
   "sources": {
     "strategywiki": "https://strategywiki.org/wiki/Hydro_Thunder/Controls",
     "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Hydro_Thunder"
@@ -35,14 +35,17 @@
     "cross": {
       "action": "Accelerate",
       "commands": [
-        "Accelerate"
+        "Accelerate",
+        "Throttle",
+        "Forward"
       ],
       "default_key": "S"
     },
     "square": {
       "action": "Brake",
       "commands": [
-        "Brake"
+        "Brake",
+        "Reverse"
       ],
       "default_key": "D"
     },
@@ -54,17 +57,18 @@
       "default_key": "V"
     },
     "triangle": {
-      "action": "Camera 1",
+      "action": "Camera",
       "commands": [
-        "Camera 1",
-        "Camera 2",
-        "Camera 3"
+        "Camera",
+        "Change Camera",
+        "View"
       ],
       "default_key": "F"
     },
     "options": {
       "action": "Pause Game",
       "commands": [
+        "Pause",
         "Pause Game"
       ],
       "default_key": "NUMPAD_ENTER"
@@ -84,21 +88,25 @@
       "rezero_on_release": true
     },
     "up_commands": [
-      "Steer Boat"
+      "Up"
     ],
-    "up_default": "NONE",
+    "up_default": "UP",
     "down_commands": [
-      "Steer Boat"
+      "Down"
     ],
-    "down_default": "NONE",
+    "down_default": "DOWN",
     "left_commands": [
-      "Steer Boat"
+      "Steer Left",
+      "SteerLeft",
+      "Left"
     ],
-    "left_default": "NONE",
+    "left_default": "LEFT",
     "right_commands": [
-      "Steer Boat"
+      "Steer Right",
+      "SteerRight",
+      "Right"
     ],
-    "right_default": "NONE"
+    "right_default": "RIGHT"
   },
   "right_stick": {
     "mode": "none",
@@ -108,6 +116,7 @@
     "invert_y": false
   },
   "review": [
-    "no pause/menu button (Options)"
+    "no pause/menu button (Options)",
+    "keys not found in the sources: square=D, triangle=F"
   ]
 }

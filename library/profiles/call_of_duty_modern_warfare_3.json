@@ -1,0 +1,152 @@
+{
+  "id": "call_of_duty_modern_warfare_3",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Call of Duty: Modern Warfare 3",
+  "playstation_version": "PS3",
+  "exe": [
+    "iw5sp.exe"
+  ],
+  "steam_appid": "115300",
+  "wikidata": "Q486233",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "warfare",
+      "3"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Ensure MW3GamepadFix is configured to use PlayStation prompts for the best experience.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Call_of_Duty:_Modern_Warfare_3"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Stance / Change Stance",
+      "commands": [
+        "+gostand"
+      ],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "circle": {
+      "action": "Crouch / Prone",
+      "commands": [
+        "togglecrouch"
+      ],
+      "default_key": "LCTRL"
+    },
+    "square": {
+      "action": "Reload",
+      "commands": [
+        "+reload"
+      ],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Switch Weapon",
+      "commands": [
+        "weapnext"
+      ],
+      "default_key": "Q"
+    },
+    "l1": {
+      "action": "Tactical Grenade",
+      "commands": [
+        "+smoke"
+      ],
+      "default_key": "F"
+    },
+    "r1": {
+      "action": "Lethal Grenade",
+      "commands": [
+        "+frag"
+      ],
+      "default_key": "G"
+    },
+    "l2": {
+      "action": "Aim Down Sight",
+      "commands": [
+        "+speed_throw"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Fire",
+      "commands": [
+        "+attack"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l3": {
+      "action": "Sprint / Hold Breath",
+      "commands": [
+        "+sprint"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r3": {
+      "action": "Melee Attack",
+      "commands": [
+        "+melee"
+      ],
+      "default_key": "V"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [],
+      "default_key": "ESCAPE",
+      "check": true
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 9,
+    "ai_asked": 10,
+    "models": 1,
+    "to_check": [
+      "cross"
+    ],
+    "play_test": "passed"
+  },
+  "review": []
+}

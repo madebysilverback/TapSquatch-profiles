@@ -1,0 +1,128 @@
+{
+  "id": "tom_clancy_s_splinter_cell",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Tom Clancy's Splinter Cell",
+  "playstation_version": "PS2",
+  "exe": [
+    "splintercell.exe"
+  ],
+  "steam_appid": "13560",
+  "wikidata": "Q377242",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "splinter",
+      "cell"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Maps the DualSense to classic Splinter Cell PC layout matching the PS2 version.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Splinter_Cell"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Action / Interact",
+      "commands": [],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Crouch",
+      "commands": [],
+      "default_key": "C"
+    },
+    "square": {
+      "action": "Reload / Use Item",
+      "commands": [],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Inventory / Quick Slot",
+      "commands": [],
+      "default_key": "I"
+    },
+    "r1": {
+      "action": "Shoot / Attack",
+      "commands": [],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l1": {
+      "action": "Aim / Precision Mode",
+      "commands": [],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [],
+      "default_key": "ESCAPE",
+      "check": true,
+      "menu": "toggle"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "menu_mode": {
+    "start_in_menu": true,
+    "buttons": {
+      "triangle": {
+        "key": "ENTER",
+        "action": "Continue",
+        "leave": true
+      },
+      "options": {
+        "key": "ESCAPE",
+        "action": "Back to the game",
+        "leave": true
+      }
+    }
+  },
+  "tips": [
+    "When the game itself starts (not the menus), press Triangle to switch to game controls."
+  ],
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 6,
+    "ai_asked": 6,
+    "models": 1,
+    "to_check": [],
+    "play_test": "passed"
+  },
+  "review": []
+}

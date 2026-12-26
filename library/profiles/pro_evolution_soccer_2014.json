@@ -1,0 +1,111 @@
+{
+  "id": "pro_evolution_soccer_2014",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Pro Evolution Soccer 2014",
+  "playstation_version": "PS2 (PES 2014)",
+  "exe": [
+    "PES2014.exe"
+  ],
+  "steam_appid": "250870",
+  "wikidata": "Q7246721",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "soccer",
+      "2014"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Maps the DualSense to the PC version's default keyboard settings for PES 2014.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Pro_Evolution_Soccer_2014"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Short Pass / Confirm",
+      "commands": [],
+      "default_key": "X"
+    },
+    "circle": {
+      "action": "Long Pass / Cancel",
+      "commands": [],
+      "default_key": "D"
+    },
+    "square": {
+      "action": "Shoot",
+      "commands": [],
+      "default_key": "A"
+    },
+    "triangle": {
+      "action": "Through Ball",
+      "commands": [],
+      "default_key": "W"
+    },
+    "l1": {
+      "action": "Manual Control / Modifier",
+      "commands": [],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Sprint",
+      "commands": [],
+      "default_key": "E"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [],
+      "default_key": "ESCAPE",
+      "check": true
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "UP",
+    "down_commands": [],
+    "down_default": "DOWN",
+    "left_commands": [],
+    "left_default": "LEFT",
+    "right_commands": [],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 6,
+    "ai_asked": 6,
+    "models": 1,
+    "to_check": [],
+    "play_test": "passed"
+  },
+  "review": [
+    "movement keys not agreed"
+  ]
+}
