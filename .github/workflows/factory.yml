@@ -8,6 +8,9 @@ on:
       count:
         description: "How many new games to try"
         default: "150"
+      minutes:
+        description: "Minutes for AI-written layouts"
+        default: "60"
 
 permissions:
   contents: write
@@ -67,7 +70,7 @@ jobs:
       - name: AI-written layouts for well-known games (each one double-checked and play tested)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python factory/memory.py --target 200 --minutes 60
+        run: python factory/memory.py --target 200 --minutes "${{ github.event.inputs.minutes || '60' }}"
 
       - name: Make profiles
         env:

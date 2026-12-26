@@ -7,8 +7,12 @@ nothing on the web backs it up, every layout goes through these checks first:
   1. Second opinion: a different AI model is asked for the same game's PC keys
      and PlayStation buttons WITHOUT seeing the first answer. Where the two
      disagree, a third answer decides. Too much disagreement = not published.
+     Then a strict reviewer looks at the finished layout: buttons it calls
+     wrong are left out, and more than 2 wrong = not published.
   2. The usual checks (known keys, main actions, pause button, no clashes).
-  3. The program's file name must come from Steam, not from the AI.
+  3. The program's file name comes from Steam. Only if Steam lists just a
+     launcher may two AI answers that match exactly name it instead.
+     Online/multiplayer programs are never used (anti-cheat).
   4. Robot play test (playtest.py): every button is pressed in Tapsquatch's
      own code.
 
@@ -40,6 +44,8 @@ ONLINE = re.compile(r"\b(fortnite|roblox|valorant|apex legends|siege|overwatch|c
                     r"fifa|ea sports fc|street fighter|tekken 8|naraka|among us|marvel rivals|online)\b", re.I)
 # Program names many games share: they'd switch the wrong layout on.
 NOT_A_GAME = re.compile(r"launch|setup|config|settings|unins|crash|redist|updater|editor|server|benchmark|"
+                        r"\bmod|modmanager|moduploader|tool|dedicated|"
+                        r"mp\d*(_ship)?\.exe$|[_-]mp\d*[_.]|multiplayer|"       # online versions: anti-cheat
                         r"^(game|start|play|main|app|run|steam|dosbox|scummvm|ePSXe|javaw?)\.exe$", re.I)
 
 WRITE = """You know a lot about PlayStation and PC games. Write a controller profile for Tapsquatch, a free
@@ -68,6 +74,7 @@ Rules:
 Reply with ONLY this JSON:
 {{
   "playstation_version": "PS2 (2004)",
+  "exe": "exact file name of the single-player game program, or null if you don't remember it",
   "buttons": {{
     "<one of {buttons}>": {{"action": "Jump", "commands": [], "default_key": "SPACE", "sure": true}}
   }},
@@ -95,6 +102,26 @@ Buttons must be one of: {buttons}
 Reply with ONLY this JSON:
 {{"answers": {{"1": {{"key": "SPACE", "button": "cross"}}}}, "move": ["W", "S", "A", "D"]}}"""
 
+REVIEW = """You check controller layouts for PC games before they go to players. Be strict: a wrong button
+is much worse than a missing one, and layouts that mix up two versions of a game are common mistakes.
+
+GAME: {name}
+PLAYSTATION VERSION: {ps}
+
+LAYOUT (PlayStation button: action [default PC key]):
+{layout}
+
+For each button decide from what you remember about THIS game:
+- "right": you remember this action on this PlayStation button AND this default PC key
+- "wrong": the PlayStation button or the PC key is different, or the action isn't in the game
+- "unsure": you don't remember
+Look at the layout as a whole too: aim and fire should be on a matching pair (L1+R1 or L2+R2), one action
+shouldn't appear twice, and foot and vehicle controls shouldn't be mixed on the same button by accident.
+{exe_question}
+Reply with ONLY this JSON:
+{{"buttons": {{"cross": "right"}}, "exe": null}}"""
+
+TAKEN = set()          # program names other layouts already use
 SAME_KEYS = [{"LSHIFT", "RSHIFT"}, {"LCTRL", "RCTRL"}, {"LALT", "RALT"}, {"ENTER", "NUMPAD_ENTER"}]
 DIRS = ("up", "down", "left", "right")
 
@@ -143,6 +170,28 @@ def compare(profile, answers):
     return agreed, open_
 
 
+def review(p, avoid, exes):
+    """A last look at the whole layout by a strict reviewer: {button: verdict}, and the program name if asked."""
+    layout = "\n".join(f"{b}: {m['action']} [{m['default_key']}]" for b, m in p["buttons"].items() if b != "ps")
+    ask = "" if exes else ('\nAlso give "exe": the exact file name of the single-player game program (not a launcher), '
+                           "or null if you don't remember it.\n")
+    reply = build.parse(build.ask_ai(REVIEW.format(name=p["name"], ps=p["playstation_version"], layout=layout,
+                                                   exe_question=ask), avoid=avoid))
+    says = reply.get("buttons") if isinstance(reply.get("buttons"), dict) else {}
+    return {b: str(v).lower() for b, v in says.items()}, str(reply.get("exe") or "")
+
+
+def tidy(p):
+    """No empty buttons, and always a pause button (Escape pauses or backs out in nearly every PC game)."""
+    btns = p["buttons"]
+    for b in [b for b, m in btns.items() if b != "ps" and m.get("default_key", "NONE") == "NONE"]:
+        del btns[b]
+    if not any(m.get("default_key") == "ESCAPE" for b, m in btns.items() if b in ("options", "create")):
+        if "options" in btns and "create" not in btns:
+            btns["create"] = btns.pop("options")
+        btns["options"] = {"action": "Pause menu", "commands": [], "default_key": "ESCAPE", "check": True}
+
+
 def fix_double_keys(profile):
     """Two buttons on one key can be right (context actions), but it's marked for checking."""
     used = {}
@@ -156,17 +205,16 @@ def fix_double_keys(profile):
 
 
 def make(game, exes, facts, reports=""):
-    if not exes:
-        raise ValueError("no program file from Steam")
     prompt = WRITE.format(
-        name=game["name"], ps=", ".join(game.get("playstation", [])) or "unknown", exes=", ".join(exes),
+        name=game["name"], ps=", ".join(game.get("playstation", [])) or "unknown", exes=", ".join(exes) or "unknown",
         pcgw=(facts.get("pcgw_text") or "(none)")[:4000], keys=", ".join(KEYS), buttons=", ".join(BUTTONS),
         reports=f"\nPLAYERS SAY THE CURRENT LAYOUT IS WRONG (fix this):\n<<<\n{reports}\n>>>\n" if reports else "")
     reply = build.parse(build.ask_ai(prompt))
     first = build.last_model
     if reply.get("skip"):
         raise ValueError(f"skipped by AI: {reply['skip']}")
-    reply["exe"] = exes
+    own_exe = os.path.basename(str(reply.get("exe") or "").replace("\\", "/"))
+    reply["exe"] = exes or [own_exe]
     p = build.to_profile(game, {**facts, "exes": exes}, reply)
     order = [b for b, m in p["buttons"].items() if b != "ps" and m["default_key"] != "NONE"]
     if len(order) < 6:
@@ -191,6 +239,32 @@ def make(game, exes, facts, reports=""):
         for d in DIRS:
             ls[f"{d}_default"] = d.upper()
     move_ok = bool(move) and set(move) == {ls[f"{d}_default"] for d in DIRS}
+    for b in open_:                                            # don't publish what nobody could back up
+        if b in p["buttons"] and len(open_) > 0 and not any(a.get(b, (None, None))[0] and same_key(
+                a[b][0], p["buttons"][b]["default_key"]) for a in answers):
+            del p["buttons"][b]
+    verdicts, exe2 = review(p, [first], exes)
+    wrong = [b for b, v in verdicts.items() if v == "wrong" and b in p["buttons"] and b != "ps"]
+    sure = [b for b in agreed if b in p["buttons"] and verdicts.get(b) == "right"]
+    if len(wrong) > 2:
+        raise ValueError(f"the reviewer found {len(wrong)} wrong buttons")
+    for b in wrong:
+        del p["buttons"][b]
+    left = [b for b in p["buttons"] if b != "ps"]
+    if len(sure) < 5 or len(sure) < len(left) * 0.7:
+        raise ValueError(f"only {len(sure)} of {len(left)} buttons passed every check")
+    for b in left:
+        if b in sure:
+            p["buttons"][b].pop("check", None)
+        else:
+            p["buttons"][b]["check"] = True
+    if not exes:
+        if not own_exe or own_exe.lower() != exe2.lower() or not own_exes([own_exe], TAKEN):
+            raise ValueError("no usable program file name")
+        p["exe"] = [own_exe]
+    open_ = [b for b in left if b not in sure]
+    order, agreed = left, sure
+    tidy(p)
     fix_double_keys(p)
     if reply.get("mouse_menus", True):
         p["menu_mode"] = {"start_in_menu": True, "buttons": {
@@ -258,7 +332,8 @@ def main():
         return
     names = {norm_name(p.get("name")) for p in lib.values()}
     steam = {str(p["steam_appid"]) for p in lib.values() if p.get("steam_appid")}
-    taken = {e.lower() for p in lib.values() for e in p.get("exe", [])}
+    taken = TAKEN
+    taken |= {e.lower() for p in lib.values() for e in p.get("exe", [])}
     with open(os.path.join(ROOT, "factory", "candidates.json"), encoding="utf-8") as f:
         candidates = json.load(f)
     todo = []
@@ -283,13 +358,14 @@ def main():
                 break
         gid = slug(g["name"])
         try:
-            files = own_exes(exes.get(str(g["steam_appid"]), []), taken)
-            if not files:
-                raise ValueError("no usable program file from Steam")
+            steam_files = exes.get(str(g["steam_appid"]), [])
+            files = own_exes(steam_files, taken)
+            if not files and any(os.path.basename(e.replace("\\", "/")).lower() in taken for e in steam_files):
+                raise ValueError("shares its program file with a game already in the library")
             url, text, native = sources.pcgamingwiki(g["name"], g.get("pcgw"))
             p = make(g, files, {"pcgw_url": url, "pcgw_text": text, "native": native})
             write_profile(p)
-            taken |= {e.lower() for e in files}
+            taken |= {e.lower() for e in p["exe"]}
             tried[gid] = f"{today}: added"
             state["done"][gid] = today
             state["skipped"].pop(gid, None)

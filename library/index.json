@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-26T17:33:59Z",
- "count": 276,
+ "updated": "2026-12-26T17:35:25Z",
+ "count": 254,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -43,20 +43,6 @@
    "status": "made with AI",
    "ps": "PS2",
    "updated": "2026-12-01"
-  },
-  {
-   "id": "alice_madness_returns",
-   "name": "Alice: Madness Returns",
-   "file": "profiles/alice_madness_returns.json",
-   "sha256": "fcce167f9c8dd59dd37eb0449311a9c6fff5122f6b2a5f448bd2617562f7358a",
-   "exe": [
-    "AliceMadnessReturns.exe"
-   ],
-   "steam_appid": "19680",
-   "status": "made with AI",
-   "ps": "PS3 (2011)",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "aliens_vs_predator",
@@ -113,62 +99,6 @@
    "status": "made with AI",
    "ps": "PS3",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "assassin_s_creed_ii",
-   "name": "Assassin's Creed II",
-   "file": "profiles/assassin_s_creed_ii.json",
-   "sha256": "678e1102d57eef97e8370c126f53afbd076216e4922107a91712f7100d4842f3",
-   "exe": [
-    "AssassinsCreedIIGame.exe"
-   ],
-   "steam_appid": "33230",
-   "status": "made with AI",
-   "ps": "PS3 (2009)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
-   "id": "assassin_s_creed_iii",
-   "name": "Assassin's Creed III",
-   "file": "profiles/assassin_s_creed_iii.json",
-   "sha256": "8e998f4acbfffd426c473025c0f771105418a06060623624aa6a8f38a9987c82",
-   "exe": [
-    "AC3SP.exe"
-   ],
-   "steam_appid": "208480",
-   "status": "made with AI",
-   "ps": "PS3 (2012)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
-   "id": "assassin_s_creed_iv_black_flag",
-   "name": "Assassin's Creed IV: Black Flag",
-   "file": "profiles/assassin_s_creed_iv_black_flag.json",
-   "sha256": "9ddd341a182ce665e7ad2a09daa338addcfeaa5965bd58b9bd15d42318971ed2",
-   "exe": [
-    "AC4BFSP.exe"
-   ],
-   "steam_appid": "242050",
-   "status": "made with AI",
-   "ps": "PS4 (2013)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
-   "id": "assassin_s_creed_unity",
-   "name": "Assassin's Creed Unity",
-   "file": "profiles/assassin_s_creed_unity.json",
-   "sha256": "d592b46c6536ecaec33ca5d549b5140af8f2804e817d3e8e5e81323f22236759",
-   "exe": [
-    "ACU.exe"
-   ],
-   "steam_appid": "289650",
-   "status": "made with AI",
-   "ps": "PS4 (2014)",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "avatar_the_last_airbender",
@@ -459,21 +389,6 @@
    "updated": "2026-12-03"
   },
   {
-   "id": "call_of_duty_4_modern_warfare",
-   "name": "Call of Duty 4: Modern Warfare",
-   "file": "profiles/call_of_duty_4_modern_warfare.json",
-   "sha256": "986fcf8d6a29704b5f639f73867946add99970f518b0bcd015958ee45e3c1b18",
-   "exe": [
-    "iw3mp.exe",
-    "iw3sp.exe"
-   ],
-   "steam_appid": "7940",
-   "status": "made with AI",
-   "ps": "PS3 (2007)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
    "id": "call_of_duty_advanced_warfare",
    "name": "Call of Duty: Advanced Warfare",
    "file": "profiles/call_of_duty_advanced_warfare.json",
@@ -514,20 +429,6 @@
    "updated": "2026-12-03"
   },
   {
-   "id": "call_of_duty_wwii",
-   "name": "Call of Duty: WWII",
-   "file": "profiles/call_of_duty_wwii.json",
-   "sha256": "009b26407679114202cf134f15b61a8be8294cf753f3310d66432a13ba1b8fea",
-   "exe": [
-    "s2_sp64_ship.exe"
-   ],
-   "steam_appid": "476600",
-   "status": "made with AI",
-   "ps": "PS4",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
    "id": "cars",
    "name": "Cars",
    "file": "profiles/cars.json",
@@ -552,22 +453,6 @@
    "status": "made with AI",
    "ps": "PlayStation 3",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "cave_story",
-   "name": "Cave Story",
-   "file": "profiles/cave_story.json",
-   "sha256": "b22f0f0eae99f05fcec463727653c8cca328f2955d19c27d8503230572cfa62f",
-   "exe": [
-    "CSPlusModManager.exe",
-    "CSPlusModUploader.exe",
-    "CaveStory+.exe"
-   ],
-   "steam_appid": "200900",
-   "status": "made with AI",
-   "ps": "PSP (2004)",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "chrono_cross",
@@ -958,20 +843,6 @@
    "updated": "2026-12-03"
   },
   {
-   "id": "driver_parallel_lines",
-   "name": "Driver: Parallel Lines",
-   "file": "profiles/driver_parallel_lines.json",
-   "sha256": "20e42fb8517785ccf5da6554f21fa82848e82888baeb3e193e5367ac647d15c1",
-   "exe": [
-    "DriverParallelLines.exe"
-   ],
-   "steam_appid": "21780",
-   "status": "made with AI",
-   "ps": "PS2 (2006)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
    "id": "duke_nukem_3d",
    "name": "Duke Nukem 3D",
    "file": "profiles/duke_nukem_3d.json",
@@ -1115,48 +986,6 @@
    "status": "made with AI",
    "ps": "PS3",
    "updated": "2026-12-04"
-  },
-  {
-   "id": "far_cry_4",
-   "name": "Far Cry 4",
-   "file": "profiles/far_cry_4.json",
-   "sha256": "8219212b26c54fe98a32de68d9008aac7fa38e16be723d888cf015e16cc43f72",
-   "exe": [
-    "FarCry4.exe"
-   ],
-   "steam_appid": "298110",
-   "status": "made with AI",
-   "ps": "PS4 (2014)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
-   "id": "far_cry_5",
-   "name": "Far Cry 5",
-   "file": "profiles/far_cry_5.json",
-   "sha256": "6d0cac389a162a130d7016843513445ca970996437c87b8021064a2bdff8ff65",
-   "exe": [
-    "FarCry5.exe"
-   ],
-   "steam_appid": "552520",
-   "status": "made with AI",
-   "ps": "PS4 (2016)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
-   "id": "far_cry_6",
-   "name": "Far Cry 6",
-   "file": "profiles/far_cry_6.json",
-   "sha256": "beafe57bf12b2e6b89a4e4ce81b319859b42b0b91e288f55002eeb88fcfc1a8d",
-   "exe": [
-    "FarCry6.exe"
-   ],
-   "steam_appid": "2369390",
-   "status": "made with AI",
-   "ps": "PS5 (2020)",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "final_fantasy_iii",
@@ -1541,20 +1370,6 @@
    "updated": "2026-12-02"
   },
   {
-   "id": "indiana_jones_and_the_emperor_s_tomb",
-   "name": "Indiana Jones and the Emperor's Tomb",
-   "file": "profiles/indiana_jones_and_the_emperor_s_tomb.json",
-   "sha256": "5332e7fd076336742fa610f7b87796c7acfa958a4c1a1b5cc8432c82a6cd210d",
-   "exe": [
-    "indy.exe"
-   ],
-   "steam_appid": "560430",
-   "status": "made with AI",
-   "ps": "PS2 (2003)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
    "id": "indiana_jones_and_the_great_circle",
    "name": "Indiana Jones and the Great Circle",
    "file": "profiles/indiana_jones_and_the_great_circle.json",
@@ -1658,20 +1473,6 @@
    "status": "made with AI",
    "ps": "PS1",
    "updated": "2026-12-01"
-  },
-  {
-   "id": "lego_batman_2_dc_super_heroes",
-   "name": "Lego Batman 2: DC Super Heroes",
-   "file": "profiles/lego_batman_2_dc_super_heroes.json",
-   "sha256": "3452370a10535c3898b028d84c71643c34079cbbe7f2747d6d5a6e2740a4b235",
-   "exe": [
-    "LEGOBatman2.exe"
-   ],
-   "steam_appid": "213330",
-   "status": "made with AI",
-   "ps": "PS3 (2012)",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "lego_batman_3_beyond_gotham",
@@ -1779,20 +1580,6 @@
    "updated": "2026-12-01"
   },
   {
-   "id": "lego_star_wars_the_complete_saga",
-   "name": "Lego Star Wars: The Complete Saga",
-   "file": "profiles/lego_star_wars_the_complete_saga.json",
-   "sha256": "11fcdcbfbd9353ae15c4265793dd6c4ee10fa1b6c9421e74efcb6549057ca7b8",
-   "exe": [
-    "LEGOStarWarsSaga.exe"
-   ],
-   "steam_appid": "32440",
-   "status": "made with AI",
-   "ps": "PS3 (2007)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
    "id": "limbo",
    "name": "Limbo",
    "file": "profiles/limbo.json",
@@ -1848,20 +1635,6 @@
    "status": "made with AI",
    "ps": "PlayStation 4",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "mafia_ii",
-   "name": "Mafia II",
-   "file": "profiles/mafia_ii.json",
-   "sha256": "8e9fa3eb058377b1dbbb666036e4f1c4b6a3824de215d932900afeb9a90bed3b",
-   "exe": [
-    "mafia2.exe"
-   ],
-   "steam_appid": "50130",
-   "status": "made with AI",
-   "ps": "PS3 (2010)",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "magical_drop_iii",
@@ -2150,20 +1923,6 @@
    "updated": "2026-12-01"
   },
   {
-   "id": "no_man_s_sky",
-   "name": "No Man's Sky",
-   "file": "profiles/no_man_s_sky.json",
-   "sha256": "1f912d0d28bc026c8cfe194fadd9777c1b088c1e38b4a62ec3eb6086bfdbe570",
-   "exe": [
-    "NMS.exe"
-   ],
-   "steam_appid": "275850",
-   "status": "made with AI",
-   "ps": "PS5 (2020)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
    "id": "no_more_heroes",
    "name": "No More Heroes",
    "file": "profiles/no_more_heroes.json",
@@ -2361,34 +2120,6 @@
    "updated": "2026-11-27"
   },
   {
-   "id": "pro_evolution_soccer_2013",
-   "name": "Pro Evolution Soccer 2013",
-   "file": "profiles/pro_evolution_soccer_2013.json",
-   "sha256": "2746e0053de529d101d3ebaea13c451b381caaba449d89765086e07a57666558",
-   "exe": [
-    "PES2013.exe"
-   ],
-   "steam_appid": "221430",
-   "status": "made with AI",
-   "ps": "PS3 (2012)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
-   "id": "pro_evolution_soccer_2014",
-   "name": "Pro Evolution Soccer 2014",
-   "file": "profiles/pro_evolution_soccer_2014.json",
-   "sha256": "a6364193ed81a307b5ce8f9b7d961634e55b5ad4eb8f1c20ce2fa7d7463cbeb5",
-   "exe": [
-    "PES2014.exe"
-   ],
-   "steam_appid": "250870",
-   "status": "made with AI",
-   "ps": "PS2 (PES 2014)",
-   "updated": "2026-12-26",
-   "unchecked": true
-  },
-  {
    "id": "pro_evolution_soccer_6",
    "name": "Pro Evolution Soccer 6",
    "file": "profiles/pro_evolution_soccer_6.json",
@@ -2558,20 +2289,6 @@
    "status": "made with AI",
    "ps": "PlayStation 3",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "red_dead_redemption_2",
-   "name": "Red Dead Redemption 2",
-   "file": "profiles/red_dead_redemption_2.json",
-   "sha256": "f05ce63df1351f633aa8d74e9671448af691fec26c328f3e53932eaff9a69a0e",
-   "exe": [
-    "PlayRDR2.exe"
-   ],
-   "steam_appid": "1174180",
-   "status": "made with AI",
-   "ps": "PS4 (2018)",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "resident_evil",
@@ -3037,20 +2754,6 @@
    "status": "made with AI",
    "ps": "PS2",
    "updated": "2026-12-13"
-  },
-  {
-   "id": "stardew_valley",
-   "name": "Stardew Valley",
-   "file": "profiles/stardew_valley.json",
-   "sha256": "9c4a667c34c0e953bb65e2bcc164768e357e72028b036779f9928c93ecf921ff",
-   "exe": [
-    "Stardew Valley.exe"
-   ],
-   "steam_appid": "413150",
-   "status": "made with AI",
-   "ps": "PS4 (2017)",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "starlink_battle_for_atlas",
@@ -3592,20 +3295,6 @@
    "status": "made with AI",
    "ps": "PlayStation 3",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "worms_world_party",
-   "name": "Worms World Party",
-   "file": "profiles/worms_world_party.json",
-   "sha256": "f9a4fd7661781b8844f89c26e6e58b456994604be1a4623be5f4a8d715219d3a",
-   "exe": [
-    "w2.exe"
-   ],
-   "steam_appid": "270910",
-   "status": "made with AI",
-   "ps": "PS1",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "x_blades",

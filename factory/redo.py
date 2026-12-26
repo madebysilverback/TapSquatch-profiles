@@ -70,6 +70,8 @@ def main():
             break
         except Exception as e:  # noqa: BLE001
             print(f"  - {old['name']}: kept as it is ({str(e)[:160]})")
+            if str(e).startswith(("Gemini API", "Claude API")):
+                continue                                   # AI was just busy: try again next run
         queue.pop(pid)
         state.setdefault("redone", {})[pid] = version           # once per version, not every run
         save_state(state)
