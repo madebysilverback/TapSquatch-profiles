@@ -26,10 +26,14 @@ def ai_available():
     return bool(os.environ.get("GEMINI_API_KEY") or os.environ.get("ANTHROPIC_API_KEY"))
 
 
-def ask_ai(prompt):
-    """Free Gemini key first; a paid Claude key only if that's all there is."""
+last_model = None          # which model gave the last answer (so a second opinion can come from another)
+
+
+def ask_ai(prompt, avoid=()):
+    """Free Gemini key first; a paid Claude key only if that's all there is.
+    avoid: models not to ask, when a different one is available (for second opinions)."""
     if os.environ.get("GEMINI_API_KEY"):
-        return ask_gemini(prompt, os.environ["GEMINI_API_KEY"])
+        return ask_gemini(prompt, os.environ["GEMINI_API_KEY"], avoid)
     if os.environ.get("ANTHROPIC_API_KEY"):
         return ask_claude(prompt, os.environ["ANTHROPIC_API_KEY"])
     raise RuntimeError("no AI key set")
@@ -43,12 +47,15 @@ def all_used_up():
         and all(m in _used_up for m in GEMINI_MODELS)
 
 
-def ask_gemini(prompt, key):
-    for model in GEMINI_MODELS:
+def ask_gemini(prompt, key, avoid=()):
+    global last_model
+    for model in [m for m in GEMINI_MODELS if m not in avoid] + [m for m in GEMINI_MODELS if m in avoid]:
         if model in _used_up:
             continue
         try:
-            return _gemini_once(prompt, key, model)
+            answer = _gemini_once(prompt, key, model)
+            last_model = model
+            return answer
         except AIUsedUp:
             _used_up.add(model)
             print(f"    (free daily allowance used up on {model}, moving to the next model)")

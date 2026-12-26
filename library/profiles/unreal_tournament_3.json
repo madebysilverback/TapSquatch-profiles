@@ -2,7 +2,7 @@
   "id": "unreal_tournament_3",
   "format": 2,
   "status": "made with AI",
-  "updated": "2026-12-03",
+  "updated": "2026-12-26",
   "name": "Unreal Tournament 3",
   "playstation_version": "PS3",
   "exe": [
@@ -171,7 +171,7 @@
     "right_commands": [
       "StrafeRight"
     ],
-    "right_default": "S"
+    "right_default": "D"
   },
   "right_stick": {
     "mode": "mouse",

@@ -19,9 +19,15 @@ concurrency:
 jobs:
   make-profiles:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v5
+
+      - name: Get the app's code (for the robot play test)
+        uses: actions/checkout@v5
+        with:
+          repository: madebysilverback/TapSquatch
+          path: app
 
       - uses: actions/setup-python@v6
         with:
@@ -50,6 +56,19 @@ jobs:
       - name: Use players' key checks
         run: python factory/keychecks.py
 
+      - name: Use players' votes and fixes
+        run: python factory/votes.py
+
+      - name: Make reported layouts again
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python factory/redo.py --count 10
+
+      - name: AI-written layouts for well-known games (each one double-checked and play tested)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python factory/memory.py --target 200 --minutes 60
+
       - name: Make profiles
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -57,7 +76,10 @@ jobs:
           ARGS=""
           # Sundays: give games skipped earlier another try (e.g. now that the AI key is set)
           if [ "$(date +%u)" = "7" ] && [ "$(date +%-H)" -lt 9 ]; then ARGS="--retry-skipped"; fi
-          python factory/run.py --count "${{ github.event.inputs.count || '150' }}" --minutes 110 $ARGS
+          python factory/run.py --count "${{ github.event.inputs.count || '150' }}" --minutes 60 $ARGS
+
+      - name: Robot play test of the whole library
+        run: python factory/playtest.py
 
       - name: Publish
         run: |

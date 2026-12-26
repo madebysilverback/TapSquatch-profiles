@@ -256,6 +256,9 @@
   "zapper_one_wicked_cricket": "2026-12-02"
  },
  "rebuilds": {},
+ "redo": {
+  "hydro_thunder": "2026-12-26: the steering keys are missing: left_stick left/right must be the PC version's default steer left and steer right keys"
+ },
  "skipped": {
   "007_legends": "2026-12-03: skipped by AI: No controls page or mapping details were found for this game in the provided sources.",
   "007_quantum_of_solace": "2026-12-20: skipped by AI: No controls documentation or keybindings were provided in the sources for this game.",

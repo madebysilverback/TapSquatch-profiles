@@ -239,6 +239,8 @@ def rebuild_index():
                         "steam_appid": p.get("steam_appid"), "status": p.get("status", "made with AI"),
                         "ps": p.get("playstation_version", ""),
                         "updated": p.get("updated")})
+        if p.get("from_memory") and p.get("status") == "made with AI":
+            entries[-1]["unchecked"] = True         # nobody has played it with this layout yet
     index = {"version": 1, "updated": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
              "count": len(entries), "profiles": entries}
     with open(os.path.join(LIB, "index.json"), "w", encoding="utf-8") as f:

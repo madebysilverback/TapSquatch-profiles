@@ -60,10 +60,10 @@ def main():
         elif t.get("mismatched", 0) >= NEED and t["mismatched"] > t.get("confirmed", 0) and current:
             note = f"actions not found in the game's key settings on {t['mismatched']} PCs"
             print(f"  ! {p['name']}: {note}")
-            if note in p.get("review", []):
+            if note in p.get("review", []) or state.get("redone", {}).get(pid) == p.get("updated"):
                 continue
             p["review"] = [n for n in p.get("review", []) if "game's key settings" not in n] + [note]
-            state["skipped"][pid] = f"{today}: {note}"     # made again on the next retry
+            state.setdefault("redo", {})[pid] = f"{today}: {note}"     # made again (see redo.py)
         else:
             continue
         changed += 1

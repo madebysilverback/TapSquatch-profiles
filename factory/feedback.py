@@ -86,21 +86,16 @@ def shared_to_library(p):
 
 
 def handle_reports(key):
-    import build
-    import run
+    import redo
     state = load_state()
     for pid, issues in group_reports(open_issues("wrong-button")).items():
         path = os.path.join(PROFILES, f"{pid}.json")
         if len(issues) < THRESHOLD or not os.path.isfile(path):
             continue
         old = json.load(open(path, encoding="utf-8"))
-        game = {"name": old["name"], "steam_appid": old.get("steam_appid"), "qid": old.get("wikidata"),
-                "playstation": [old.get("playstation_version", "")]}
         text = "\n---\n".join((i.get("body") or "")[:800] for i in issues)
         try:
-            facts = run.collect(game, {})
-            facts["exes"] = old.get("exe", [])
-            new = run.make(game, facts, reports=text)
+            new = redo.again(old, text)
             new["status"] = "fixed after player reports"
             write_profile(new)
             state["rebuilds"][pid] = time.strftime("%Y-%m-%d")

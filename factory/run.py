@@ -17,6 +17,7 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import build  # noqa: E402
+import playtest  # noqa: E402
 import sources  # noqa: E402
 import tables  # noqa: E402
 from common import ROOT, load_state, norm_name, quality, rebuild_index, save_state, slug, validate, write_profile  # noqa: E402
@@ -107,6 +108,9 @@ def main():
             if not facts["sw_text"] and not facts["pcgw_text"]:
                 raise ValueError("no public controls information found")
             profile = make(g, facts)
+            failed = playtest.test(profile)
+            if failed:
+                raise ValueError("play test: " + "; ".join(failed[:3]))
             write_profile(profile)
             state["done"][gid] = time.strftime("%Y-%m-%d")
             state["skipped"].pop(gid, None)
