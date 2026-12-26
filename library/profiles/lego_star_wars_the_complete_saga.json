@@ -1,0 +1,123 @@
+{
+  "id": "lego_star_wars_the_complete_saga",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Lego Star Wars: The Complete Saga",
+  "playstation_version": "PS3 (2007)",
+  "exe": [
+    "LEGOStarWarsSaga.exe"
+  ],
+  "steam_appid": "32440",
+  "wikidata": "Q55214",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "complete",
+      "saga"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Maps the DualSense to match the classic PlayStation layout for Lego Star Wars: The Complete Saga.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Lego_Star_Wars:_The_Complete_Saga"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Attack",
+      "commands": [],
+      "default_key": "H"
+    },
+    "triangle": {
+      "action": "Character Switch",
+      "commands": [],
+      "default_key": "U"
+    },
+    "circle": {
+      "action": "Use/Interact",
+      "commands": [],
+      "default_key": "K"
+    },
+    "l1": {
+      "action": "Previous Character/Item",
+      "commands": [],
+      "default_key": "Q"
+    },
+    "r1": {
+      "action": "Next Character/Item",
+      "commands": [],
+      "default_key": "E"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "menu_mode": {
+    "start_in_menu": true,
+    "buttons": {
+      "triangle": {
+        "key": "ENTER",
+        "action": "Continue",
+        "leave": true
+      },
+      "options": {
+        "key": "ESCAPE",
+        "action": "Back to the game",
+        "leave": true
+      }
+    }
+  },
+  "tips": [
+    "When the game itself starts (not the menus), press Triangle to switch to game controls."
+  ],
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 6,
+    "ai_asked": 6,
+    "models": 1,
+    "to_check": [],
+    "play_test": "passed"
+  },
+  "review": [
+    "no pause/menu button (Options)"
+  ]
+}

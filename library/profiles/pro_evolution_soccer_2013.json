@@ -1,0 +1,114 @@
+{
+  "id": "pro_evolution_soccer_2013",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Pro Evolution Soccer 2013",
+  "playstation_version": "PS3 (2012)",
+  "exe": [
+    "PES2013.exe"
+  ],
+  "steam_appid": "221430",
+  "wikidata": "Q1987250",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "soccer",
+      "2013"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Maps DualSense inputs directly to PES 2013 PC keyboard equivalents.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Pro_Evolution_Soccer_2013"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Short Pass",
+      "commands": [],
+      "default_key": "X"
+    },
+    "square": {
+      "action": "Shoot",
+      "commands": [],
+      "default_key": "D"
+    },
+    "triangle": {
+      "action": "Through Ball",
+      "commands": [],
+      "default_key": "W"
+    },
+    "circle": {
+      "action": "Lofted Pass / Cross",
+      "commands": [],
+      "default_key": "A"
+    },
+    "r1": {
+      "action": "Dash / Modifier",
+      "commands": [],
+      "default_key": "E"
+    },
+    "r2": {
+      "action": "Special Controls / Flick",
+      "commands": [],
+      "default_key": "LSHIFT",
+      "check": true
+    },
+    "l1": {
+      "action": "Cursor Change",
+      "commands": [],
+      "default_key": "Q"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "UP",
+    "down_commands": [],
+    "down_default": "DOWN",
+    "left_commands": [],
+    "left_default": "LEFT",
+    "right_commands": [],
+    "right_default": "RIGHT"
+  },
+  "right_stick": {
+    "mode": "none",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 6,
+    "ai_asked": 7,
+    "models": 1,
+    "to_check": [
+      "r2"
+    ],
+    "play_test": "passed"
+  },
+  "review": [
+    "no pause/menu button (Options)",
+    "movement keys not agreed"
+  ]
+}

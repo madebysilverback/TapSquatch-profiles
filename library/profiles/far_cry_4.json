@@ -1,0 +1,150 @@
+{
+  "id": "far_cry_4",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Far Cry 4",
+  "playstation_version": "PS4 (2014)",
+  "exe": [
+    "FarCry4.exe"
+  ],
+  "steam_appid": "298110",
+  "wikidata": "Q15992359",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "cry",
+      "4"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Uses Tapsquatch to map your DualSense to standard PC keybindings for Far Cry 4.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Far_Cry_4"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump / Confirm",
+      "commands": [],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Reload / Interact",
+      "commands": [],
+      "default_key": "E"
+    },
+    "circle": {
+      "action": "Crouch / Slide",
+      "commands": [],
+      "default_key": "LCTRL"
+    },
+    "triangle": {
+      "action": "Switch Weapon / Heal",
+      "commands": [],
+      "default_key": "Q"
+    },
+    "l1": {
+      "action": "Throw Bait / Syringe",
+      "commands": [],
+      "default_key": "B",
+      "check": true
+    },
+    "r1": {
+      "action": "Throw Grenade / Molotov",
+      "commands": [],
+      "default_key": "T"
+    },
+    "l2": {
+      "action": "Aim Down Sights",
+      "commands": [],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Fire",
+      "commands": [],
+      "default_key": "MOUSE_LEFT"
+    },
+    "l3": {
+      "action": "Sprint",
+      "commands": [],
+      "default_key": "LSHIFT"
+    },
+    "r3": {
+      "action": "Melee",
+      "commands": [],
+      "default_key": "F"
+    },
+    "options": {
+      "action": "Pause Menu",
+      "commands": [],
+      "default_key": "ESCAPE",
+      "menu": "toggle"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "menu_mode": {
+    "start_in_menu": true,
+    "buttons": {
+      "triangle": {
+        "key": "ENTER",
+        "action": "Continue",
+        "leave": true
+      },
+      "options": {
+        "key": "ESCAPE",
+        "action": "Back to the game",
+        "leave": true
+      }
+    }
+  },
+  "tips": [
+    "When the game itself starts (not the menus), press Triangle to switch to game controls."
+  ],
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 10,
+    "ai_asked": 11,
+    "models": 1,
+    "to_check": [
+      "l1"
+    ],
+    "play_test": "passed"
+  },
+  "review": []
+}

@@ -1,0 +1,133 @@
+{
+  "id": "alice_madness_returns",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Alice: Madness Returns",
+  "playstation_version": "PS3 (2011)",
+  "exe": [
+    "AliceMadnessReturns.exe"
+  ],
+  "steam_appid": "19680",
+  "wikidata": "Q648980",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "madness",
+      "returns"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Maps DualSense inputs directly to the PC default key bindings for Alice: Madness Returns.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Alice:_Madness_Returns"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump / Float",
+      "commands": [],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Melee Weapon (Vorpal Blade)",
+      "commands": [],
+      "default_key": "MOUSE_LEFT"
+    },
+    "triangle": {
+      "action": "Ranged Weapon (Pepper Grinder)",
+      "commands": [],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "circle": {
+      "action": "Evade / Dodge",
+      "commands": [],
+      "default_key": "LSHIFT"
+    },
+    "r1": {
+      "action": "Lock-on",
+      "commands": [],
+      "default_key": "Q",
+      "check": true
+    },
+    "l1": {
+      "action": "Shrinkage (Hysteria / Shrink Sense)",
+      "commands": [],
+      "default_key": "Q",
+      "check": true
+    },
+    "r2": {
+      "action": "Secondary Weapon (Hobbledehoy / Teapot C",
+      "commands": [],
+      "default_key": "E"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "menu_mode": {
+    "start_in_menu": true,
+    "buttons": {
+      "triangle": {
+        "key": "ENTER",
+        "action": "Continue",
+        "leave": true
+      },
+      "options": {
+        "key": "ESCAPE",
+        "action": "Back to the game",
+        "leave": true
+      }
+    }
+  },
+  "tips": [
+    "When the game itself starts (not the menus), press Triangle to switch to game controls."
+  ],
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 5,
+    "ai_asked": 7,
+    "models": 1,
+    "to_check": [
+      "r1",
+      "l1"
+    ],
+    "play_test": "passed"
+  },
+  "review": [
+    "no pause/menu button (Options)"
+  ]
+}

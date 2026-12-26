@@ -1,0 +1,134 @@
+{
+  "id": "driver_parallel_lines",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Driver: Parallel Lines",
+  "playstation_version": "PS2 (2006)",
+  "exe": [
+    "DriverParallelLines.exe"
+  ],
+  "steam_appid": "21780",
+  "wikidata": "Q376217",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "parallel",
+      "lines"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Driver: Parallel Lines maps driving and shooting across foot and wheel controls natively.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Driver:_Parallel_Lines"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Accelerate / On foot run",
+      "commands": [],
+      "default_key": "W"
+    },
+    "square": {
+      "action": "Brake / Reverse / On foot jump",
+      "commands": [],
+      "default_key": "S"
+    },
+    "circle": {
+      "action": "Handbrake / Shoot",
+      "commands": [],
+      "default_key": "SPACE"
+    },
+    "triangle": {
+      "action": "Enter / Exit vehicle",
+      "commands": [],
+      "default_key": "F"
+    },
+    "l1": {
+      "action": "Look back",
+      "commands": [],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "Handbrake",
+      "commands": [],
+      "default_key": "SPACE",
+      "check": true
+    },
+    "options": {
+      "action": "Pause menu",
+      "commands": [],
+      "default_key": "ESCAPE",
+      "menu": "toggle"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "menu_mode": {
+    "start_in_menu": true,
+    "buttons": {
+      "triangle": {
+        "key": "ENTER",
+        "action": "Continue",
+        "leave": true
+      },
+      "options": {
+        "key": "ESCAPE",
+        "action": "Back to the game",
+        "leave": true
+      }
+    }
+  },
+  "tips": [
+    "When the game itself starts (not the menus), press Triangle to switch to game controls."
+  ],
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 6,
+    "ai_asked": 7,
+    "models": 1,
+    "to_check": [
+      "l1"
+    ],
+    "play_test": "passed"
+  },
+  "review": [
+    "cross uses W, which also moves",
+    "square uses S, which also moves"
+  ]
+}

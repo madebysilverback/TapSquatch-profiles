@@ -1,0 +1,105 @@
+{
+  "id": "indiana_jones_and_the_emperor_s_tomb",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Indiana Jones and the Emperor's Tomb",
+  "playstation_version": "PS2 (2003)",
+  "exe": [
+    "indy.exe"
+  ],
+  "steam_appid": "560430",
+  "wikidata": "Q1661316",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "emperor",
+      "tomb"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Tapsquatch maps your DualSense to the PC version of Indiana Jones and the Emperor's Tomb using classic PS2 layouts.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Indiana_Jones_and_the_Emperor's_Tomb"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [],
+      "default_key": "SPACE"
+    },
+    "square": {
+      "action": "Punch / Attack",
+      "commands": [],
+      "default_key": "MOUSE_LEFT"
+    },
+    "circle": {
+      "action": "Use / Action",
+      "commands": [],
+      "default_key": "E"
+    },
+    "triangle": {
+      "action": "Whip",
+      "commands": [],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "l1": {
+      "action": "Block / Defend",
+      "commands": [],
+      "default_key": "RSHIFT"
+    },
+    "r1": {
+      "action": "Target Lock",
+      "commands": [],
+      "default_key": "Q"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 6,
+    "ai_asked": 6,
+    "models": 1,
+    "to_check": [],
+    "play_test": "passed"
+  },
+  "review": [
+    "no pause/menu button (Options)"
+  ]
+}

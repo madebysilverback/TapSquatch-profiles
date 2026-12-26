@@ -1,0 +1,139 @@
+{
+  "id": "assassin_s_creed_iv_black_flag",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Assassin's Creed IV: Black Flag",
+  "playstation_version": "PS4 (2013)",
+  "exe": [
+    "AC4BFSP.exe"
+  ],
+  "steam_appid": "242050",
+  "wikidata": "Q6052688",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "black",
+      "flag"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Translates DualSense inputs to match the classic PlayStation layout for Black Flag on PC.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Assassin's_Creed_IV:_Black_Flag"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Parkour Up / Free Run",
+      "commands": [],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Parkour Down / Cover",
+      "commands": [],
+      "default_key": "LSHIFT"
+    },
+    "square": {
+      "action": "Melee Attack",
+      "commands": [],
+      "default_key": "MOUSE_LEFT"
+    },
+    "triangle": {
+      "action": "Counter / Tool",
+      "commands": [],
+      "default_key": "Q",
+      "check": true
+    },
+    "r1": {
+      "action": "High Profile / Free Run Modifier",
+      "commands": [],
+      "default_key": "RSHIFT"
+    },
+    "r2": {
+      "action": "Low Profile / Walk",
+      "commands": [],
+      "default_key": "LCTRL",
+      "check": true
+    },
+    "l1": {
+      "action": "Aim / Focus",
+      "commands": [],
+      "default_key": "MOUSE_RIGHT",
+      "check": true
+    },
+    "options": {
+      "action": "Pause Menu",
+      "commands": [],
+      "default_key": "ESCAPE",
+      "menu": "toggle"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "menu_mode": {
+    "start_in_menu": true,
+    "buttons": {
+      "triangle": {
+        "key": "ENTER",
+        "action": "Continue",
+        "leave": true
+      },
+      "options": {
+        "key": "ESCAPE",
+        "action": "Back to the game",
+        "leave": true
+      }
+    }
+  },
+  "tips": [
+    "When the game itself starts (not the menus), press Triangle to switch to game controls."
+  ],
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 5,
+    "ai_asked": 8,
+    "models": 1,
+    "to_check": [
+      "triangle",
+      "r2",
+      "l1"
+    ],
+    "play_test": "passed"
+  },
+  "review": []
+}

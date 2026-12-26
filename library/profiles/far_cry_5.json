@@ -1,0 +1,142 @@
+{
+  "id": "far_cry_5",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "Far Cry 5",
+  "playstation_version": "PS4 (2016)",
+  "exe": [
+    "FarCry5.exe"
+  ],
+  "steam_appid": "552520",
+  "wikidata": "Q30015130",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "cry",
+      "5"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Maps DualSense inputs directly to Far Cry 5's default PC keyboard and mouse bindings.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Far_Cry_5"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": true,
+  "buttons": {
+    "cross": {
+      "action": "Jump",
+      "commands": [],
+      "default_key": "SPACE"
+    },
+    "circle": {
+      "action": "Crouch / Slide",
+      "commands": [],
+      "default_key": "LCTRL"
+    },
+    "square": {
+      "action": "Reload / Interact",
+      "commands": [],
+      "default_key": "E"
+    },
+    "triangle": {
+      "action": "Weapon Wheel",
+      "commands": [],
+      "default_key": "Q",
+      "check": true
+    },
+    "l1": {
+      "action": "Heal / Craft",
+      "commands": [],
+      "default_key": "F",
+      "check": true
+    },
+    "r1": {
+      "action": "Throw / Use Item",
+      "commands": [],
+      "default_key": "R"
+    },
+    "l2": {
+      "action": "Aim Down Sights",
+      "commands": [],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Fire / Shoot",
+      "commands": [],
+      "default_key": "MOUSE_LEFT"
+    },
+    "options": {
+      "action": "Open Menu",
+      "commands": [],
+      "default_key": "ESCAPE",
+      "menu": "toggle"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "menu_mode": {
+    "start_in_menu": true,
+    "buttons": {
+      "triangle": {
+        "key": "ENTER",
+        "action": "Continue",
+        "leave": true
+      },
+      "options": {
+        "key": "ESCAPE",
+        "action": "Back to the game",
+        "leave": true
+      }
+    }
+  },
+  "tips": [
+    "When the game itself starts (not the menus), press Triangle to switch to game controls."
+  ],
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 7,
+    "ai_asked": 9,
+    "models": 1,
+    "to_check": [
+      "triangle",
+      "l1"
+    ],
+    "play_test": "passed"
+  },
+  "review": []
+}

@@ -1,0 +1,162 @@
+{
+  "id": "no_man_s_sky",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-26",
+  "name": "No Man's Sky",
+  "playstation_version": "PS5 (2020)",
+  "exe": [
+    "NMS.exe"
+  ],
+  "steam_appid": "275850",
+  "wikidata": "Q15297043",
+  "overlay_button": "ps",
+  "config_hints": [],
+  "game_files": {
+    "folder_contains": [
+      "man",
+      "sky"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Ensures native DualSense button icons show up properly in No Man's Sky on PC.",
+  "sources": {
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/No_Man's_Sky"
+  },
+  "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Interact / Boost",
+      "commands": [],
+      "default_key": "E",
+      "check": true
+    },
+    "circle": {
+      "action": "Cancel / Back",
+      "commands": [],
+      "default_key": "ESCAPE"
+    },
+    "square": {
+      "action": "Reload / Inventory action",
+      "commands": [],
+      "default_key": "R"
+    },
+    "triangle": {
+      "action": "Toggle Mining Beam / Flashlight",
+      "commands": [],
+      "default_key": "G"
+    },
+    "l1": {
+      "action": "Previous Weapon / Item",
+      "commands": [],
+      "default_key": "G",
+      "check": true
+    },
+    "r1": {
+      "action": "Next Weapon / Item",
+      "commands": [],
+      "default_key": "TAB",
+      "check": true
+    },
+    "l2": {
+      "action": "Mine / Terrain Manipulator / Brake",
+      "commands": [],
+      "default_key": "MOUSE_LEFT",
+      "check": true
+    },
+    "r2": {
+      "action": "Shoot / Fire Weapon",
+      "commands": [],
+      "default_key": "MOUSE_LEFT",
+      "check": true
+    },
+    "options": {
+      "action": "Pause Menu / Options",
+      "commands": [],
+      "default_key": "ESCAPE",
+      "check": true,
+      "menu": "toggle"
+    },
+    "touchpad": {
+      "action": "Quick Menu",
+      "commands": [],
+      "default_key": "X",
+      "check": true
+    },
+    "dpad_up": {
+      "action": "Toggle Torch / Third Person",
+      "commands": [],
+      "default_key": "NONE",
+      "check": true
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [],
+    "up_default": "W",
+    "down_commands": [],
+    "down_default": "S",
+    "left_commands": [],
+    "left_default": "A",
+    "right_commands": [],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "menu_mode": {
+    "start_in_menu": true,
+    "buttons": {
+      "triangle": {
+        "key": "ENTER",
+        "action": "Continue",
+        "leave": true
+      },
+      "options": {
+        "key": "ESCAPE",
+        "action": "Back to the game",
+        "leave": true
+      }
+    }
+  },
+  "tips": [
+    "When the game itself starts (not the menus), press Triangle to switch to game controls."
+  ],
+  "from_memory": true,
+  "checks": {
+    "ai_agreed": 6,
+    "ai_asked": 10,
+    "models": 1,
+    "to_check": [
+      "cross",
+      "r1",
+      "l2",
+      "touchpad"
+    ],
+    "play_test": "passed"
+  },
+  "review": [
+    "8 buttons the AI wasn't sure about"
+  ]
+}
