@@ -1,0 +1,169 @@
+{
+  "id": "beyond_good_evil",
+  "format": 2,
+  "status": "made with AI",
+  "updated": "2026-12-27",
+  "name": "Beyond Good & Evil",
+  "playstation_version": "PlayStation 2",
+  "exe": [
+    "BGE.exe"
+  ],
+  "steam_appid": "15130",
+  "wikidata": "Q794367",
+  "overlay_button": "ps",
+  "config_hints": [
+    "HKEY_CURRENT_USER\\Software\\Ubisoft\\Beyond Good & Evil"
+  ],
+  "game_files": {
+    "folder_contains": [
+      "good",
+      "evil"
+    ],
+    "text_folders": [
+      "system",
+      "System",
+      "Localization",
+      "localization"
+    ]
+  },
+  "_note": "Made automatically with AI from public sources. Keys are read from your own game files when the game starts. Ensure Steam Input is set to Gamepad mode for proper controller support.",
+  "sources": {
+    "strategywiki": "https://strategywiki.org/wiki/Beyond_Good_&_Evil/Controls",
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Beyond_Good_&_Evil"
+  },
+  "credits": "Controls from StrategyWiki (CC BY-SA 4.0); facts from PCGamingWiki. Layout licence: CC BY-SA 4.0.",
+  "native_controller_support": false,
+  "buttons": {
+    "cross": {
+      "action": "Perform contextual actions",
+      "commands": [
+        "Perform contextual actions"
+      ],
+      "default_key": "MOUSE_LEFT"
+    },
+    "circle": {
+      "action": "Use object",
+      "commands": [
+        "Use object"
+      ],
+      "default_key": "Q"
+    },
+    "square": {
+      "action": "Secondary action",
+      "commands": [
+        "Secondary action"
+      ],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "triangle": {
+      "action": "Buddy action/Compass",
+      "commands": [
+        "Buddy action/Compass"
+      ],
+      "default_key": "E"
+    },
+    "l1": {
+      "action": "Crouch",
+      "commands": [
+        "Crouch"
+      ],
+      "default_key": "LCTRL"
+    },
+    "r1": {
+      "action": "Look mode",
+      "commands": [
+        "Look mode"
+      ],
+      "default_key": "LSHIFT"
+    },
+    "r2": {
+      "action": "Run/Accelerate",
+      "commands": [
+        "Run/Accelerate"
+      ],
+      "default_key": "SPACE"
+    },
+    "r3": {
+      "action": "Center view",
+      "commands": [
+        "Center view"
+      ],
+      "default_key": "C"
+    },
+    "dpad_up": {
+      "action": "Select a companion",
+      "commands": [
+        "Select a companion"
+      ],
+      "default_key": "1"
+    },
+    "dpad_left": {
+      "action": "Inventory prev",
+      "commands": [
+        "Inventory prev"
+      ],
+      "default_key": "2"
+    },
+    "dpad_right": {
+      "action": "Inventory next",
+      "commands": [
+        "Inventory next"
+      ],
+      "default_key": "3"
+    },
+    "touchpad": {
+      "action": "Access the menu for objectives, e-mails,",
+      "commands": [
+        "Access the menu for objectives, e-mails,"
+      ],
+      "default_key": "TAB"
+    },
+    "options": {
+      "action": "Access the game menu",
+      "commands": [
+        "Access the game menu"
+      ],
+      "default_key": "ESCAPE"
+    },
+    "ps": {
+      "action": "Hold: show this button list",
+      "default_key": "NONE"
+    }
+  },
+  "left_stick": {
+    "mode": "keys",
+    "deadzone": 0.2,
+    "diagonal_threshold": 0.38,
+    "analog_speed": {
+      "enabled": false,
+      "levels": 5,
+      "rezero_on_release": true
+    },
+    "up_commands": [
+      "Move forward"
+    ],
+    "up_default": "W",
+    "down_commands": [
+      "Move backward"
+    ],
+    "down_default": "S",
+    "left_commands": [
+      "Move left"
+    ],
+    "left_default": "A",
+    "right_commands": [
+      "Move right"
+    ],
+    "right_default": "D"
+  },
+  "right_stick": {
+    "mode": "mouse",
+    "sensitivity": 18,
+    "curve": 2.0,
+    "deadzone": 0.12,
+    "invert_y": false
+  },
+  "review": [
+    "keys not found in the sources: circle=Q, square=MOUSE_RIGHT, r3=C, dpad_right=3"
+  ]
+}
