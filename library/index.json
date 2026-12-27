@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-26T22:22:08Z",
- "count": 263,
+ "updated": "2026-12-27T01:38:13Z",
+ "count": 265,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -257,6 +257,19 @@
    "status": "made with AI",
    "ps": "PS4",
    "updated": "2026-12-12"
+  },
+  {
+   "id": "beyond_good_evil",
+   "name": "Beyond Good & Evil",
+   "file": "profiles/beyond_good_evil.json",
+   "sha256": "993486bd83ed427343b8e5300630aef7cb9c4499a40261d161381a0925adab8c",
+   "exe": [
+    "BGE.exe"
+   ],
+   "steam_appid": "15130",
+   "status": "made with AI",
+   "ps": "PlayStation 2",
+   "updated": "2026-12-27"
   },
   {
    "id": "bioshock",
@@ -1358,6 +1371,19 @@
    "status": "made with AI",
    "ps": "PS3",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "harry_potter_and_the_chamber_of_secrets",
+   "name": "Harry Potter and the Chamber of Secrets",
+   "file": "profiles/harry_potter_and_the_chamber_of_secrets.json",
+   "sha256": "c3d6a7b976cd6adba122334cdf2a7d818faa6c09ff7fe40fd0403111dea692fb",
+   "exe": [
+    "game.exe"
+   ],
+   "steam_appid": null,
+   "status": "made with AI",
+   "ps": "PS2",
+   "updated": "2026-12-27"
   },
   {
    "id": "harry_potter_and_the_prisoner_of_azkaban",
