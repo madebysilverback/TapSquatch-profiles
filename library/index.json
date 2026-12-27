@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T06:27:23Z",
+ "updated": "2026-12-27T11:00:34Z",
  "count": 265,
  "profiles": [
   {
@@ -1376,7 +1376,7 @@
    "id": "harry_potter_and_the_chamber_of_secrets",
    "name": "Harry Potter and the Chamber of Secrets",
    "file": "profiles/harry_potter_and_the_chamber_of_secrets.json",
-   "sha256": "c3d6a7b976cd6adba122334cdf2a7d818faa6c09ff7fe40fd0403111dea692fb",
+   "sha256": "f9a692ebdac1d07ee9cdb79cfa3be45d0585946562fcec33f461c0a894863721",
    "exe": [
     "game.exe"
    ],
