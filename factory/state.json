@@ -126,7 +126,6 @@
   "madagascar_escape_2_africa": "2026-12-01",
   "madden_nfl_06": "2026-12-02",
   "mafia_definitive_edition": "2026-12-03",
-  "mafia_ii": "2026-12-26",
   "magical_drop_iii": "2026-12-02",
   "marvel_ultimate_alliance": "2026-12-01",
   "mass_effect_3": "2026-12-03",
@@ -278,7 +277,7 @@
   "final_fantasy_xi": "2026-12-26: skipped by AI: online game",
   "freedom_fighters": "2026-12-26: shares its program file with a game already in the library",
   "hitman_2_silent_assassin": "2026-12-26: AI answers disagree too much (1 of 6 buttons agreed)",
-  "mafia_ii": "2026-12-26: added",
+  "mafia_ii": "2026-12-29: removed, AI answers disagree too much (1 of 7 buttons agreed)",
   "manhunt": "2026-12-26: only 5 buttons remembered",
   "max_payne": "2026-12-26: AI answers disagree too much (2 of 6 buttons agreed)",
   "max_payne_2_the_fall_of_max_payne": "2026-12-26: AI answers disagree too much (2 of 15 buttons agreed)",
@@ -321,7 +320,6 @@
   "hydro_thunder": "2026-12-26"
  },
  "redo": {
-  "mafia_ii": "recheck with a different AI",
   "tom_clancy_s_splinter_cell": "recheck with a different AI"
  },
  "redone": {
@@ -330,6 +328,7 @@
   "call_of_duty_modern_warfare_3": "2026-12-26",
   "far_cry_3": "2026-12-26",
   "hydro_thunder": "2026-12-26",
+  "mafia_ii": "2026-12-26",
   "pro_evolution_soccer_2014": "2026-12-26",
   "re_volt": "2026-12-26",
   "red_dead_redemption_2": "2026-12-26"
@@ -4175,6 +4174,7 @@
   "made_man": "2026-12-02: skipped by AI: No controls page found in the provided sources for Made Man.",
   "madison": "2026-12-05: skipped by AI: No control scheme or button layout information is available in the provided sources for MADiSON.",
   "mado_monogatari_fia_and_the_wondrous_academy": "2026-12-10: no public controls information found",
+  "mafia_ii": "2026-12-29: held back: most keys aren't in the controls pages it read (circle=Q, square=E, triangle=MOUSE_RIGHT, l2=MOUSE_RIGHT, l3=C)",
   "mafia_ii_definitive_edition": "2026-12-08: skipped by AI: No controls page found in the provided sources.",
   "mafia_iii": "2026-12-03: Gemini API 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please",
   "mafia_iii_definitive_edition": "2026-12-11: skipped by AI: No controls page found in the sources.",
