@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-29T20:24:53Z",
- "count": 259,
+ "updated": "2026-12-29T21:57:54Z",
+ "count": 258,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -1675,20 +1675,6 @@
    "status": "made with AI",
    "ps": "PlayStation 4",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "mafia_ii",
-   "name": "Mafia II",
-   "file": "profiles/mafia_ii.json",
-   "sha256": "439d1e5fe178355f40c31dba6ede09cd09f99b4f6977028661fcffe4631c5198",
-   "exe": [
-    "mafia2.exe"
-   ],
-   "steam_appid": "50130",
-   "status": "made with AI",
-   "ps": "PS3 (2010)",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "magical_drop_iii",
