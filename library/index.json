@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-29T07:37:37Z",
- "count": 260,
+ "updated": "2026-12-29T11:50:33Z",
+ "count": 259,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -405,14 +405,14 @@
    "id": "call_of_duty_4_modern_warfare",
    "name": "Call of Duty 4: Modern Warfare",
    "file": "profiles/call_of_duty_4_modern_warfare.json",
-   "sha256": "21ca1ca91826e146ea54955c271740cd2548f258b30dcd2f1b53f854931fbbc4",
+   "sha256": "efdad1642fee6cbb7f227af1cd3663f6b28ff9e0613adc32a9117f3ce1c1812c",
    "exe": [
     "iw3sp.exe"
    ],
    "steam_appid": "7940",
    "status": "made with AI",
    "ps": "PS3 (2007)",
-   "updated": "2026-12-26",
+   "updated": "2026-12-29",
    "unchecked": true
   },
   {
@@ -2343,20 +2343,6 @@
    "status": "made with AI",
    "ps": "PlayStation 3",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "red_dead_redemption_2",
-   "name": "Red Dead Redemption 2",
-   "file": "profiles/red_dead_redemption_2.json",
-   "sha256": "cc84bf4ae9a042a0d7da26137975ac6c9ee5d6e664a4dc65e2a71f2aa77209ea",
-   "exe": [
-    "PlayRDR2.exe"
-   ],
-   "steam_appid": "1174180",
-   "status": "made with AI",
-   "ps": "PS4",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "resident_evil",
