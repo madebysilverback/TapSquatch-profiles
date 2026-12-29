@@ -6,7 +6,6 @@
   "aliens_vs_predator": "2026-12-04",
   "armored_core_vi_fires_of_rubicon": "2026-12-04",
   "arthur_and_the_invisibles": "2026-12-02",
-  "assassin_s_creed": "2026-12-26",
   "assassin_s_creed_brotherhood": "2026-12-03",
   "avatar_the_last_airbender": "2026-12-01",
   "baldur_s_gate_dark_alliance": "2026-12-01",
@@ -264,7 +263,7 @@
  },
  "memory": {
   "alone_in_the_dark": "2026-12-26: only 2 buttons remembered",
-  "assassin_s_creed": "2026-12-26: added",
+  "assassin_s_creed": "2026-12-29: removed, the reviewer found 3 wrong buttons",
   "beyond_good_evil": "2026-12-26: only 4 buttons remembered",
   "brothers_in_arms_road_to_hill_30": "2026-12-26: AI answers disagree too much (4 of 7 buttons agreed)",
   "call_of_duty_4_modern_warfare": "2026-12-26: added",
@@ -322,13 +321,13 @@
   "hydro_thunder": "2026-12-26"
  },
  "redo": {
-  "assassin_s_creed": "recheck with a different AI",
   "call_of_duty_4_modern_warfare": "recheck with a different AI",
   "mafia_ii": "recheck with a different AI",
   "red_dead_redemption_2": "recheck with a different AI",
   "tom_clancy_s_splinter_cell": "recheck with a different AI"
  },
  "redone": {
+  "assassin_s_creed": "2026-12-26",
   "call_of_duty_modern_warfare_3": "2026-12-26",
   "far_cry_3": "2026-12-26",
   "hydro_thunder": "2026-12-26",
@@ -823,6 +822,7 @@
   "ashen": "2026-12-05: skipped by AI: No controls page found in the provided sources.",
   "ashes_cricket": "2026-12-09: no public controls information found",
   "ashes_cricket_2009": "2026-12-07: skipped by AI: No controls information available in the provided sources for Ashes Cricket 2009.",
+  "assassin_s_creed": "2026-12-29: held back: most keys aren't in the controls pages it read (square=MOUSE_LEFT, triangle=E, l1=F, r1=MOUSE_RIGHT, l2=Q)",
   "assassin_s_creed_chronicles_china": "2026-12-06: skipped by AI: No controls documentation found in the provided sources.",
   "assassin_s_creed_chronicles_india": "2026-12-06: skipped by AI: No controls or button mappings were provided in the source documentation for Assassin's Creed Chronicles: India.",
   "assassin_s_creed_chronicles_russia": "2026-12-07: skipped by AI: No controls or button mapping information available in the provided sources for Assassin's Creed Chronicles: Russia.",
