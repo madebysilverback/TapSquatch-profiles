@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-28T22:55:54Z",
- "count": 261,
+ "updated": "2026-12-29T00:22:14Z",
+ "count": 260,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -86,20 +86,6 @@
    "status": "made with AI",
    "ps": "PlayStation 2",
    "updated": "2026-12-02"
-  },
-  {
-   "id": "assassin_s_creed",
-   "name": "Assassin's Creed",
-   "file": "profiles/assassin_s_creed.json",
-   "sha256": "3fb0fb6240a65f9a4ac32461da6a9d78dd8e26eb846da2e68541eae57cff3e94",
-   "exe": [
-    "AssassinsCreed_Game.exe"
-   ],
-   "steam_appid": "15100",
-   "status": "made with AI",
-   "ps": "PS3 (2008)",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "assassin_s_creed_brotherhood",
