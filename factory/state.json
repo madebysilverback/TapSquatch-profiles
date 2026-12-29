@@ -177,7 +177,6 @@
   "rayman_legends": "2026-12-03",
   "rayman_origins": "2026-12-03",
   "red_dead_redemption": "2026-12-03",
-  "red_dead_redemption_2": "2026-12-26",
   "resident_evil": "2026-12-06",
   "resident_evil_2": "2026-12-06",
   "resident_evil_3_nemesis": "2026-11-26",
@@ -289,7 +288,7 @@
   "pro_evolution_soccer_2014": "2026-12-28: removed, only 4 buttons remembered",
   "quake_ii": "2026-12-26: only 3 buttons remembered",
   "re_volt": "2026-12-28: removed, only 5 buttons remembered",
-  "red_dead_redemption_2": "2026-12-26: added",
+  "red_dead_redemption_2": "2026-12-29: removed, the reviewer found 3 wrong buttons",
   "riven": "2026-12-26: only 2 buttons remembered",
   "sonic_knuckles": "2026-12-26: no usable program file name",
   "sonic_the_hedgehog": "2026-12-26: skipped by AI: don't remember this game's controls",
@@ -318,21 +317,22 @@
   "zuma": "2026-12-26: only 2 buttons remembered"
  },
  "rebuilds": {
+  "call_of_duty_4_modern_warfare": "2026-12-29",
   "hydro_thunder": "2026-12-26"
  },
  "redo": {
-  "call_of_duty_4_modern_warfare": "recheck with a different AI",
   "mafia_ii": "recheck with a different AI",
-  "red_dead_redemption_2": "recheck with a different AI",
   "tom_clancy_s_splinter_cell": "recheck with a different AI"
  },
  "redone": {
   "assassin_s_creed": "2026-12-26",
+  "call_of_duty_4_modern_warfare": "2026-12-29",
   "call_of_duty_modern_warfare_3": "2026-12-26",
   "far_cry_3": "2026-12-26",
   "hydro_thunder": "2026-12-26",
   "pro_evolution_soccer_2014": "2026-12-26",
-  "re_volt": "2026-12-26"
+  "re_volt": "2026-12-26",
+  "red_dead_redemption_2": "2026-12-26"
  },
  "skipped": {
   "007_legends": "2026-12-03: skipped by AI: No controls page or mapping details were found for this game in the provided sources.",
@@ -5603,6 +5603,7 @@
   "record_of_agarest_war": "2026-12-01: skipped by AI: No controls data found in the provided sources for Record of Agarest War.",
   "record_of_agarest_war_2": "2026-12-05: skipped by AI: No control mappings found in the provided sources for Record of Agarest War 2.",
   "record_of_agarest_war_zero": "2026-12-05: skipped by AI: No controls or button mappings found in the provided sources for Record of Agarest War Zero.",
+  "red_dead_redemption_2": "2026-12-29: skipped by AI: No controls page found in the provided sources for Red Dead Redemption 2.",
   "red_death": "2026-12-14: skipped by AI: No control information found in the provided sources for Red Death.",
   "red_faction_armageddon": "2026-12-04: skipped by AI: No controls page found in the provided sources for Red Faction: Armageddon.",
   "red_faction_guerrilla": "2026-12-03: skipped by AI: No controls page found in the provided sources for Red Faction: Guerrilla.",

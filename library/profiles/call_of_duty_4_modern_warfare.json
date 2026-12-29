@@ -2,7 +2,7 @@
   "id": "call_of_duty_4_modern_warfare",
   "format": 2,
   "status": "made with AI",
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "name": "Call of Duty 4: Modern Warfare",
   "playstation_version": "PS3 (2007)",
   "exe": [
@@ -24,7 +24,7 @@
       "localization"
     ]
   },
-  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Maps DualSense inputs directly to the PC version of Call of Duty 4: Modern Warfare.",
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Maps the DualSense to Callotyp 4's PC keybindings to replicate the classic PS3 layout.",
   "sources": {
     "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Call_of_Duty_4:_Modern_Warfare"
   },
@@ -32,14 +32,14 @@
   "native_controller_support": false,
   "buttons": {
     "cross": {
-      "action": "Jump",
+      "action": "Stance / Jump",
       "commands": [],
       "default_key": "SPACE"
     },
     "circle": {
-      "action": "Crouch",
+      "action": "Stance / Crouch / Prone",
       "commands": [],
-      "default_key": "LCTRL"
+      "default_key": "C"
     },
     "square": {
       "action": "Reload",
@@ -49,26 +49,10 @@
     "triangle": {
       "action": "Switch Weapon",
       "commands": [],
-      "default_key": "Q"
-    },
-    "l1": {
-      "action": "Tactical Grenade",
-      "commands": [],
-      "default_key": "4",
-      "check": true
+      "default_key": "WHEEL_DOWN"
     },
     "r1": {
-      "action": "Frag Grenade",
-      "commands": [],
-      "default_key": "G"
-    },
-    "l2": {
-      "action": "Aim Down Sights",
-      "commands": [],
-      "default_key": "MOUSE_RIGHT"
-    },
-    "r2": {
-      "action": "Fire",
+      "action": "Fire Weapon",
       "commands": [],
       "default_key": "MOUSE_LEFT"
     },
@@ -78,7 +62,7 @@
       "default_key": "LSHIFT"
     },
     "r3": {
-      "action": "Melee",
+      "action": "Melee Attack",
       "commands": [],
       "default_key": "V"
     },
@@ -138,12 +122,10 @@
   ],
   "from_memory": true,
   "checks": {
-    "ai_agreed": 10,
-    "ai_asked": 11,
-    "models": 1,
-    "to_check": [
-      "l1"
-    ],
+    "ai_agreed": 8,
+    "ai_asked": 8,
+    "models": 2,
+    "to_check": [],
     "play_test": "passed"
   },
   "review": []
