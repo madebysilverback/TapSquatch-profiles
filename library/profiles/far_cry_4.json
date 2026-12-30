@@ -1,21 +1,21 @@
 {
-  "id": "tom_clancy_s_splinter_cell",
+  "id": "far_cry_4",
   "format": 2,
   "status": "made with AI",
-  "updated": "2026-12-26",
-  "name": "Tom Clancy's Splinter Cell",
-  "playstation_version": "PS2",
+  "updated": "2026-12-30",
+  "name": "Far Cry 4",
+  "playstation_version": "PS4 (2014)",
   "exe": [
-    "splintercell.exe"
+    "FarCry4.exe"
   ],
-  "steam_appid": "13560",
-  "wikidata": "Q377242",
+  "steam_appid": "298110",
+  "wikidata": "Q15992359",
   "overlay_button": "ps",
   "config_hints": [],
   "game_files": {
     "folder_contains": [
-      "splinter",
-      "cell"
+      "cry",
+      "4"
     ],
     "text_folders": [
       "system",
@@ -24,53 +24,57 @@
       "localization"
     ]
   },
-  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Maps the DualSense to classic Splinter Cell PC layout matching the PS2 version.",
+  "_note": "Written by AI from what it knows about the game, and not checked by players yet. Keys are read from your own game files when they can be. Maps your DualSense controller to the native PC keyboard and mouse bindings of Far Cry 4.",
   "sources": {
-    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Splinter_Cell"
+    "pcgamingwiki": "https://www.pcgamingwiki.com/wiki/Far_Cry_4"
   },
   "credits": "Layout by the Tapsquatch robot. Layout licence: CC BY-SA 4.0.",
-  "native_controller_support": false,
+  "native_controller_support": true,
   "buttons": {
     "cross": {
-      "action": "Action / Interact",
+      "action": "Jump",
       "commands": [],
       "default_key": "SPACE"
     },
-    "circle": {
-      "action": "Crouch",
-      "commands": [],
-      "default_key": "C"
-    },
     "square": {
-      "action": "Reload / Use Item",
+      "action": "Reload",
       "commands": [],
       "default_key": "R"
     },
-    "triangle": {
-      "action": "Inventory / Quick Slot",
+    "circle": {
+      "action": "Crouch / Slide",
       "commands": [],
-      "default_key": "I"
+      "default_key": "LCTRL"
     },
-    "r1": {
-      "action": "Shoot / Attack",
+    "l2": {
+      "action": "Aim Down Sights",
+      "commands": [],
+      "default_key": "MOUSE_RIGHT"
+    },
+    "r2": {
+      "action": "Fire",
       "commands": [],
       "default_key": "MOUSE_LEFT"
     },
-    "l1": {
-      "action": "Aim / Precision Mode",
+    "l3": {
+      "action": "Sprint",
       "commands": [],
-      "default_key": "MOUSE_RIGHT"
+      "default_key": "LSHIFT"
+    },
+    "r3": {
+      "action": "Melee",
+      "commands": [],
+      "default_key": "F"
+    },
+    "options": {
+      "action": "Pause Menu",
+      "commands": [],
+      "default_key": "ESCAPE",
+      "menu": "toggle"
     },
     "ps": {
       "action": "Hold: show this button list",
       "default_key": "NONE"
-    },
-    "options": {
-      "action": "Pause menu",
-      "commands": [],
-      "default_key": "ESCAPE",
-      "check": true,
-      "menu": "toggle"
     }
   },
   "left_stick": {
@@ -118,9 +122,9 @@
   ],
   "from_memory": true,
   "checks": {
-    "ai_agreed": 6,
-    "ai_asked": 6,
-    "models": 1,
+    "ai_agreed": 8,
+    "ai_asked": 8,
+    "models": 2,
     "to_check": [],
     "play_test": "passed"
   },

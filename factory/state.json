@@ -76,6 +76,7 @@
   "enter_the_matrix": "2026-12-01",
   "exzeus": "2026-12-02",
   "family_guy_back_to_the_multiverse": "2026-12-04",
+  "far_cry_4": "2026-12-30",
   "final_fantasy_iii": "2026-12-07",
   "final_fantasy_iv": "2026-11-26",
   "final_fantasy_v": "2026-12-13",
@@ -229,7 +230,6 @@
   "tom_clancy_s_ghost_recon_future_soldier": "2026-12-01",
   "tom_clancy_s_rainbow_six_vegas": "2026-12-03",
   "tom_clancy_s_rainbow_six_vegas_2": "2026-12-03",
-  "tom_clancy_s_splinter_cell": "2026-12-26",
   "tom_clancy_s_splinter_cell_pandora_tomorrow": "2026-12-07: same game as 'Splinter Cell: Pandora Tomorrow'",
   "tomb_raider": "2026-11-25",
   "tony_hawk_s_pro_skater_1_2": "2026-12-04",
@@ -274,6 +274,7 @@
   "fahrenheit": "2026-12-26: only 2 buttons remembered",
   "far_cry": "2026-12-26: skipped by AI: don't remember this game's controls",
   "far_cry_3": "2026-12-28: removed, AI answers disagree too much (4 of 8 buttons agreed)",
+  "far_cry_4": "2026-12-30: added",
   "final_fantasy_xi": "2026-12-26: skipped by AI: online game",
   "freedom_fighters": "2026-12-26: shares its program file with a game already in the library",
   "hitman_2_silent_assassin": "2026-12-26: AI answers disagree too much (1 of 6 buttons agreed)",
@@ -303,7 +304,7 @@
   "the_sims_4": "2026-12-26: only 4 buttons remembered",
   "the_witcher_3_wild_hunt": "2026-12-26: shares its program file with a game already in the library",
   "tom_clancy_s_endwar": "2026-12-26: only 2 buttons remembered",
-  "tom_clancy_s_splinter_cell": "2026-12-26: added",
+  "tom_clancy_s_splinter_cell": "2026-12-30: removed, AI answers disagree too much (4 of 9 buttons agreed)",
   "tom_clancy_s_splinter_cell_chaos_theory": "2026-12-26: only 4 buttons remembered",
   "tomb_raider_anniversary": "2026-12-26: AI answers disagree too much (1 of 6 buttons agreed)",
   "tomb_raider_chronicles": "2026-12-26: only 5 buttons remembered",
@@ -319,9 +320,7 @@
   "call_of_duty_4_modern_warfare": "2026-12-29",
   "hydro_thunder": "2026-12-26"
  },
- "redo": {
-  "tom_clancy_s_splinter_cell": "recheck with a different AI"
- },
+ "redo": {},
  "redone": {
   "assassin_s_creed": "2026-12-26",
   "call_of_duty_4_modern_warfare": "2026-12-29",
@@ -331,7 +330,8 @@
   "mafia_ii": "2026-12-26",
   "pro_evolution_soccer_2014": "2026-12-26",
   "re_volt": "2026-12-26",
-  "red_dead_redemption_2": "2026-12-26"
+  "red_dead_redemption_2": "2026-12-26",
+  "tom_clancy_s_splinter_cell": "2026-12-26"
  },
  "skipped": {
   "007_legends": "2026-12-03: skipped by AI: No controls page or mapping details were found for this game in the provided sources.",
@@ -2643,7 +2643,6 @@
   "far_cry_2": "2026-12-03: skipped by AI: No controls page found in the provided sources for Far Cry 2.",
   "far_cry_3": "2026-12-28: skipped by AI: No controls page found in the sources.",
   "far_cry_3_blood_dragon": "2026-12-03: skipped by AI: No controls page found in the provided sources for Far Cry 3: Blood Dragon.",
-  "far_cry_4": "2026-12-26: skipped by AI: No controls page found in the provided sources.",
   "far_cry_5": "2026-12-26: skipped by AI: No controls or button bindings were found in the provided sources for Far Cry 5.",
   "far_cry_6": "2026-12-26: skipped by AI: No controls page found in the provided sources for Far Cry 6.",
   "far_cry_new_dawn": "2026-12-03: skipped by AI: No controls page found in the provided sources for Far Cry New Dawn.",
@@ -7456,6 +7455,7 @@
   "tom_clancy_s_rainbow_six_lockdown": "2026-12-01: skipped by AI: No control mappings were found in the provided sources for Tom Clancy's Rainbow Six: Lockdown.",
   "tom_clancy_s_rainbow_six_siege": "2026-12-03: skipped by AI: no controls page found",
   "tom_clancy_s_rainbow_six_tactics": "2026-12-09: skipped by AI: No control data found in the provided sources for Tom Clancy\u2019s Rainbow Six Tactics.",
+  "tom_clancy_s_splinter_cell": "2026-12-30: skipped by AI: No controls page found in the provided sources for Tom Clancy's Splinter Cell.",
   "tom_clancy_s_splinter_cell_blacklist": "2026-12-03: skipped by AI: no controls page found in the provided sources",
   "tom_clancy_s_splinter_cell_chaos_theory": "2026-12-27: skipped by AI: No control layout details were found in the provided sources for Tom Clancy's Splinter Cell: Chaos Theory.",
   "tom_clancy_s_splinter_cell_double_agent": "2026-12-27: skipped by AI: No control details found in the provided sources for Tom Clancy's Splinter Cell: Double Agent.",
