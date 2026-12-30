@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T07:10:22Z",
+ "updated": "2026-12-30T11:16:49Z",
  "count": 258,
  "profiles": [
   {
@@ -1013,6 +1013,20 @@
    "status": "made with AI",
    "ps": "PS3",
    "updated": "2026-12-04"
+  },
+  {
+   "id": "far_cry_4",
+   "name": "Far Cry 4",
+   "file": "profiles/far_cry_4.json",
+   "sha256": "9b44925d72b2d18736ad1891c62b9acb9ceee3a08b6d5ceaf573d1345c8d7b8b",
+   "exe": [
+    "FarCry4.exe"
+   ],
+   "steam_appid": "298110",
+   "status": "made with AI",
+   "ps": "PS4 (2014)",
+   "updated": "2026-12-30",
+   "unchecked": true
   },
   {
    "id": "final_fantasy_iii",
@@ -3042,20 +3056,6 @@
    "status": "made with AI",
    "ps": "PlayStation 3",
    "updated": "2026-12-03"
-  },
-  {
-   "id": "tom_clancy_s_splinter_cell",
-   "name": "Tom Clancy's Splinter Cell",
-   "file": "profiles/tom_clancy_s_splinter_cell.json",
-   "sha256": "82fb54a0bf98b04c86af6e46ff350fcd68d427febdb99c2dccc13e20fc0230d6",
-   "exe": [
-    "splintercell.exe"
-   ],
-   "steam_appid": "13560",
-   "status": "made with AI",
-   "ps": "PS2",
-   "updated": "2026-12-26",
-   "unchecked": true
   },
   {
    "id": "tomb_raider",
