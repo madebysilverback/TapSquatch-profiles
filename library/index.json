@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-30T19:52:31Z",
- "count": 258,
+ "updated": "2026-12-30T21:41:30Z",
+ "count": 259,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -99,6 +99,20 @@
    "status": "made with AI",
    "ps": "PS3",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "assassin_s_creed_ii",
+   "name": "Assassin's Creed II",
+   "file": "profiles/assassin_s_creed_ii.json",
+   "sha256": "bf990051e15879da340998d8fb91428ed7727f74d916db6c54dc73806ca564f0",
+   "exe": [
+    "AssassinsCreedIIGame.exe"
+   ],
+   "steam_appid": "33230",
+   "status": "made with AI",
+   "ps": "PS3 (2009)",
+   "updated": "2026-12-30",
+   "unchecked": true
   },
   {
    "id": "avatar_the_last_airbender",
