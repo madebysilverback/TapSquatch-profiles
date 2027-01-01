@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2027-01-01T07:34:10Z",
- "count": 259,
+ "updated": "2027-01-01T11:51:23Z",
+ "count": 260,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -1040,6 +1040,20 @@
    "status": "made with AI",
    "ps": "PS4 (2014)",
    "updated": "2026-12-30",
+   "unchecked": true
+  },
+  {
+   "id": "far_cry_6",
+   "name": "Far Cry 6",
+   "file": "profiles/far_cry_6.json",
+   "sha256": "b02aa71eced44d9c7e00ded397a4404decb4ba051c5c12d937e03aa3d5f89f83",
+   "exe": [
+    "FarCry6.exe"
+   ],
+   "steam_appid": "2369390",
+   "status": "made with AI",
+   "ps": "PS5 (2020)",
+   "updated": "2027-01-01",
    "unchecked": true
   },
   {
