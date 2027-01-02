@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2027-01-02T07:00:09Z",
- "count": 260,
+ "updated": "2027-01-02T11:08:04Z",
+ "count": 261,
  "profiles": [
   {
    "id": "a_hat_in_time",
@@ -468,6 +468,20 @@
    "status": "made with AI",
    "ps": "PS3",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "call_of_duty_wwii",
+   "name": "Call of Duty: WWII",
+   "file": "profiles/call_of_duty_wwii.json",
+   "sha256": "d2cadd8c321bf2650ea419a190e49f85b7d3151d82b73fdbb8e1ace1cef6e114",
+   "exe": [
+    "s2_sp64_ship.exe"
+   ],
+   "steam_appid": "476600",
+   "status": "made with AI",
+   "ps": "PS4",
+   "updated": "2027-01-02",
+   "unchecked": true
   },
   {
    "id": "cars",
